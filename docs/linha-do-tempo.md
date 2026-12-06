@@ -19,6 +19,7 @@ timeline
           : Métrica principal e linha de base simulada
     23h48 : Simulação ancorada em dados reais
     23h53 : Revisão dos documentos e publicação
+    00h15 : Soluções candidatas e priorização RICE
 ```
 
 ## 05/12/2026
@@ -205,7 +206,26 @@ timeline
 - Prints de reclamações e lojas ficaram de fora nesta etapa: mostram material do banco e dados de terceiros, e exigiriam anonimização.
 - O repositório foi publicado no GitHub, com um commit por etapa no horário em que cada etapa aconteceu.
 
+## 06/12/2026
+
+### 14. 00:15 · Solução e priorização
+
+**Pergunta:** quais soluções atacam as quatro frentes, e em que ordem?
+
+**Decisões do dono do estudo:**
+- Priorizar com RICE clássico, em vez de estimar o impacto pelo simulador. O simulador só devolveria, em forma de número, o efeito que nós mesmos supuséssemos para cada solução.
+- Fazer um ranking por tipo de cartão. A linha de base mostrou que o cartão do empréstimo vai pior (61,9% de primeiro uso, 47,5% de acerto de canal) e tem 80% do volume, enquanto a narrativa estava centrada no cartão do benefício.
+
+**O que se fez:** nove soluções candidatas, com alcance tirado da linha de base simulada e o motivo de cada nota de impacto, confiança e esforço.
+
+**O que se descobriu:**
+- A instrução no envelope por tipo de cartão lidera nos dois cartões.
+- Os caminhos divergem: no benefício vêm a preparação da ida à loja e a consulta do atendente; no empréstimo, o cartão visível na tela inicial do app.
+- A regra única por tipo de cartão aparece no meio da lista, mas é pré-requisito das soluções de instrução.
+- O envelope lidera em parte por ser barato, com confiança de 50%: é o que mais precisa de teste.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
-- **Próximo passo:** solução e priorização. Detalhar as quatro frentes e escolher a ordem, com o efeito esperado de cada uma sobre a linha de base.
+- **Em revisão:** a priorização da etapa 2 e o pacote proposto para a primeira entrega.
+- **Próximo passo:** especificação, com histórias e critérios de aceite para o pacote aprovado.

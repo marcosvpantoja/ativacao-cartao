@@ -37,7 +37,7 @@ def barras(nome, titulo, sub, itens, maximo, sufixo="", fonte_txt=""):
         c += t(esq - 12, y + 14, rot, 13, anc="end")
         c += f"<line x1='{esq}' y1='{y - 8}' x2='{esq}' y2='{y + alt_b + 8}' stroke='{GRADE}'/>"
         c += barra_h(esq, y, w, alt_b, AZUL, f"{rot}: {v}{sufixo}")
-        c += t(esq + w + 8, y + 14, (f"{v:.1f}" if isinstance(v, float) else f"{v}").replace(".", ",") + sufixo, 13, peso=600)
+        c += t(esq + w + 8, y + 14, (f"{v:.1f}" if isinstance(v, float) else f"{v:,}".replace(",", ".")).replace(".", ",") + sufixo, 13, peso=600)
     if fonte_txt:
         c += t(24, h - 18, fonte_txt, 11, TEXTO2)
     (DESTINO / nome).write_text(svg(800, h, c, titulo), encoding="utf-8")
@@ -138,6 +138,19 @@ def main():
             ("Desbloqueados", "5.841", "80%"), ("Primeiro uso em 30 dias", "4.799", "63,2% dos enviados")],
            "Fonte: scripts/simular_baseline.py, semente 2026. Etapa 1.")
 
+
+    barras("rice-beneficio.svg", "Prioridade no cartão do benefício (RICE)",
+           "Alcance × impacto × confiança ÷ esforço; alcance da linha de base simulada",
+           [("S2 Instrução no envelope", 3828), ("S7 Preparação da ida à loja", 2707), ("S3 Consulta do atendente", 930),
+            ("S4 Aviso de envio e entrega", 804), ("S1 Regra única", 562), ("S5 Cartão na tela inicial", 406),
+            ("S8 Situação com motivo", 101), ("S9 Familiar ou procurador", 40), ("S6 Telefone quando o app falha", 30)], 4000,
+           fonte_txt="Fonte: docs/etapas/02-solucao-priorizacao.md. Notas de impacto, confiança e esforço são julgamento declarado.")
+    barras("rice-emprestimo.svg", "Prioridade no cartão do empréstimo (RICE)",
+           "Alcance × impacto × confiança ÷ esforço; alcance da linha de base simulada",
+           [("S2 Instrução no envelope", 5351), ("S5 Cartão na tela inicial", 4464), ("S1 Regra única", 2246),
+            ("S4 Aviso de envio e entrega", 2232), ("S7 Preparação da ida à loja", 1965), ("S3 Consulta do atendente", 1365),
+            ("S6 Telefone quando o app falha", 658), ("S8 Situação com motivo", 390), ("S9 Familiar ou procurador", 56)], 5600,
+           fonte_txt="Fonte: docs/etapas/02-solucao-priorizacao.md. Notas de impacto, confiança e esforço são julgamento declarado.")
 
 if __name__ == "__main__":
     main()

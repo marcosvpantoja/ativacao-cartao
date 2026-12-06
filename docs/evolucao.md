@@ -94,3 +94,14 @@ Registro cronológico das decisões. Cada mudança traz antes, depois, motivo e 
 |---|---|---|---|
 | Visualização dos dados | Gráficos Mermaid, alguns com barras fora de escala ou dez barras alternadas | Seis gráficos em SVG em `docs/img/`, gerados por `scripts/gerar_graficos.py`; Mermaid mantido para fluxos, jornadas e temas | Pedido do dono do estudo: gráficos, imagens e prints para melhorar a leitura |
 | Prints de evidências | Não havia | Fora do repositório por enquanto | São material do banco e de terceiros; exigiriam anonimização antes de publicar |
+
+## 06/12/2026
+
+### 00:15 · Solução e priorização
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Método de priorização | Proposta de estimar o impacto pelo simulador da etapa 1 | RICE clássico, com alcance tirado da linha de base simulada e impacto, confiança e esforço por julgamento declarado | Escolha do dono do estudo. O simulador devolveria como número o efeito que nós mesmos supuséssemos |
+| Cartão que orienta a priorização | Foco narrativo no cartão do benefício (Dona Cida) | Dois rankings, um por tipo de cartão | Na simulação, o cartão do empréstimo tem 80% do volume e o pior acerto de canal (47,5%); o do benefício tem mais contatos por cartão (1,50) e o público mais vulnerável. Escolha do dono do estudo |
+| Soluções | Quatro frentes, sem soluções | Nove candidatas; envelope por tipo de cartão lidera os dois rankings; a regra única vira pré-requisito | `docs/etapas/02-solucao-priorizacao.md` |
+

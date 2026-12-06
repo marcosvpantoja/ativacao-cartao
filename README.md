@@ -26,7 +26,7 @@ flowchart LR
 | Pesquisas 1 a 3: fontes públicas, relatos de usuários, dados de cartões | Feitas |
 | Personas | Feitas |
 | 1. Métricas e linha de base simulada | Feita |
-| 2. Solução e priorização | Próxima |
+| 2. Solução e priorização | Primeira versão, em revisão |
 | 3. Especificação: histórias e critérios de aceite | A fazer |
 | 4. Protótipo navegável | A fazer |
 | 5. Plano de experimento com dados sintéticos | A fazer |
@@ -56,7 +56,8 @@ Para seguir o raciocínio do início, comece pela [`docs/linha-do-tempo.md`](doc
 4. [`docs/pesquisa/03-dados-de-cartoes.md`](docs/pesquisa/03-dados-de-cartoes.md): números e gráficos das avaliações sobre cartão nas lojas de apps.
 5. [`docs/persona.md`](docs/persona.md): quem passa pelo problema, com a fonte de cada característica.
 6. [`docs/etapas/01-metricas.md`](docs/etapas/01-metricas.md): métrica principal, árvore de métricas e linha de base simulada.
-7. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
+7. [`docs/etapas/02-solucao-priorizacao.md`](docs/etapas/02-solucao-priorizacao.md): nove soluções candidatas e a priorização RICE por tipo de cartão.
+8. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
 
 ## Limites do estudo
 
