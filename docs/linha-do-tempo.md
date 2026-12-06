@@ -2,6 +2,25 @@
 
 O caminho do estudo, passo a passo: o que se perguntou, o que se fez, o que se descobriu e o que mudou. O registro das decisões, com antes e depois, fica em [`evolucao.md`](evolucao.md). Aqui fica a sequência do pensamento. Os horários são de Brasília e marcam o início de cada passo.
 
+```mermaid
+timeline
+    title 05/12/2026, do rascunho à linha de base
+    22h37 : Rascunho do case
+          : Recorte no desbloqueio e na ativação
+    22h45 : Imagens do app e do cartão
+          : Fontes públicas e contradição de canais
+    22h51 : Relatos de usuários
+          : Acesso ao app entra como fator
+    23h02 : 40 mil avaliações das lojas
+          : Reclame Aqui e quatro instruções oficiais
+    23h23 : Funil dos dados até o recorte
+          : Personas
+    23h40 : Problema em uma frase e ponto de chegada
+          : Métrica principal e linha de base simulada
+    23h48 : Simulação ancorada em dados reais
+    23h53 : Revisão dos documentos e publicação
+```
+
 ## 05/12/2026
 
 ### 1. 22:37 · Ponto de partida: o rascunho do case
@@ -137,3 +156,56 @@ O caminho do estudo, passo a passo: o que se perguntou, o que se fez, o que se d
 - **Ponto de chegada:** especificação, protótipo navegável e plano de experimento com dados sintéticos.
 
 **Registro:** seção "O que o estudo resolve e onde chega" na [etapa 0](etapas/00-enquadramento.md) e o roteiro no README.
+
+### 11. 23:45 · Métricas e linha de base simulada
+
+**Pergunta:** como medir se o cliente chega ao primeiro uso, sem dados reais?
+
+**Opções consideradas:** primeiro uso em até 30 dias (resultado), desbloqueio sem atrito (meio) e custo por cartão ativado (eficiência).
+
+**Decisões:**
+- **Métrica principal:** primeiro uso em até 30 dias. As outras duas viraram métricas de apoio.
+- **Refinamento:** o denominador passou de cartões entregues para cartões enviados, para que o recebimento (27% das queixas do caminho) fique dentro da métrica. Só entra quem quer o cartão, por causa do cliente que recebe sem pedir.
+- **Proteções:** fraude em 30 dias, reclamações de cartão não solicitado e CSAT após o desbloqueio.
+- **Natureza dos dados:** tudo é hipótese. Sem dados internos, a linha de base foi simulada a partir das pesquisas.
+
+**Como se simulou:** 10.000 cartões, cartão a cartão, com parâmetros marcados como evidência ou suposição. A simulação foi calibrada até a mistura de barreiras ficar a menos de 7 pontos da composição observada na Google Play.
+
+**Linha de base simulada:**
+- 65,1% dos cartões enviados a quem quer chegam ao primeiro uso em 30 dias.
+- O cartão do benefício gera quase o dobro de contatos humanos por cartão ativado (1,51 contra 0,86).
+
+**Registro:** [etapa 1](etapas/01-metricas.md), [`scripts/simular_baseline.py`](../scripts/simular_baseline.py) e [`data/sintetico/baseline.csv`](../data/sintetico/baseline.csv).
+
+### 12. 23:48 · Ancorar a simulação nos dados reais
+
+**Pergunta:** os dados simulados se parecem com os reais? Dá para trabalhar mais perto deles?
+
+**O que se fez:**
+- A parcela do cartão do benefício trocou uma suposição (40%) por um dado real: 1,7 milhão de 8,3 milhões de clientes (20%).
+- Entrou um dado oficial: a API aberta do Banco Central mostra que só 41% dos cartões de crédito emitidos no país estão ativos, e 25% dos de débito.
+- Entrou uma análise de sensibilidade das suposições de maior peso.
+
+**Verossimilhança, em quatro checagens:**
+- A mistura de barreiras simulada fica a no máximo 3 pontos da pesquisa.
+- O peso do benefício nas barreiras (23%) fica entre as avaliações (9%) e as reclamações (26%).
+- A ordem de grandeza de cartões não usados é real, pelo Banco Central.
+- A métrica fica entre 57% e 69% em todos os cenários.
+
+**Divergência registrada:** nas avaliações que citam desbloqueio, o atendimento pesa mais que o acesso ao app. Na simulação, calibrada pelo caminho inteiro, acontece o contrário.
+
+**Resultado:** linha de base de 63,2% de primeiro uso em 30 dias, com a justificativa e os gráficos no topo da [etapa 1](etapas/01-metricas.md).
+
+### 13. 23:53 · Revisão e publicação
+
+**O que se fez:**
+- Os documentos foram revisados e ganharam gráficos: linha do tempo, mapa do problema, contradição de canais, jornadas das personas e temas das avaliações.
+- O registro de evolução foi reorganizado em blocos por horário.
+- A pedido do dono do estudo, entraram imagens para facilitar a leitura: seis gráficos em SVG (funil da Google Play, passos do caminho, quatro instruções oficiais, barreiras reais contra simuladas, cartões ativos no Banco Central e linha de base), gerados por `scripts/gerar_graficos.py` a partir dos números dos documentos.
+- Prints de reclamações e lojas ficaram de fora nesta etapa: mostram material do banco e dados de terceiros, e exigiriam anonimização.
+- O repositório foi publicado no GitHub, com um commit por etapa no horário em que cada etapa aconteceu.
+
+### Onde o estudo está
+
+- **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
+- **Próximo passo:** solução e priorização. Detalhar as quatro frentes e escolher a ordem, com o efeito esperado de cada uma sobre a linha de base.

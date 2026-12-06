@@ -71,3 +71,26 @@ Registro cronológico das decisões. Cada mudança traz antes, depois, motivo e 
 | Enunciado do problema | Desbloqueio e ativação, com fatores do caminho | "Clientes que recebem um cartão, principalmente pensionistas do INSS com o cartão do benefício, não chegam ao primeiro uso porque não sabem qual canal desbloqueia o cartão deles, e os caminhos até o desbloqueio falham ou se contradizem" | Funil e leitura das pesquisas 1 a 3. Aprovado pelo dono do estudo |
 | Frentes de solução | Abertas | Regra única por tipo de cartão, caminho guiado até o primeiro uso, motivo do bloqueio, caminho para familiar e procurador | Escolha do dono do estudo entre as quatro propostas |
 | Ponto de chegada | Aberto | Especificação, protótipo navegável e plano de experimento com dados sintéticos | Escolha do dono do estudo: as três entregas |
+
+### 23:47 · Métricas e linha de base simulada
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Métrica principal | "Solicitações de cartão resolvidas no app" (rascunho) | Primeiro uso em até 30 dias, entre cartões enviados a quem quer o cartão | Mede o fim do problema ("não chegam ao primeiro uso"). Escolha do dono do estudo entre três opções; alternativas viraram apoio (acerto de canal, contatos por cartão ativado) |
+| Denominador da métrica principal | Cartões entregues | Cartões enviados | Recebimento é 27% das queixas do caminho; contar a partir da entrega esconderia quem não recebeu |
+| Natureza dos dados | Dados sintéticos para demonstrar o método | Toda a etapa de métricas é hipótese; linha de base simulada com 10.000 cartões, calibrada com a composição de barreiras da pesquisa 3 (diferença máxima de 7 pontos) | Decisão do dono do estudo: sem dados reais, simular a partir das pesquisas. Ver `docs/etapas/01-metricas.md` e `scripts/simular_baseline.py` |
+| "NPS após a tarefa" | Métrica de apoio | CSAT após o desbloqueio, como proteção | Era CSAT na definição |
+
+### 23:52 · Ancoragem da simulação nos dados reais
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Ancoragem da simulação | Parcela do benefício em 40% (suposição); verossimilhança só pela mistura de barreiras | Parcela do benefício em 20% (dado real da base); verossimilhança checada em quatro pontos: mistura de barreiras (diferença máxima de 3 pontos), peso do benefício entre as fontes (23% contra 9% e 26%), ordem de grandeza pelo Banco Central (41% dos cartões de crédito emitidos ativos) e sensibilidade (57% a 69%) | Pedido do dono do estudo: trabalhar com dados que se aproximem dos reais e justificar a simulação no topo da etapa de métricas |
+| Linha de base | 65,1% de primeiro uso em 30 dias | 63,2% (benefício 67,0%, empréstimo 61,9%) | Consequência da nova parcela do benefício e da recalibração |
+
+### 23:53 · Revisão e imagens
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Visualização dos dados | Gráficos Mermaid, alguns com barras fora de escala ou dez barras alternadas | Seis gráficos em SVG em `docs/img/`, gerados por `scripts/gerar_graficos.py`; Mermaid mantido para fluxos, jornadas e temas | Pedido do dono do estudo: gráficos, imagens e prints para melhorar a leitura |
+| Prints de evidências | Não havia | Fora do repositório por enquanto | São material do banco e de terceiros; exigiriam anonimização antes de publicar |

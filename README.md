@@ -6,16 +6,60 @@ Estudo independente, sem vínculo com o Agibank e sem acesso a dados internos. O
 
 ## Problema
 
-Quem recebe o cartão precisa desbloqueá-lo antes do primeiro uso. Se não consegue fazer isso sozinho no app, procura o atendimento ou simplesmente não usa o cartão.
+Clientes que recebem um cartão, principalmente pensionistas do INSS com o cartão do benefício, não chegam ao primeiro uso porque não sabem qual canal desbloqueia o cartão deles, e os caminhos até o desbloqueio (app, telefone, loja) falham ou se contradizem.
 
 O problema mais amplo, que serve de contexto, são as tarefas comuns de cartão (fatura, segunda via, limite, contestação) que o app não resolve e que acabam no atendimento humano.
 
+## Roteiro
+
+```mermaid
+flowchart LR
+    E0["0. Enquadramento"]:::feito --> P["Pesquisas 1 a 3"]:::feito --> PE["Personas"]:::feito --> E1["1. Métricas e<br/>linha de base"]:::feito
+    E1 --> E2["2. Solução e<br/>priorização"]:::proxima --> E3["3. Especificação"] --> E4["4. Protótipo<br/>navegável"] --> E5["5. Plano de<br/>experimento"]
+    classDef feito fill:#d9f2e3,stroke:#2e7d4f,color:#1b4332
+    classDef proxima fill:#fff3cd,stroke:#b8860b,color:#5c4400
+```
+
+| Etapa | Situação |
+|---|---|
+| 0. Enquadramento do problema | Feita |
+| Pesquisas 1 a 3: fontes públicas, relatos de usuários, dados de cartões | Feitas |
+| Personas | Feitas |
+| 1. Métricas e linha de base simulada | Feita |
+| 2. Solução e priorização | Próxima |
+| 3. Especificação: histórias e critérios de aceite | A fazer |
+| 4. Protótipo navegável | A fazer |
+| 5. Plano de experimento com dados sintéticos | A fazer |
+
+## O estudo em números
+
+| Evidência | Valor | Onde |
+|---|---|---|
+| Avaliações analisadas | 40.000 da Google Play e 524 da App Store | Pesquisa 3 |
+| Reclamações lidas no Reclame Aqui | 38, com a resposta do banco | Pesquisa 3 |
+| Negativas sobre cartão que tratam do caminho até o primeiro uso | 29% (165 de 570) | Pesquisa 3 |
+| Instruções oficiais diferentes para o mesmo desbloqueio | 4 | Pesquisa 3 |
+| Cartões de crédito emitidos no país que estão ativos | 41% (Banco Central, 3T26) | Etapa 1 |
+| Primeiro uso em 30 dias na linha de base simulada | 63,2% (faixa de 57% a 69%) | Etapa 1 |
+
+![Funil da Google Play até o desbloqueio](docs/img/funil-google-play.svg)
+
+![Quatro instruções oficiais para o mesmo desbloqueio](docs/img/instrucoes-desbloqueio.svg)
+
 ## Como ler
 
+Para seguir o raciocínio do início, comece pela [`docs/linha-do-tempo.md`](docs/linha-do-tempo.md).
+
 1. [`docs/etapas/00-enquadramento.md`](docs/etapas/00-enquadramento.md): contexto, problema e recorte.
-2. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
+2. [`docs/pesquisa/01-evidencias-publicas.md`](docs/pesquisa/01-evidencias-publicas.md): o que as fontes públicas mostram sobre o desbloqueio, a base de clientes e o app.
+3. [`docs/pesquisa/02-relatos-de-usuarios.md`](docs/pesquisa/02-relatos-de-usuarios.md): 500 avaliações do app, reclamações e vídeos sobre desbloqueio.
+4. [`docs/pesquisa/03-dados-de-cartoes.md`](docs/pesquisa/03-dados-de-cartoes.md): números e gráficos das avaliações sobre cartão nas lojas de apps.
+5. [`docs/persona.md`](docs/persona.md): quem passa pelo problema, com a fonte de cada característica.
+6. [`docs/etapas/01-metricas.md`](docs/etapas/01-metricas.md): métrica principal, árvore de métricas e linha de base simulada.
+7. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
 
 ## Limites do estudo
 
 - **Sem dados internos.** O volume de contatos, a taxa real de ativação e o custo por atendimento são desconhecidos.
+- **Linha de base simulada.** Os números de métricas vêm de `scripts/simular_baseline.py`, com parâmetros marcados como evidência ou suposição.
 - **Fontes de imprensa.** Os números públicos vêm de imprensa e agregadores, não de relatórios oficiais.
