@@ -63,3 +63,11 @@ Registro cronológico das decisões. Cada mudança traz antes, depois, motivo e 
 | Personas | Rascunho com cliente novo, cliente pouco digital e operação | Principal: pensionista do INSS com cartão do benefício. Secundária: familiar ou procurador. Comparação e restrição da métrica: cliente que recebe o cartão com o empréstimo, às vezes sem pedir. Anti-persona: cliente digital de iPhone. Ator: atendente de loja e central | Pesquisas 1 a 3. Escolha do dono do estudo entre cinco perfis propostos. Ver `docs/persona.md` |
 | Tipo de cartão (decidido) | A escolher; recomendação: só o cartão do benefício do INSS | Os dois comparados: cartão do benefício do INSS e cartão múltiplo ou consignado do empréstimo | Decisão do dono do estudo. Tensão: dobra as jornadas e pode diluir a solução |
 | Restrição da métrica de ativação | Ativação como métrica de apoio, sem condição | Ativação só entre quem quer o cartão, ou com proteção: reclamações de cartão não solicitado não podem subir | Relatos de cartão recebido sem pedido (Google Play) |
+
+### 23:44 · O que o estudo resolve e onde chega
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Enunciado do problema | Desbloqueio e ativação, com fatores do caminho | "Clientes que recebem um cartão, principalmente pensionistas do INSS com o cartão do benefício, não chegam ao primeiro uso porque não sabem qual canal desbloqueia o cartão deles, e os caminhos até o desbloqueio falham ou se contradizem" | Funil e leitura das pesquisas 1 a 3. Aprovado pelo dono do estudo |
+| Frentes de solução | Abertas | Regra única por tipo de cartão, caminho guiado até o primeiro uso, motivo do bloqueio, caminho para familiar e procurador | Escolha do dono do estudo entre as quatro propostas |
+| Ponto de chegada | Aberto | Especificação, protótipo navegável e plano de experimento com dados sintéticos | Escolha do dono do estudo: as três entregas |
