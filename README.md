@@ -32,7 +32,7 @@ flowchart LR
 | Personas | Feitas |
 | 1. Métricas e linha de base simulada | Feita |
 | 2. Solução e priorização (RICE revisado com referências externas) | Feita |
-| 3. Anexos: regra única, jornada futura, textos ao cliente, esqueleto da especificação | Em andamento: regra única validada; jornada, textos e especificação a fazer |
+| 3. Anexos: regra única, jornada futura, textos ao cliente, esqueleto da especificação | Em andamento: regra única validada, jornada futura feita; textos e especificação a fazer |
 | 4. Protótipo navegável do app, dois cartões, banco fictício (entregável) | A fazer |
 | 5. Peças físicas e mensagens: carta, envelope, SMS e WhatsApp (entregável) | A fazer |
 | 6. Proposta de uma página (entregável) | A fazer |
@@ -65,7 +65,8 @@ Para seguir o raciocínio do início, comece pela [`docs/linha-do-tempo.md`](doc
 6. [`docs/etapas/01-metricas.md`](docs/etapas/01-metricas.md): métrica principal, árvore de métricas e linha de base simulada.
 7. [`docs/etapas/02-solucao-priorizacao.md`](docs/etapas/02-solucao-priorizacao.md): nove soluções candidatas e a priorização RICE por tipo de cartão.
 8. [`docs/solucao/01-regra-unica.md`](docs/solucao/01-regra-unica.md): a regra única de desbloqueio por tipo de cartão, base de todas as peças.
-9. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
+9. [`docs/solucao/02-jornada-futura.md`](docs/solucao/02-jornada-futura.md): a jornada com a solução aplicada, por persona, com mapas de serviço.
+10. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
 
 ## Limites do estudo
 

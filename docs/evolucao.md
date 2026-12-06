@@ -170,3 +170,12 @@ timeline
 | Segunda via | Segue o cartão original | Mantido | Validado como proposto |
 | Plano B do benefício sem conta | Familiar ou procurador | Atendimento agendado pelo telefone do benefício, na loja que resolve aquele cartão | Escolha do dono do estudo. Quem não pode ir segue pela frente de familiar e procurador |
 
+### 19:25 · Jornada futura
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Comunicação com o cliente | O cliente pergunta depois que trava | O banco avisa no envio, na entrega e no dia 7 sem desbloqueio, sempre com a regra do cartão | Recebimento é 27% das queixas do caminho; o aviso é a solução mais bem sustentada no RICE revisado |
+| Proteção contra cartão não solicitado | Só na métrica | Opção "não pedi este cartão" já no primeiro aviso | Súmula 532 do STJ; risco registrado na persona do Seu Valdir |
+| Familiar ou procurador | Frente sem desenho | Caminho mínimo: o telefone do benefício informa e agenda o cadastro do procurador, sem sistema novo | Jornada completa enxuta; a regra só aparecia depois da reclamação |
+| Telas e peças | Lista genérica | Lista de telas do protótipo e de peças físicas derivada da jornada | `docs/solucao/02-jornada-futura.md`, seção 5 |
+

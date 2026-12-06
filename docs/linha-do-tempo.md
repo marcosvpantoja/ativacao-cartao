@@ -24,6 +24,7 @@ timeline
     18h35 : RICE revisado e três entregáveis finais
     18h48 : Regra única de desbloqueio por tipo de cartão
     19h22 : Regra única validada
+    19h25 : Jornada futura por persona
 ```
 
 **Como o problema foi se estreitando:**
@@ -284,8 +285,16 @@ flowchart TD
 
 **Consequência:** o telefone do benefício não desbloqueia, agenda. O primeiro desbloqueio continua presencial, mas o cliente sai de casa sabendo que aquela loja resolve o cartão dele.
 
+### 19. 19:25 · Jornada futura
+
+**Pergunta:** como fica o caminho até o primeiro uso com a regra única aplicada?
+
+**O que se fez:** uma linha do tempo do dia 0 ao dia 30, dois mapas de serviço (Dona Cida e Seu Valdir) com cliente, ponto de contato e bastidores, jornadas de experiência antes e depois, e o caminho mínimo da Márcia.
+
+**O que se descobriu:** a maior mudança não é uma tela, é o momento: o banco passa a falar no envio e na entrega, antes de o cliente travar. A jornada também definiu a lista de telas do protótipo e de peças físicas.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
-- **Em andamento:** jornada futura, textos ao cliente e esqueleto da especificação. A regra única está validada.
+- **Em andamento:** textos ao cliente e esqueleto da especificação. Regra única validada e jornada futura feita.
 - **Próximo passo:** protótipo do app, peças físicas e mensagens, e proposta de uma página.
