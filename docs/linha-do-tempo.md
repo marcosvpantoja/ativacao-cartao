@@ -27,6 +27,8 @@ timeline
     19h25 : Jornada futura por persona
     19h27 : Práticas do setor no Brasil e no mundo
     19h33 : Balanço e publicação no GitHub
+    19h36 : Tom, canais, carta e a questão da marca
+    19h55 : Textos ao cliente, carta e vídeo
 ```
 
 **Como o problema foi se estreitando:**
@@ -311,8 +313,23 @@ flowchart TD
 
 **Balanço:** feitos o enquadramento, as pesquisas 1 a 4, as personas, as métricas com linha de base simulada, a solução com o RICE revisado, a regra única validada e a jornada futura. Faltam os textos ao cliente, o esqueleto da especificação e os três entregáveis (protótipo do app, peças físicas e mensagens, proposta de uma página).
 
+### 22. 19:36 · Decisões para os textos ao cliente
+
+**Decisões do dono do estudo:**
+- Tratar o cliente pelo primeiro nome, com um recurso de áudio nas telas do app.
+- Falar por SMS, WhatsApp e push.
+- Carta com passo a passo ilustrado e design diferente da carta bancária comum, mais um vídeo explicativo enviado pelo WhatsApp.
+
+**Marca do protótipo:** o dono do estudo perguntou por que não usar a marca real. Nem a marca real nem uma imitação num protótipo público, porque uma tela de banco convincente pode ser usada para enganar clientes reais. Ficou **Banco Sereno**, identidade própria, com as qualidades do público (contraste alto, letra grande, tom acolhedor).
+
+### 23. 19:55 · Textos ao cliente
+
+**O que se fez:** 11 mensagens por canal para os dois cartões, a carta do envelope em duas versões, o roteiro do vídeo de 1 minuto e o áudio das telas. A carta segue a referência do dono do estudo (correspondência pessoal, estampa botânica). A estampa repetindo a instrução no interior do envelope virou ideia a evoluir no protótipo.
+
+**Decisão:** o SMS sai sem acento, para caber em uma mensagem. Os prazos e telefones são ilustrativos.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
-- **Em andamento:** textos ao cliente e esqueleto da especificação. Regra única validada e jornada futura feita.
+- **Em andamento:** esqueleto da especificação. Regra única, jornada futura e textos ao cliente feitos.
 - **Próximo passo:** protótipo do app, peças físicas e mensagens, e proposta de uma página.

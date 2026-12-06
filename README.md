@@ -32,7 +32,7 @@ flowchart LR
 | Personas | Feitas |
 | 1. Métricas e linha de base simulada | Feita |
 | 2. Solução e priorização (RICE revisado com referências externas) | Feita |
-| 3. Anexos: regra única, jornada futura, textos ao cliente, esqueleto da especificação | Em andamento: regra única validada, jornada futura feita; textos e especificação a fazer |
+| 3. Anexos: regra única, jornada futura, textos ao cliente, esqueleto da especificação | Em andamento: regra única, jornada futura e textos ao cliente feitos; esqueleto da especificação a fazer |
 | 4. Protótipo navegável do app, dois cartões, banco fictício (entregável) | A fazer |
 | 5. Peças físicas e mensagens: carta, envelope, SMS e WhatsApp (entregável) | A fazer |
 | 6. Proposta de uma página (entregável) | A fazer |
@@ -67,7 +67,8 @@ Para seguir o raciocínio do início, comece pela [`docs/linha-do-tempo.md`](doc
 8. [`docs/etapas/02-solucao-priorizacao.md`](docs/etapas/02-solucao-priorizacao.md): nove soluções candidatas e a priorização RICE por tipo de cartão.
 9. [`docs/solucao/01-regra-unica.md`](docs/solucao/01-regra-unica.md): a regra única de desbloqueio por tipo de cartão, base de todas as peças.
 10. [`docs/solucao/02-jornada-futura.md`](docs/solucao/02-jornada-futura.md): a jornada com a solução aplicada, por persona, com mapas de serviço.
-11. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
+11. [`docs/solucao/03-textos-ao-cliente.md`](docs/solucao/03-textos-ao-cliente.md): SMS, WhatsApp, push, carta do envelope, vídeo e áudio das telas, no Banco Sereno (fictício).
+12. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
 
 ## Limites do estudo
 

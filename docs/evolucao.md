@@ -188,3 +188,21 @@ timeline
 | Próxima fase | Não existia | Desbloqueio sem ir à loja por reconhecimento facial e cartão do cuidador com limite | Índia (19 milhões de provas de vida digitais) e Reino Unido (Lloyds, Starling) |
 | RICE | Preparação da ida à loja com confiança de 50% | Mantido | Nenhuma fonte mede o efeito sobre a ativação |
 
+### 19:36 · Decisões para os textos ao cliente
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Tratamento | Não definido | Pelo primeiro nome, com recurso de áudio nas telas do app para ouvir o conteúdo | Escolha do dono do estudo, pensando no público idoso com pouca familiaridade digital |
+| Canais de mensagem | SMS ou WhatsApp | SMS, WhatsApp e push do app | Escolha do dono do estudo: o push alcança quem tem app (Seu Valdir) |
+| Carta do envelope | Instrução por tipo de cartão | Carta com passo a passo ilustrado, design diferente da carta bancária comum, e vídeo explicativo enviado pelo WhatsApp | Escolha do dono do estudo |
+| Marca do protótipo | Banco fictício neutro | **Banco Sereno**, identidade própria, sem imitar o Agibank | Protótipo público com marca real ou parecida pode ser usado para enganar clientes; escolha do nome pelo dono do estudo |
+
+### 19:55 · Textos ao cliente
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Mensagens | Lista de momentos | 11 mensagens por canal (WhatsApp, SMS, push) para os dois cartões, com a regra do cartão, o plano B e "não pedi" | `docs/solucao/03-textos-ao-cliente.md` |
+| Carta do envelope | Instrução por tipo de cartão | Direção de correspondência pessoal (referência enviada pelo dono do estudo); caligrafia só na saudação, passos em letra grande sem serifa | Legibilidade para baixa visão |
+| Interior do envelope | Não existia | Ideia: estampa botânica repetindo a instrução do cartão, cor por tipo. Registrada como ideia, a evoluir no protótipo | Sugestão do dono do estudo |
+| Vídeo e áudio | Não existia | Vídeo de 1 minuto no WhatsApp por cartão; botão Ouvir em cada tela do app | Escolha do dono do estudo |
+
