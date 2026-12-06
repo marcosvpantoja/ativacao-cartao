@@ -55,3 +55,11 @@ Registro cronológico das decisões. Cada mudança traz antes, depois, motivo e 
 |---|---|---|---|
 | Leitura dos dados | Números por fonte, sem ligação entre si | Funil igual para as três fontes: base → negativas → sobre cartão → caminho até o primeiro uso → desbloqueio. Google Play: 19.121 → 570 → 165 → 35. App Store: 457 → 14 → 2 → 0. Reclame Aqui: 185 → 38 lidas → 13 → 4 | Pedido do dono do estudo: mostrar o caminho dos dados até o recorte. Ver `docs/pesquisa/03-dados-de-cartoes.md` |
 | Peso dos passos no caminho | Desbloqueio como centro | Na Google Play, acesso ao app (45%) e recebimento (27%) aparecem mais que o desbloqueio (21%) entre as 165 negativas do caminho | Funil da Google Play, seção 1.2 |
+
+### 23:32 · Personas
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Personas | Rascunho com cliente novo, cliente pouco digital e operação | Principal: pensionista do INSS com cartão do benefício. Secundária: familiar ou procurador. Comparação e restrição da métrica: cliente que recebe o cartão com o empréstimo, às vezes sem pedir. Anti-persona: cliente digital de iPhone. Ator: atendente de loja e central | Pesquisas 1 a 3. Escolha do dono do estudo entre cinco perfis propostos. Ver `docs/persona.md` |
+| Tipo de cartão (decidido) | A escolher; recomendação: só o cartão do benefício do INSS | Os dois comparados: cartão do benefício do INSS e cartão múltiplo ou consignado do empréstimo | Decisão do dono do estudo. Tensão: dobra as jornadas e pode diluir a solução |
+| Restrição da métrica de ativação | Ativação como métrica de apoio, sem condição | Ativação só entre quem quer o cartão, ou com proteção: reclamações de cartão não solicitado não podem subir | Relatos de cartão recebido sem pedido (Google Play) |
