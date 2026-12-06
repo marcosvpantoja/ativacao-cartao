@@ -206,3 +206,12 @@ timeline
 | Interior do envelope | Não existia | Ideia: estampa botânica repetindo a instrução do cartão, cor por tipo. Registrada como ideia, a evoluir no protótipo | Sugestão do dono do estudo |
 | Vídeo e áudio | Não existia | Vídeo de 1 minuto no WhatsApp por cartão; botão Ouvir em cada tela do app | Escolha do dono do estudo |
 
+### 19:59 · Especificação dos avisos, da carta e do vídeo
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Formato | Não definido | História com critérios de aceite no formato Dado, Quando, Então | Escolha do dono do estudo |
+| Escopo da primeira versão | Quatro partes da solução | Só avisos, carta e vídeo: seis itens (A1 a A6) | Escolha do dono do estudo. Regra e telefones, app e bastidores ficam para a próxima versão |
+| Cartão cancelado por "Não pedi" | Só na métrica | Sai do denominador, não recebe carta nem avisos e deixa registro de data e canal | Súmula 532 do STJ; métrica só conta quem quer o cartão |
+| Lembretes | Um lembrete no dia 7 | No máximo um por semana até o dia 30, e nada depois | Evitar cobrança excessiva; precisa de teste |
+

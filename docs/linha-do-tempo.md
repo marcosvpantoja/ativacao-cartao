@@ -328,8 +328,16 @@ flowchart TD
 
 **Decisão:** o SMS sai sem acento, para caber em uma mensagem. Os prazos e telefones são ilustrativos.
 
+### 24. 19:59 · Especificação dos avisos, da carta e do vídeo
+
+**O que aconteceu:** as perguntas sobre a especificação não foram entendidas. Foram reescritas com o exemplo da Dona Cida (história e critério de aceite). O dono do estudo escolheu o formato história com critério e começar só pelo bloco de comunicação.
+
+**O que se fez:** seis itens (aviso de envio, aviso de entrega, lembrete do dia 7, "não pedi este cartão", carta e vídeo), cada um com a história e de 3 a 5 critérios de teste, mais regras que valem para todos e a forma de medir.
+
+**Aprendizado:** perguntas de decisão precisam de exemplo no enunciado quando usam termos de produto.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
-- **Em andamento:** esqueleto da especificação. Regra única, jornada futura e textos ao cliente feitos.
+- **Em andamento:** especificação das outras partes (regra e telefones, app, bastidores). Os avisos, a carta e o vídeo estão especificados.
 - **Próximo passo:** protótipo do app, peças físicas e mensagens, e proposta de uma página.
