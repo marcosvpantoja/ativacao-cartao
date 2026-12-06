@@ -179,3 +179,12 @@ timeline
 | Familiar ou procurador | Frente sem desenho | Caminho mínimo: o telefone do benefício informa e agenda o cadastro do procurador, sem sistema novo | Jornada completa enxuta; a regra só aparecia depois da reclamação |
 | Telas e peças | Lista genérica | Lista de telas do protótipo e de peças físicas derivada da jornada | `docs/solucao/02-jornada-futura.md`, seção 5 |
 
+### 19:27 · Práticas do setor para quem não pode ir à loja
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Base dos planos B | Desenho do estudo | Comparado com o setor: procurador é comum (regra do INSS); agendamento é comum lá fora (Espanha) e raro aqui (só Mercantil); visita em casa é rara | `docs/pesquisa/04-praticas-do-setor.md` |
+| Jornada da Márcia | Familiar ou procurador como um caso só | Separa procurador de representante legal | Portaria INSS 1.347/2026: a biometria do procurador não identifica o titular |
+| Próxima fase | Não existia | Desbloqueio sem ir à loja por reconhecimento facial e cartão do cuidador com limite | Índia (19 milhões de provas de vida digitais) e Reino Unido (Lloyds, Starling) |
+| RICE | Preparação da ida à loja com confiança de 50% | Mantido | Nenhuma fonte mede o efeito sobre a ativação |
+

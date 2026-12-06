@@ -192,6 +192,15 @@ flowchart LR
 
 O que muda: hoje a resposta padrão é "só o titular", e a regra da procuração só aparece depois da reclamação (pesquisa 3, seção 3.3). Na jornada futura, a regra é dita no primeiro contato.
 
+**Procurador não é representante legal** ([pesquisa 4](../pesquisa/04-praticas-do-setor.md)). Para o INSS, a biometria do procurador não comprova a identidade do titular; a do representante legal (curador ou tutor) sim (Portaria 1.347/2026). Na jornada, o telefone do benefício pergunta qual é o caso:
+
+| Caso | Quem é | O que pode fazer no desbloqueio |
+|---|---|---|
+| Procurador | Pessoa com procuração cadastrada no INSS, como a Márcia | Agir em nome do titular e retirar o cartão; o desbloqueio segue a regra do banco para procurador, a confirmar |
+| Representante legal | Curador ou tutor, por decisão judicial | Pode substituir a biometria do titular |
+
+**Próxima fase, fora da jornada enxuta:** desbloqueio do cartão do benefício sem ir à loja, por reconhecimento facial com ajuda de familiar (a Índia faz prova de vida assim em escala), e um cartão próprio do cuidador com limite (Reino Unido).
+
 ## 5. O que sai daqui para os entregáveis
 
 | Entregável | Peças que saem desta jornada |
@@ -207,4 +216,4 @@ Ficam na especificação, sem tela: a consulta do atendente pelo CPF, o agendame
 - **As notas de experiência são estimativas** a partir das pesquisas, não medição.
 - **O SMS supõe celular cadastrado.** 96,3% dos idosos pesquisados pelo Procon-SP têm celular com apps, mas o cadastro no banco pode estar desatualizado.
 - **O agendamento depende da operação das lojas** (agenda, capacidade). Ficou fora do estudo.
-- **A pesquisa sobre práticas do setor** (agendamento, procurador e visita a acamados, no Brasil e no mundo) ainda está em andamento e pode mudar a seção 4.
+- **A regra do banco para o desbloqueio feito por procurador** não é pública; a seção 4 segue a regra do INSS.

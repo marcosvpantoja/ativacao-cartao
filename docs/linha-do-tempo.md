@@ -25,6 +25,8 @@ timeline
     18h48 : Regra única de desbloqueio por tipo de cartão
     19h22 : Regra única validada
     19h25 : Jornada futura por persona
+    19h27 : Práticas do setor no Brasil e no mundo
+    19h33 : Balanço e publicação no GitHub
 ```
 
 **Como o problema foi se estreitando:**
@@ -292,6 +294,22 @@ flowchart TD
 **O que se fez:** uma linha do tempo do dia 0 ao dia 30, dois mapas de serviço (Dona Cida e Seu Valdir) com cliente, ponto de contato e bastidores, jornadas de experiência antes e depois, e o caminho mínimo da Márcia.
 
 **O que se descobriu:** a maior mudança não é uma tela, é o momento: o banco passa a falar no envio e na entrega, antes de o cliente travar. A jornada também definiu a lista de telas do protótipo e de peças físicas.
+
+### 20. 19:27 · Como o setor atende quem não pode ir à loja
+
+**Pergunta do dono do estudo:** atendimento agendado, procurador e visita a acamados são prática do setor? Como bancos do Brasil e do mundo fazem?
+
+**O que se descobriu:** procurador é prática comum, por regra do INSS. Agendamento é comum na Espanha (81% das agências com horário ampliado para idosos) e raro no Brasil. Visita em casa é rara: só a Índia obriga, e lá os bancos resistiram. Nenhuma fonte mede o efeito sobre a ativação de cartão.
+
+**O que mudou:** a jornada da Márcia passou a separar procurador de representante legal (Portaria INSS 1.347/2026). Desbloqueio sem ir à loja e cartão do cuidador viraram próxima fase.
+
+### 21. 19:33 · Balanço e publicação
+
+**Pedido do dono do estudo:** subir tudo para o GitHub, atualizar a linha do tempo a cada interação e fazer um balanço do que foi feito e do que falta antes da próxima etapa.
+
+**O que se fez:** os commits locais desde a etapa 2 foram publicados. A linha do tempo passa a ganhar um passo a cada interação, não só a cada etapa.
+
+**Balanço:** feitos o enquadramento, as pesquisas 1 a 4, as personas, as métricas com linha de base simulada, a solução com o RICE revisado, a regra única validada e a jornada futura. Faltam os textos ao cliente, o esqueleto da especificação e os três entregáveis (protótipo do app, peças físicas e mensagens, proposta de uma página).
 
 ### Onde o estudo está
 

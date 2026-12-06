@@ -61,12 +61,13 @@ Para seguir o raciocínio do início, comece pela [`docs/linha-do-tempo.md`](doc
 2. [`docs/pesquisa/01-evidencias-publicas.md`](docs/pesquisa/01-evidencias-publicas.md): o que as fontes públicas mostram sobre o desbloqueio, a base de clientes e o app.
 3. [`docs/pesquisa/02-relatos-de-usuarios.md`](docs/pesquisa/02-relatos-de-usuarios.md): 500 avaliações do app, reclamações e vídeos sobre desbloqueio.
 4. [`docs/pesquisa/03-dados-de-cartoes.md`](docs/pesquisa/03-dados-de-cartoes.md): números e gráficos das avaliações sobre cartão nas lojas de apps.
-5. [`docs/persona.md`](docs/persona.md): quem passa pelo problema, com a fonte de cada característica.
-6. [`docs/etapas/01-metricas.md`](docs/etapas/01-metricas.md): métrica principal, árvore de métricas e linha de base simulada.
-7. [`docs/etapas/02-solucao-priorizacao.md`](docs/etapas/02-solucao-priorizacao.md): nove soluções candidatas e a priorização RICE por tipo de cartão.
-8. [`docs/solucao/01-regra-unica.md`](docs/solucao/01-regra-unica.md): a regra única de desbloqueio por tipo de cartão, base de todas as peças.
-9. [`docs/solucao/02-jornada-futura.md`](docs/solucao/02-jornada-futura.md): a jornada com a solução aplicada, por persona, com mapas de serviço.
-10. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
+5. [`docs/pesquisa/04-praticas-do-setor.md`](docs/pesquisa/04-praticas-do-setor.md): como bancos do Brasil e do mundo atendem quem não pode ir à loja.
+6. [`docs/persona.md`](docs/persona.md): quem passa pelo problema, com a fonte de cada característica.
+7. [`docs/etapas/01-metricas.md`](docs/etapas/01-metricas.md): métrica principal, árvore de métricas e linha de base simulada.
+8. [`docs/etapas/02-solucao-priorizacao.md`](docs/etapas/02-solucao-priorizacao.md): nove soluções candidatas e a priorização RICE por tipo de cartão.
+9. [`docs/solucao/01-regra-unica.md`](docs/solucao/01-regra-unica.md): a regra única de desbloqueio por tipo de cartão, base de todas as peças.
+10. [`docs/solucao/02-jornada-futura.md`](docs/solucao/02-jornada-futura.md): a jornada com a solução aplicada, por persona, com mapas de serviço.
+11. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
 
 ## Limites do estudo
 
