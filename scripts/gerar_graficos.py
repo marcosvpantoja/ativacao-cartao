@@ -139,18 +139,18 @@ def main():
            "Fonte: scripts/simular_baseline.py, semente 2026. Etapa 1.")
 
 
-    barras("rice-beneficio.svg", "Prioridade no cartão do benefício (RICE)",
+    barras("rice-beneficio.svg", "Prioridade no cartão do benefício (RICE revisado)",
            "Alcance × impacto × confiança ÷ esforço; alcance da linha de base simulada",
-           [("S2 Instrução no envelope", 3828), ("S7 Preparação da ida à loja", 2707), ("S3 Consulta do atendente", 930),
-            ("S4 Aviso de envio e entrega", 804), ("S1 Regra única", 562), ("S5 Cartão na tela inicial", 406),
-            ("S8 Situação com motivo", 101), ("S9 Familiar ou procurador", 40), ("S6 Telefone quando o app falha", 30)], 4000,
-           fonte_txt="Fonte: docs/etapas/02-solucao-priorizacao.md. Notas de impacto, confiança e esforço são julgamento declarado.")
-    barras("rice-emprestimo.svg", "Prioridade no cartão do empréstimo (RICE)",
+           [("S2 Instrução no envelope", 3062), ("S7 Preparação da ida à loja", 1692), ("S4 Aviso de envio e entrega", 1608),
+            ("S3 Consulta do atendente", 930), ("S1 Regra única", 351), ("S5 Cartão na tela inicial", 254),
+            ("S8 Situação com motivo", 63), ("S9 Familiar ou procurador", 40), ("S6 Telefone quando o app falha", 30)], 3200,
+           fonte_txt="Fonte: docs/etapas/02-solucao-priorizacao.md. Notas ancoradas em referências externas, ver a régua.")
+    barras("rice-emprestimo.svg", "Prioridade no cartão do empréstimo (RICE revisado)",
            "Alcance × impacto × confiança ÷ esforço; alcance da linha de base simulada",
-           [("S2 Instrução no envelope", 5351), ("S5 Cartão na tela inicial", 4464), ("S1 Regra única", 2246),
-            ("S4 Aviso de envio e entrega", 2232), ("S7 Preparação da ida à loja", 1965), ("S3 Consulta do atendente", 1365),
-            ("S6 Telefone quando o app falha", 658), ("S8 Situação com motivo", 390), ("S9 Familiar ou procurador", 56)], 5600,
-           fonte_txt="Fonte: docs/etapas/02-solucao-priorizacao.md. Notas de impacto, confiança e esforço são julgamento declarado.")
+           [("S4 Aviso de envio e entrega", 4464), ("S2 Instrução no envelope", 4281), ("S5 Cartão na tela inicial", 2790),
+            ("S1 Regra única", 1404), ("S3 Consulta do atendente", 1365), ("S7 Preparação da ida à loja", 1228),
+            ("S6 Telefone quando o app falha", 658), ("S8 Situação com motivo", 244), ("S9 Familiar ou procurador", 56)], 4700,
+           fonte_txt="Fonte: docs/etapas/02-solucao-priorizacao.md. Notas ancoradas em referências externas, ver a régua.")
 
 if __name__ == "__main__":
     main()

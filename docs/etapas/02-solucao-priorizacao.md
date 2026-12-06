@@ -13,6 +13,18 @@ Situação em 06/12/2026. Primeira versão da priorização, aberta à revisão.
 | Confiança | Força da evidência de que o problema existe e de que a solução o ataca: 100%, 80% ou 50% | Pesquisas 1 a 3 |
 | Esforço | Pessoas-mês para entregar, estimativa sem dados do banco | Julgamento, declarado como hipótese |
 
+**Como ler a nota de impacto.** O impacto responde a uma pergunta: *para um cartão alcançado pela solução, quanto ela aumenta a chance de chegar ao primeiro uso?* Não é uma porcentagem medida, é uma escala de cinco degraus, a mesma do RICE original:
+
+| Nota | Leitura | Exemplo neste estudo |
+|---|---|---|
+| 3 | Resolve o problema para quase todos os alcançados | Nenhuma solução recebeu 3: nenhuma resolve sozinha |
+| 2 | Resolve para boa parte dos alcançados | Regra única: quem errou o canal passa a receber a instrução certa em qualquer canal |
+| 1 | Ajuda, mas o cliente ainda pode travar depois | Aviso de envio e entrega: o cartão chega e a instrução vem junto, mas o desbloqueio ainda pode falhar |
+| 0,5 | Ajuda pouco, ou só uma parte dos alcançados | Cartão na tela inicial, para o benefício: metade não tem app e o primeiro desbloqueio é na loja |
+| 0,25 | Efeito mínimo | |
+
+**Exemplo de conta**, regra única (S1) no cartão do empréstimo: 2.808 cartões alcançados × impacto 2 × confiança 80% ÷ esforço de 2 pessoas-mês = **2.246**. Lê-se como "cartões por mês com ganho relevante, ajustados pela incerteza, por pessoa-mês de trabalho". O número só serve para comparar soluções entre si.
+
 **Rankings separados por tipo de cartão**, também por decisão do dono do estudo. O cartão do benefício tem 20% do volume e mais contatos por cartão (1,50); o cartão do empréstimo tem 80% do volume e o pior acerto de canal (47,5%). Uma lista única deixaria o benefício sempre para trás, só pelo volume.
 
 **O que o RICE não captura aqui:** a dependência entre soluções e a vulnerabilidade do público. As duas entram na leitura do resultado, não na conta.
@@ -63,7 +75,9 @@ Cartões por mês na linha de base simulada, entre os enviados a quem quer o car
 | S8 | 1 | 1 | 80% | 2 | Troca a reclamação por uma explicação, mas alcança poucos cartões |
 | S9 | 2 | 1 | 50% | 5 | Sem ele, a Márcia não consegue agir. Envolve regra jurídica e de segurança |
 
-## Resultado
+## Resultado da primeira versão
+
+Substituído pela revisão com referências externas, mais abaixo.
 
 | Posição | Cartão do benefício | RICE | Cartão do empréstimo | RICE |
 |---|---|---|---|---|
@@ -76,10 +90,6 @@ Cartões por mês na linha de base simulada, entre os enviados a quem quer o car
 | 7 | S8 Situação com motivo | 101 | S6 Telefone quando o app falha | 658 |
 | 8 | S9 Familiar ou procurador | 40 | S8 Situação com motivo | 390 |
 | 9 | S6 Telefone quando o app falha | 30 | S9 Familiar ou procurador | 56 |
-
-![RICE por solução, cartão do benefício](../img/rice-beneficio.svg)
-
-![RICE por solução, cartão do empréstimo](../img/rice-emprestimo.svg)
 
 ## Leitura
 
@@ -103,7 +113,123 @@ Cartões por mês na linha de base simulada, entre os enviados a quem quer o car
 | Segunda entrega | S3 Consulta do atendente | Alto impacto, esforço maior |
 | Depois | S6, S8, S9 | Menor alcance ou esforço alto; reavaliar com dados do experimento |
 
-O protótipo (etapa 4) cobriria a primeira entrega: envelope e aviso por mensagem, a tela inicial do app com o cartão e a preparação da ida à loja, com a regra única por trás de todos.
+O protótipo (etapa 4) cobre os dois tipos de cartão (decisão do dono do estudo, 06/12/2026). O conteúdo depende do pacote aprovado; na proposta atual, seria o envelope e o aviso por mensagem, a tela inicial do app com o cartão e a preparação da ida à loja, com a regra única por trás de todos.
+
+## Decisões de 06/12/2026, às 18:29
+
+| Decisão | Escolha do dono do estudo | O que muda neste documento |
+|---|---|---|
+| Primeira entrega | Jornada completa enxuta: uma versão mínima de cada frente | O pacote proposto acima fica substituído. O RICE define a profundidade de cada frente |
+| Nota de impacto | Ancorar em referências externas públicas | As notas serão revistas com as referências encontradas, com antes e depois |
+| Envelope | Buscar evidência do que vem hoje no envelope antes de decidir | Resolvido na revisão abaixo: confiança sobe para 80%, impacto cai |
+| Argumento central | Receita do cartão | A proposta mostrará a receita de um cartão ativo contra a de um cartão parado, sem relaxar a proteção contra cartão não solicitado |
+
+## Revisão do RICE com referências externas (06/12/2026, 18:35)
+
+Três pesquisas públicas sustentaram a revisão: efeito medido de soluções parecidas em outros bancos, conteúdo atual da correspondência do cartão e receita por cartão ativo no Brasil.
+
+**Achado geral:** quase não há evidência independente do efeito de uma solução sobre a ativação de cartão. A maior parte dos números vem de fornecedores. Por isso a régua passou a separar o que é efeito medido do que é lógica do estudo.
+
+### Régua nova
+
+| Fator | Nota | Quando se aplica |
+|---|---|---|
+| Impacto | 2 | Referência que mede o mesmo mecanismo mostra +4 pontos ou mais na ativação, ou 15% ou mais numa métrica de resolução; ou, sem referência, a solução remove a causa direta da barreira dos alcançados |
+| Impacto | 1 | Referência mostra +1 a +3 pontos; ou a solução ajuda sem remover a causa |
+| Impacto | 0,5 | Ajuda só parte dos alcançados |
+| Confiança | 100% | Problema documentado e efeito medido por fonte independente. Nenhuma solução chegou aqui |
+| Confiança | 80% | Problema documentado e efeito medido por fornecedor, rede ou consultoria, no mesmo mecanismo |
+| Confiança | 50% | Problema documentado, mas sem referência de efeito, ou só com análogo de outro mecanismo |
+
+Referência de outro mecanismo não conta. Exemplo: agendamento que reduz faltas na agência não mede ida sem solução.
+
+### Antes e depois, por solução
+
+| # | Solução | Impacto (benefício / empréstimo) | Confiança | Referência que sustenta | Força |
+|---|---|---|---|---|---|
+| S1 | Regra única | 2 / 2 → **2 / 2** | 80% → **50%** | Nenhuma de efeito. Só percepção: 80% dos respondentes do setor citam canais desconexos (Talkdesk 2024). O problema ficou ainda mais documentado: as fontes oficiais citam três conjuntos de telefones de desbloqueio | Problema forte, efeito sem referência |
+| S2 | Instrução no envelope | 2 / 1 → **1 / 0,5** | 50% → **80%** | Piloto com mensagem de ativação na etiqueta do cartão: +1 a 3% de ativação (Entrust, fornecedor). A FAQ oficial (2022) diz que a correspondência traz um QR Code para o app: serve a quem tem conta digital, não a quem não tem | Fornecedor, mesmo mecanismo |
+| S3 | Consulta do atendente | 2 / 2 → **2 / 2** | 80% → **80%** | Apoio em tempo real ao atendente: +15 a 25% de resolução no primeiro contato (McKinsey) | Consultoria |
+| S4 | Aviso de envio e entrega | 1 / 1 → **2 / 2** | 80% → **80%** | ICICI Bank: e-mail, push e SMS para quem não ativou levaram a ativação no mês de 3,6% para 7,6% (Mastercard, 2025) | Rede, mesmo mecanismo, canais não isolados |
+| S5 | Cartão na tela inicial | 0,5 / 1 → **0,5 / 1** | 80% → **50%** | Nenhum número isolado. Contraponto forte: 53,9% dos idosos já ficaram sem atendimento porque era só por app (Procon-SP, set/2026, 812 pessoas) | Barreira forte, efeito sem referência |
+| S6 | Telefone quando o app falha | 0,5 / 2 → **0,5 / 2** | 50% → **50%** | Nenhuma de efeito. O mesmo dado do Procon-SP sustenta a barreira | Sem referência |
+| S7 | Preparação da ida à loja | 1 / 1 → **1 / 1** | 80% → **50%** | Só análogo de outro mecanismo: agendamento reduz faltas em 70% (Verint, fornecedor) | Análogo |
+| S8 | Situação com motivo | 1 / 1 → **1 / 1** | 80% → **50%** | Só análogo: alertas de transação reduziram ligações em 30% (FIS) | Análogo |
+| S9 | Familiar ou procurador | 2 / 1 → **2 / 1** | 50% → **50%** | Necessidade, não efeito: 29,8% dos idosos com dificuldade em apps precisam de ajuda de outra pessoa (Procon-SP, 2026) | Necessidade documentada |
+
+### Ranking revisado
+
+| Posição | Cartão do benefício | RICE | Antes | Cartão do empréstimo | RICE | Antes |
+|---|---|---|---|---|---|---|
+| 1 | S2 Instrução no envelope | 3.062 | 1º | **S4 Aviso de envio e entrega** | 4.464 | 4º |
+| 2 | S7 Preparação da ida à loja | 1.692 | 2º | S2 Instrução no envelope | 4.281 | 1º |
+| 3 | **S4 Aviso de envio e entrega** | 1.608 | 4º | S5 Cartão na tela inicial | 2.790 | 2º |
+| 4 | S3 Consulta do atendente | 930 | 3º | S1 Regra única | 1.404 | 3º |
+| 5 | S1 Regra única | 351 | 5º | S3 Consulta do atendente | 1.365 | 6º |
+| 6 | S5 Cartão na tela inicial | 254 | 6º | S7 Preparação da ida à loja | 1.228 | 5º |
+| 7 | S8 Situação com motivo | 63 | 7º | S6 Telefone quando o app falha | 658 | 7º |
+| 8 | S9 Familiar ou procurador | 40 | 8º | S8 Situação com motivo | 244 | 8º |
+| 9 | S6 Telefone quando o app falha | 30 | 9º | S9 Familiar ou procurador | 56 | 9º |
+
+![RICE revisado, cartão do benefício](../img/rice-beneficio.svg)
+
+![RICE revisado, cartão do empréstimo](../img/rice-emprestimo.svg)
+
+### Leitura da revisão
+
+- **O aviso de envio e entrega é a solução mais bem sustentada.** É a única com efeito medido sobre a ativação no mesmo mecanismo (ICICI, de 3,6% para 7,6%). Sobe para 1º no empréstimo e 3º no benefício.
+- **O envelope continua no topo do benefício, mas por outro motivo.** A confiança subiu, porque a FAQ oficial mostra que a correspondência fala com quem tem app. O impacto caiu, porque a única referência mostra ganho pequeno (+1 a 3%). Ele lidera porque é barato e chega a quem não tem app.
+- **A regra única perdeu confiança, não importância.** Ninguém mediu o efeito de alinhar canais, mas continua sendo pré-requisito do envelope, do aviso e da loja.
+- **Nenhuma nota chegou a 100% de confiança.** Todo o ranking é hipótese a validar em teste, com a ativação medida em 10, 20 e 30 dias.
+
+### Pesquisa de referência: taxas de mercado
+
+| Dado | Valor | Fonte |
+|---|---|---|
+| Ativam em até 90 dias, entre os que ativam | 86%; dos que não ativam em 90 dias, só 5% ativam depois | TSYS 2019, citado pela Media Logic (fornecedor) |
+| Gasto de quem ativa em até 30 dias | 30% maior | Mesma fonte |
+| Cartões de débito ativados | 67% (2018) | PULSE Debit Issuer Study, citado pela G+D |
+| Brasileiros com cartão de banco tradicional nunca ativado | 1% (declarado) | Fiserv Insights, jun/2024, 1.216 portadores |
+
+O dado da TSYS reforça a janela de 30 dias da métrica principal: quem não ativa cedo dificilmente ativa depois.
+
+## Argumento de receita: os números públicos
+
+| Item | Valor | Fonte |
+|---|---|---|
+| Intercâmbio médio do crédito | 1,71% (2º semestre de 2025) | Banco Central, Estatística de Pagamentos de Varejo, 07/04/2026 |
+| Teto do intercâmbio no débito | 0,5% | Resolução BCB 246/2022 |
+| Gasto anual por cartão de crédito ativo | cerca de R$ 12.214 | Cálculo: R$ 3,1 tri (Abecs, 2025) ÷ 253,8 milhões de cartões ativos (Banco Central) |
+| Gasto anual por cartão de débito ativo | cerca de R$ 6.262 | Cálculo: R$ 1,0 tri ÷ 159,7 milhões |
+| Anuidade do cartão múltiplo do banco | R$ 8,99 por mês | Tabela de tarifas do banco, dez/2025 |
+| Tarifa de emissão do cartão consignado ou de benefício | R$ 19,09 | Mesma tabela |
+| Carteira do cartão consignado do banco | R$ 2,36 bilhões, contra R$ 55 milhões do cartão de crédito comum | Prospecto F-1 da Agi Inc. na SEC, dados de 30/09/2025 |
+
+**Receita bruta estimada por cartão ativo, por ano** (cálculo do estudo; a faixa usa de 50% a 100% do gasto médio nacional, porque o público tende a gastar menos):
+
+| Cartão | Intercâmbio | Com anuidade | Cartão emitido e nunca usado |
+|---|---|---|---|
+| Crédito | R$ 104 a R$ 209 | R$ 212 a R$ 317 | R$ 0 de intercâmbio, e o custo de emissão e envio já foi pago |
+| Débito | R$ 16 a R$ 31 | | R$ 0 |
+
+Na linha de base simulada, cada ponto a mais no primeiro uso em 30 dias equivale a cerca de 76 cartões por mês, entre os 7.590 enviados a quem quer o cartão. São cerca de 911 cartões em um ano. Se forem cartões de crédito, dão entre R$ 95 mil (só intercâmbio, gasto pela metade da média) e R$ 290 mil (com anuidade, gasto médio) de receita bruta por ano. A conta é ilustrativa: são cartões simulados, supõe que todos têm função crédito, e a faixa vem de médias nacionais.
+
+**Proteções do argumento:**
+- A receita conta só para o cartão **pedido pelo cliente**. Enviar cartão de crédito sem pedido é prática abusiva e gera dano moral mesmo com o cartão bloqueado (Súmula 532 do STJ).
+- A meta é o primeiro uso, não emitir mais cartões nem estimular saque do cartão consignado, que é o ponto regulatório mais sensível do produto (teto de juros de 2,46% ao mês para o cartão de crédito consignado e o cartão benefício consignado).
+- O banco declara aderir à autorregulação de proteção ao consumidor vulnerável.
+
+## Entregáveis finais (decisão de 06/12/2026)
+
+| Entregável | Formato |
+|---|---|
+| 1. Protótipo navegável do app, para os dois tipos de cartão | HTML no repositório, publicado pelo GitHub Pages |
+| 2. Peças físicas e mensagens: carta e envelope por tipo de cartão, SMS e WhatsApp de envio e entrega | HTML e imagens no repositório |
+| 3. Proposta de uma página: problema, solução, receita e plano de teste | Documento no repositório |
+
+Ficam como anexos no repositório: a jornada futura, a especificação, o plano de experimento e a regra única por tipo de cartão. A tela do atendente não vira protótipo; a consulta do atendente fica na especificação.
+
+Tudo usa um banco fictício, sem a marca do Agibank, para não imitar uma empresa real num material público.
 
 ## Limites
 

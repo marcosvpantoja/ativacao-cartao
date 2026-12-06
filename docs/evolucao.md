@@ -104,4 +104,26 @@ Registro cronológico das decisões. Cada mudança traz antes, depois, motivo e 
 | Método de priorização | Proposta de estimar o impacto pelo simulador da etapa 1 | RICE clássico, com alcance tirado da linha de base simulada e impacto, confiança e esforço por julgamento declarado | Escolha do dono do estudo. O simulador devolveria como número o efeito que nós mesmos supuséssemos |
 | Cartão que orienta a priorização | Foco narrativo no cartão do benefício (Dona Cida) | Dois rankings, um por tipo de cartão | Na simulação, o cartão do empréstimo tem 80% do volume e o pior acerto de canal (47,5%); o do benefício tem mais contatos por cartão (1,50) e o público mais vulnerável. Escolha do dono do estudo |
 | Soluções | Quatro frentes, sem soluções | Nove candidatas; envelope por tipo de cartão lidera os dois rankings; a regra única vira pré-requisito | `docs/etapas/02-solucao-priorizacao.md` |
+| Escopo do protótipo | Suposto só para o cartão do benefício | Os dois tipos de cartão | Decisão do dono do estudo (06/12/2026). O pacote da primeira entrega segue em revisão |
+| Leitura da nota de impacto | Escala citada sem explicação | Tabela com o significado de cada degrau, exemplos do estudo e uma conta completa | Pedido do dono do estudo: a nota de impacto não estava clara |
+
+### 18:29 · Decisões para fechar a etapa 2
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Primeira entrega | Proposta: regra única + envelope + aviso + loja (benefício) + tela inicial (empréstimo) | Jornada completa enxuta: uma versão mínima de cada uma das quatro frentes | Escolha do dono do estudo: mostrar a solução de ponta a ponta. O RICE passa a definir a profundidade de cada frente, não a entrada |
+| Nota de impacto | Julgamento numa escala de cinco degraus | Ancorada em referências externas públicas (outros bancos, fintechs, estudos) | Escolha do dono do estudo, para tornar a priorização defensável |
+| Envelope por tipo de cartão | 1º nos dois rankings, com confiança de 50% | Em espera até buscar evidência pública do que vem hoje no envelope | Escolha do dono do estudo: subir ou derrubar a confiança antes de decidir |
+| Argumento central da proposta | Não definido | Receita do cartão: mais cartões no primeiro uso, mais transação e crédito ativo | Escolha do dono do estudo. A proteção contra cartão não solicitado continua valendo |
+
+### 18:35 · RICE revisado com referências externas e entregáveis finais
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Régua do RICE | Impacto e confiança por julgamento | Impacto pelo tamanho do efeito em referência do mesmo mecanismo; confiança de 80% só com efeito medido por fornecedor, rede ou consultoria, e de 50% sem referência ou só com análogo | Pesquisa de referências: quase não há evidência independente; a régua separa efeito medido de lógica do estudo |
+| Envelope por tipo de cartão | Impacto 2/1, confiança 50% | Impacto 1/0,5, confiança 80% | FAQ oficial: a correspondência traz QR Code para o app, só serve a quem tem conta digital. Piloto de fornecedor: +1 a 3% de ativação |
+| Aviso de envio e entrega | Impacto 1, 4º nos dois rankings | Impacto 2; 1º no empréstimo, 3º no benefício | ICICI Bank (Mastercard, 2025): ativação no mês de 3,6% para 7,6% |
+| Regra única, tela inicial, loja, motivo do bloqueio | Confiança 80% | Confiança 50% | Nenhuma referência de efeito no mesmo mecanismo |
+| Argumento de receita | Sem números | Crédito ativo: R$ 104 a R$ 209 por ano de intercâmbio, R$ 212 a R$ 317 com anuidade; débito: R$ 16 a R$ 31; proteção pela Súmula 532 do STJ | Banco Central, Abecs, tabela de tarifas e prospecto F-1 do banco |
+| Entregáveis finais | Especificação, protótipo e plano de experimento; depois, seis entregáveis propostos | Três: protótipo do app em HTML, peças físicas e mensagens, proposta de uma página; o resto vira anexo | Decisão do dono do estudo: entrega mais palpável e enxuta |
 

@@ -20,6 +20,8 @@ timeline
     23h48 : Simulação ancorada em dados reais
     23h53 : Revisão dos documentos e publicação
     00h15 : Soluções candidatas e priorização RICE
+    18h29 : Jornada enxuta, impacto ancorado e receita do cartão
+    18h35 : RICE revisado e três entregáveis finais
 ```
 
 ## 05/12/2026
@@ -224,8 +226,34 @@ timeline
 - A regra única por tipo de cartão aparece no meio da lista, mas é pré-requisito das soluções de instrução.
 - O envelope lidera em parte por ser barato, com confiança de 50%: é o que mais precisa de teste.
 
+**Revisão do dono do estudo:** o protótipo cobre os dois tipos de cartão. O pacote da primeira entrega ainda não foi aprovado. A nota de impacto ganhou uma explicação com exemplos, porque não estava clara.
+
+### 15. 18:29 · Quatro decisões para fechar a solução
+
+**Pergunta:** como tornar a priorização efetiva e a solução relevante a ponto de ser levada adiante?
+
+**Decisões do dono do estudo:**
+- **Primeira entrega:** a jornada completa em versão enxuta, com uma parte mínima de cada frente (regra única, caminho guiado, motivo do bloqueio, familiar ou procurador).
+- **Nota de impacto:** ancorar em referências externas públicas, em vez de só julgamento.
+- **Envelope:** buscar evidência do que vem hoje no envelope antes de decidir a posição dele.
+- **Argumento central:** a receita do cartão, ou seja, mais cartões chegando ao primeiro uso.
+
+**Próximo:** três pesquisas em paralelo (referências de impacto, envelope, receita por cartão ativo) e a revisão do RICE com o que vier delas.
+
+### 16. 18:35 · RICE revisado e entregáveis finais
+
+**O que voltou das pesquisas:**
+- Quase não existe evidência independente do efeito de cada solução sobre a ativação. A mais próxima é a do ICICI Bank: lembretes levaram a ativação no mês de 3,6% para 7,6%.
+- A correspondência do cartão traz um QR Code para o app (FAQ oficial de 2022). Serve a quem tem conta digital, não à Dona Cida.
+- 53,9% dos idosos já ficaram sem atendimento porque ele era só por app (Procon-SP, set/2026).
+- Um cartão de crédito ativo rende entre R$ 104 e R$ 209 por ano só de intercâmbio. Um cartão nunca usado rende zero e já custou a emissão.
+
+**O que mudou:** o aviso de envio e entrega passou a ser a solução mais bem sustentada (1º no empréstimo, 3º no benefício). O envelope continua 1º no benefício, com impacto menor e confiança maior.
+
+**Decisões do dono do estudo:** três entregáveis finais (protótipo do app em HTML no repositório, peças físicas e mensagens, proposta de uma página), com um banco fictício. Em paralelo, desenvolver a regra única, a jornada futura, os textos ao cliente e o esqueleto da especificação.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
-- **Em revisão:** a priorização da etapa 2 e o pacote proposto para a primeira entrega.
-- **Próximo passo:** especificação, com histórias e critérios de aceite para o pacote aprovado.
+- **Em andamento:** regra única por tipo de cartão, jornada futura, textos ao cliente e esqueleto da especificação.
+- **Próximo passo:** protótipo do app, peças físicas e mensagens, e proposta de uma página.
