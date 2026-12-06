@@ -2,6 +2,23 @@
 
 Registro cronológico das decisões. Cada mudança traz antes, depois, motivo e fonte. Os horários são de Brasília. A narrativa do raciocínio está em [`linha-do-tempo.md`](linha-do-tempo.md).
 
+```mermaid
+timeline
+    title Decisões que mudaram o estudo
+    section 05/12/2026
+        22h39 : Recorte no desbloqueio e na ativação
+        23h00 : Acesso ao app entra como fator, sem trocar o problema
+        23h22 : Quatro instruções oficiais para o mesmo desbloqueio
+        23h44 : Problema em uma frase e ponto de chegada
+        23h47 : Métrica principal, primeiro uso em 30 dias
+        23h52 : Simulação ancorada em dados reais
+    section 06/12/2026
+        00h15 : RICE com ranking por tipo de cartão
+        18h29 : Jornada completa enxuta e receita do cartão
+        18h35 : RICE ancorado em referências externas
+        18h48 : Regra única de desbloqueio
+```
+
 ## 05/12/2026
 
 ### 22:39 · Início do estudo e recorte do problema
@@ -126,4 +143,30 @@ Registro cronológico das decisões. Cada mudança traz antes, depois, motivo e 
 | Regra única, tela inicial, loja, motivo do bloqueio | Confiança 80% | Confiança 50% | Nenhuma referência de efeito no mesmo mecanismo |
 | Argumento de receita | Sem números | Crédito ativo: R$ 104 a R$ 209 por ano de intercâmbio, R$ 212 a R$ 317 com anuidade; débito: R$ 16 a R$ 31; proteção pela Súmula 532 do STJ | Banco Central, Abecs, tabela de tarifas e prospecto F-1 do banco |
 | Entregáveis finais | Especificação, protótipo e plano de experimento; depois, seis entregáveis propostos | Três: protótipo do app em HTML, peças físicas e mensagens, proposta de uma página; o resto vira anexo | Decisão do dono do estudo: entrega mais palpável e enxuta |
+
+### 18:48 · Regra única de desbloqueio por tipo de cartão
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Critério do canal | Varia por fonte: conta digital (FAQ), tipo de cartão (respostas), nenhum (cartilha) | Tipo de cartão + ter ou não conta digital com app | Junta os dois critérios que o próprio banco usa. `docs/solucao/01-regra-unica.md` |
+| Telefone de desbloqueio | Três conjuntos de números nas fontes oficiais | Um telefone único de desbloqueio (decisão de desenho) | FAQ, cartilha e contratos citam números diferentes |
+| Plano B do cartão do empréstimo | Telefone só na cartilha do consignado | Telefone único como plano B oficial quando o app falha | Acesso ao app é a maior barreira; Procon-SP: 53,9% dos idosos já ficaram sem atendimento só por app |
+| Segunda via | Sempre pelo app (resposta do banco, 05/2026) | Segue a regra do cartão original | A regra atual exclui quem não tem conta digital |
+| Plano B do benefício sem conta | Não existia | Familiar ou procurador cadastrado, na loja | O primeiro desbloqueio é presencial por segurança e não muda |
+
+### 18:55 · Regra de documentos visuais
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Atributos visuais | Gráficos em parte dos documentos | Todo documento leva fluxograma, diagrama, gráfico ou imagem, e prints reais quando há fonte pública | Pedido do dono do estudo; vale para as próximas entregas |
+| Prints reais | Nenhum no repositório | Recortes de documentos públicos: FAQ e cartilha do banco (só texto, sem marca) e gráfico do Procon-SP, em `docs/img/prints/` | Prints de avaliações e reclamações ficam para depois: exigem navegador e anonimização dos nomes |
+
+### 19:22 · Regra única validada
+
+| Decisão | Proposta (18:48) | Validado | Motivo |
+|---|---|---|---|
+| Telefone de desbloqueio | Um telefone único | Um telefone por tipo de cartão: empréstimo e benefício | Escolha do dono do estudo: atendimento especializado na regra de cada cartão. A carta imprime só o número do cartão, então o cliente não precisa saber o tipo |
+| Plano B do cartão do empréstimo quando o app falha | Telefone | Telefone ou loja, à escolha do cliente | Escolha do dono do estudo |
+| Segunda via | Segue o cartão original | Mantido | Validado como proposto |
+| Plano B do benefício sem conta | Familiar ou procurador | Atendimento agendado pelo telefone do benefício, na loja que resolve aquele cartão | Escolha do dono do estudo. Quem não pode ir segue pela frente de familiar e procurador |
 

@@ -21,6 +21,16 @@ Levantamento de 05/12/2026, só com fontes públicas. Nenhum dado interno do ban
 - **Relatos de clientes no Reclame Aqui:** um cliente diz que o app não oferecia a opção e que a agência também não resolvia. Outro recebeu da central a informação de que o desbloqueio era feito "somente na loja".
 - **Central de ajuda do banco no Reclame Aqui:** tem um vídeo "Como desbloquear cartão". O conteúdo não foi aberto.
 
+**Duas fontes oficiais, duas instruções:**
+
+![Print da FAQ oficial do banco: com conta digital, desbloqueio pelo app com o QR Code da correspondência; demais clientes, telefone ou loja](../img/prints/faq-desbloqueio.png)
+
+*Print da FAQ oficial do banco (PDF público, arquivo de 2022, página 15).*
+
+![Print da cartilha do cartão consignado: desbloqueio ligando para 0800.730.0003](../img/prints/cartilha-desbloqueio.png)
+
+*Print da cartilha do cartão consignado e de benefício consignado (PDF público de 2024, página 4).*
+
 ```mermaid
 flowchart LR
     C(["Cliente com o<br/>cartão na mão"])

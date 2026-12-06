@@ -14,10 +14,15 @@ O problema mais amplo, que serve de contexto, são as tarefas comuns de cartão 
 
 ```mermaid
 flowchart LR
-    E0["0. Enquadramento"]:::feito --> P["Pesquisas 1 a 3"]:::feito --> PE["Personas"]:::feito --> E1["1. Métricas e<br/>linha de base"]:::feito
-    E1 --> E2["2. Solução e<br/>priorização"]:::proxima --> E3["3. Especificação"] --> E4["4. Protótipo<br/>navegável"] --> E5["5. Plano de<br/>experimento"]
+    E0["0. Enquadramento"]:::feito --> P["Pesquisas 1 a 3"]:::feito --> PE["Personas"]:::feito --> E1["1. Métricas e<br/>linha de base"]:::feito --> E2["2. Solução e<br/>priorização"]:::feito
+    E2 --> A["3. Anexos da solução<br/>regra única, jornada,<br/>textos, especificação"]:::andamento
+    A --> D1["4. Protótipo<br/>do app"]
+    A --> D2["5. Peças físicas<br/>e mensagens"]
+    D1 --> D3["6. Proposta de<br/>uma página"]
+    D2 --> D3
+    D3 --> X["7. Plano de experimento<br/>e publicação"]
     classDef feito fill:#d9f2e3,stroke:#2e7d4f,color:#1b4332
-    classDef proxima fill:#fff3cd,stroke:#b8860b,color:#5c4400
+    classDef andamento fill:#fff3cd,stroke:#b8860b,color:#5c4400
 ```
 
 | Etapa | Situação |
@@ -26,10 +31,12 @@ flowchart LR
 | Pesquisas 1 a 3: fontes públicas, relatos de usuários, dados de cartões | Feitas |
 | Personas | Feitas |
 | 1. Métricas e linha de base simulada | Feita |
-| 2. Solução e priorização | Primeira versão, em revisão |
-| 3. Especificação: histórias e critérios de aceite | A fazer |
-| 4. Protótipo navegável | A fazer |
-| 5. Plano de experimento com dados sintéticos | A fazer |
+| 2. Solução e priorização (RICE revisado com referências externas) | Feita |
+| 3. Anexos: regra única, jornada futura, textos ao cliente, esqueleto da especificação | Em andamento: regra única validada; jornada, textos e especificação a fazer |
+| 4. Protótipo navegável do app, dois cartões, banco fictício (entregável) | A fazer |
+| 5. Peças físicas e mensagens: carta, envelope, SMS e WhatsApp (entregável) | A fazer |
+| 6. Proposta de uma página (entregável) | A fazer |
+| 7. Plano de experimento e publicação no GitHub Pages | A fazer |
 
 ## O estudo em números
 
@@ -57,7 +64,8 @@ Para seguir o raciocínio do início, comece pela [`docs/linha-do-tempo.md`](doc
 5. [`docs/persona.md`](docs/persona.md): quem passa pelo problema, com a fonte de cada característica.
 6. [`docs/etapas/01-metricas.md`](docs/etapas/01-metricas.md): métrica principal, árvore de métricas e linha de base simulada.
 7. [`docs/etapas/02-solucao-priorizacao.md`](docs/etapas/02-solucao-priorizacao.md): nove soluções candidatas e a priorização RICE por tipo de cartão.
-8. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
+8. [`docs/solucao/01-regra-unica.md`](docs/solucao/01-regra-unica.md): a regra única de desbloqueio por tipo de cartão, base de todas as peças.
+9. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
 
 ## Limites do estudo
 

@@ -30,6 +30,23 @@ flowchart TB
 
 **Dois cartões comparados.** O estudo compara o cartão do benefício do INSS (Dona Cida) com o cartão múltiplo ou consignado que chega com o empréstimo (Seu Valdir), porque a regra de desbloqueio muda conforme o tipo (ver a seção "Mesmo problema, dois cartões").
 
+**Onde cada persona fica.** Posição estimada a partir das pesquisas, não medida.
+
+```mermaid
+quadrantChart
+    title Familiaridade digital e barreira até o primeiro uso
+    x-axis Pouca familiaridade digital --> Muita familiaridade digital
+    y-axis Pouca barreira --> Muita barreira
+    quadrant-1 Barreira de regra ou acesso
+    quadrant-2 Foco principal do estudo
+    quadrant-3 Fora do problema
+    quadrant-4 Anti-persona
+    Dona Cida: [0.15, 0.88]
+    Seu Valdir: [0.45, 0.62]
+    Marcia pelo pai: [0.78, 0.66]
+    Julia: [0.90, 0.10]
+```
+
 ## Dados que valem para todas
 
 | Dado | Valor | Fonte |

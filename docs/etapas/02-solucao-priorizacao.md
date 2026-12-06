@@ -45,6 +45,25 @@ Situação em 06/12/2026. Primeira versão da priorização, aberta à revisão.
 
 Fora da lista: mudar a biometria presencial do benefício e consertar o login do app. As duas ficaram fora do escopo na etapa 0.
 
+**Mapa das soluções:** cada frente e as soluções que a atendem. A regra única é a base das soluções de instrução.
+
+```mermaid
+flowchart LR
+    F1["Regra única"] --> S1["S1 Regra única<br/>por tipo de cartão"]
+    F1 --> S2["S2 Instrução<br/>no envelope"]
+    F1 --> S3["S3 Consulta<br/>do atendente"]
+    F2["Caminho guiado"] --> S4["S4 Aviso de envio<br/>e entrega"]
+    F2 --> S5["S5 Cartão na<br/>tela inicial"]
+    F2 --> S6["S6 Telefone quando<br/>o app falha"]
+    F2 --> S7["S7 Preparação da<br/>ida à loja"]
+    F3["Motivo do bloqueio"] --> S8["S8 Situação<br/>com motivo"]
+    F4["Familiar e procurador"] --> S9["S9 Caminho formal<br/>de representante"]
+    S1 -. "pré-requisito" .-> S2
+    S1 -. "pré-requisito" .-> S3
+    S1 -. "pré-requisito" .-> S4
+    S1 -. "pré-requisito" .-> S7
+```
+
 ## Alcance: quantos cartões passam por cada problema
 
 Cartões por mês na linha de base simulada, entre os enviados a quem quer o cartão (2.010 do benefício e 5.580 do empréstimo).
@@ -175,12 +194,40 @@ Referência de outro mecanismo não conta. Exemplo: agendamento que reduz faltas
 
 ![RICE revisado, cartão do empréstimo](../img/rice-emprestimo.svg)
 
+**Valor contra esforço, cartão do empréstimo.** Valor = alcance × impacto × confiança, relativo à maior solução. Esforço em pessoas-mês, de 0,5 a 5.
+
+```mermaid
+quadrantChart
+    title Valor e esforço das soluções, cartão do empréstimo
+    x-axis Pouco esforço --> Muito esforço
+    y-axis Pouco valor --> Muito valor
+    quadrant-1 Projetos grandes
+    quadrant-2 Fazer primeiro
+    quadrant-3 Rápidos e pequenos
+    quadrant-4 Evitar por ora
+    S4 Aviso de envio: [0.40, 0.95]
+    S3 Consulta do atendente: [0.60, 0.46]
+    S1 Regra única: [0.40, 0.31]
+    S5 Tela inicial: [0.20, 0.31]
+    S2 Envelope: [0.10, 0.24]
+    S6 Telefone: [0.60, 0.22]
+    S7 Ida à loja: [0.10, 0.07]
+    S8 Motivo: [0.40, 0.05]
+    S9 Familiar: [0.95, 0.03]
+```
+
 ### Leitura da revisão
 
 - **O aviso de envio e entrega é a solução mais bem sustentada.** É a única com efeito medido sobre a ativação no mesmo mecanismo (ICICI, de 3,6% para 7,6%). Sobe para 1º no empréstimo e 3º no benefício.
 - **O envelope continua no topo do benefício, mas por outro motivo.** A confiança subiu, porque a FAQ oficial mostra que a correspondência fala com quem tem app. O impacto caiu, porque a única referência mostra ganho pequeno (+1 a 3%). Ele lidera porque é barato e chega a quem não tem app.
 - **A regra única perdeu confiança, não importância.** Ninguém mediu o efeito de alinhar canais, mas continua sendo pré-requisito do envelope, do aviso e da loja.
 - **Nenhuma nota chegou a 100% de confiança.** Todo o ranking é hipótese a validar em teste, com a ativação medida em 10, 20 e 30 dias.
+
+**A barreira que sustenta o telefone e o papel:**
+
+![Gráfico do Procon-SP: 53,94% dos idosos já deixaram de conseguir contatar uma empresa porque ela trabalhava só por aplicativo](../img/prints/procon-grafico.png)
+
+*Print do relatório do Procon-SP, Pesquisa Pessoa Idosa 2026 (set/2026, 812 pessoas com 60 anos ou mais), página 10.*
 
 ### Pesquisa de referência: taxas de mercado
 
@@ -206,6 +253,14 @@ O dado da TSYS reforça a janela de 30 dias da métrica principal: quem não ati
 | Carteira do cartão consignado do banco | R$ 2,36 bilhões, contra R$ 55 milhões do cartão de crédito comum | Prospecto F-1 da Agi Inc. na SEC, dados de 30/09/2025 |
 
 **Receita bruta estimada por cartão ativo, por ano** (cálculo do estudo; a faixa usa de 50% a 100% do gasto médio nacional, porque o público tende a gastar menos):
+
+```mermaid
+flowchart LR
+    E["Cartão emitido<br/>e enviado"] --> P{"Chega ao<br/>primeiro uso?"}
+    P -- "Não" --> Z["R$ 0 de receita<br/>emissão e envio já pagos"]
+    P -- "Sim, crédito" --> C["R$ 104 a R$ 209 por ano<br/>de intercâmbio<br/>R$ 212 a R$ 317 com anuidade"]
+    P -- "Sim, débito" --> D["R$ 16 a R$ 31 por ano<br/>de intercâmbio"]
+```
 
 | Cartão | Intercâmbio | Com anuidade | Cartão emitido e nunca usado |
 |---|---|---|---|

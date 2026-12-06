@@ -22,6 +22,22 @@ timeline
     00h15 : Soluções candidatas e priorização RICE
     18h29 : Jornada enxuta, impacto ancorado e receita do cartão
     18h35 : RICE revisado e três entregáveis finais
+    18h48 : Regra única de desbloqueio por tipo de cartão
+    19h22 : Regra única validada
+```
+
+**Como o problema foi se estreitando:**
+
+```mermaid
+flowchart TD
+    A["Autosserviço de cartão<br/>(rascunho)"] --> B["Desbloqueio e ativação<br/>(recorte, 22h37)"]
+    B --> C["Instrução contraditória entre canais<br/>(fontes públicas, 22h46)"]
+    C --> D["Acesso ao app como fator<br/>(relatos, 22h51)"]
+    D --> E["165 avaliações do caminho até o primeiro uso<br/>(funil dos dados, 23h23)"]
+    E --> F["Problema em uma frase<br/>e quatro frentes (23h40)"]
+    F --> G["Primeiro uso em 30 dias<br/>63,2% na linha de base (23h45)"]
+    G --> H["Nove soluções, RICE por cartão<br/>(00h15 e 18h35)"]
+    H --> I["Regra única como base<br/>(18h48)"]
 ```
 
 ## 05/12/2026
@@ -252,8 +268,24 @@ timeline
 
 **Decisões do dono do estudo:** três entregáveis finais (protótipo do app em HTML no repositório, peças físicas e mensagens, proposta de uma página), com um banco fictício. Em paralelo, desenvolver a regra única, a jornada futura, os textos ao cliente e o esqueleto da especificação.
 
+### 17. 18:48 · Regra única de desbloqueio
+
+**Pergunta:** qual regra todos os canais devem seguir?
+
+**O que se fez:** as oito fontes oficiais e públicas foram postas lado a lado. Os quatro tipos de cartão viraram uma tabela de decisão com canal principal, plano B, o que levar e a senha, mais as situações que não são desbloqueio (atraso, senha errada, cartão oculto, débito sem crédito, bloqueio preventivo).
+
+**O que se descobriu:** o banco usa dois critérios diferentes para indicar o canal: a FAQ separa por conta digital, e as respostas separam por tipo de cartão. A regra proposta junta os dois. A senha pode chegar numa segunda carta, separada do cartão.
+
+**Decisões de desenho, a validar com o dono do estudo:** telefone único de desbloqueio; telefone como plano B oficial do cartão do empréstimo; segunda via com a regra do cartão original; familiar ou procurador como plano B do benefício sem conta.
+
+### 18. 19:22 · Validação da regra única
+
+**Decisões do dono do estudo:** um telefone de desbloqueio por tipo de cartão (empréstimo e benefício); telefone ou loja como plano B do cartão do empréstimo; segunda via com a regra do cartão original; atendimento agendado como plano B do benefício sem conta.
+
+**Consequência:** o telefone do benefício não desbloqueia, agenda. O primeiro desbloqueio continua presencial, mas o cliente sai de casa sabendo que aquela loja resolve o cartão dele.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
-- **Em andamento:** regra única por tipo de cartão, jornada futura, textos ao cliente e esqueleto da especificação.
+- **Em andamento:** jornada futura, textos ao cliente e esqueleto da especificação. A regra única está validada.
 - **Próximo passo:** protótipo do app, peças físicas e mensagens, e proposta de uma página.
