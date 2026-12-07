@@ -336,8 +336,15 @@ flowchart TD
 
 **Aprendizado:** perguntas de decisão precisam de exemplo no enunciado quando usam termos de produto.
 
+### 25. 07/12 · Protótipo do app e nome do banco
+
+**O que se fez:** primeira versão do protótipo em HTML (`docs/prototipo/index.html`), com as duas jornadas (empréstimo: desbloqueio no app; benefício: agendamento na loja), botão Ouvir, plano B, status com motivo e "Não pedi este cartão".
+
+**Decisão:** o dono do estudo trocou o nome do banco fictício de Banco Sereno para **Banco Ágil**. Documentos, script e peças foram atualizados; os registros de decisão antigos mantêm o nome anterior como histórico. A identidade visual continua própria, sem elementos do Agibank.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
 - **Em andamento:** especificação das outras partes (regra e telefones, app, bastidores). Os avisos, a carta e o vídeo estão especificados.
-- **Próximo passo:** protótipo do app, peças físicas e mensagens, e proposta de uma página.
+- **Em andamento:** protótipo do app (primeira versão feita, falta revisar no navegador).
+- **Próximo passo:** revisar o protótipo, peças físicas e mensagens, e proposta de uma página.

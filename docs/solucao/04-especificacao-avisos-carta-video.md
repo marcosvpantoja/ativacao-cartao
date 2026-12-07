@@ -2,7 +2,7 @@
 
 Versão 1, de 06/12/2026. Escopo escolhido pelo dono do estudo: só o bloco de comunicação. As partes de regra e telefones, app e bastidores (atendente, agenda, procurador) ficam para uma próxima versão. Cada item tem uma **história** (quem precisa, o quê, por quê) e **critérios de aceite** (como testar), no formato Dado, Quando, Então.
 
-Os textos exatos estão em [`03-textos-ao-cliente.md`](03-textos-ao-cliente.md). A regra de qual canal vale para cada cartão está em [`01-regra-unica.md`](01-regra-unica.md). O banco é o Banco Sereno, fictício.
+Os textos exatos estão em [`03-textos-ao-cliente.md`](03-textos-ao-cliente.md). A regra de qual canal vale para cada cartão está em [`01-regra-unica.md`](01-regra-unica.md). O banco é o Banco Ágil, fictício.
 
 ```mermaid
 flowchart LR

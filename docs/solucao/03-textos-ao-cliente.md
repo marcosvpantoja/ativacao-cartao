@@ -2,7 +2,7 @@
 
 Versão 1, de 06/12/2026. São os textos de todas as mensagens da [jornada futura](02-jornada-futura.md), escritos a partir da [regra única](01-regra-unica.md). Servem de base para as peças físicas e para o protótipo, onde ganham o desenho final.
 
-**Banco fictício: Banco Sereno.** O estudo não usa a marca do Agibank nem uma imitação dela. Um protótipo de banco publicado na internet com a marca real, ou com uma parecida, pode ser usado para enganar clientes reais, e marca é propriedade de quem a registrou. O Agibank continua citado no texto do estudo como banco de referência. Os telefones abaixo são fictícios.
+**Banco fictício: Banco Ágil.** O estudo não usa a marca do Agibank nem uma imitação dela. Um protótipo de banco publicado na internet com a marca real, ou com uma parecida, pode ser usado para enganar clientes reais, e marca é propriedade de quem a registrou. O Agibank continua citado no texto do estudo como banco de referência. Os telefones abaixo são fictícios.
 
 ## 1. Regras de escrita
 
@@ -22,7 +22,7 @@ Versão 1, de 06/12/2026. São os textos de todas as mensagens da [jornada futur
 ```mermaid
 sequenceDiagram
     autonumber
-    participant B as Banco Sereno
+    participant B as Banco Ágil
     participant C as Dona Cida (benefício, sem app)
     B->>C: WhatsApp e SMS: cartão enviado
     B->>C: Carta no envelope: 3 passos e telefone
@@ -37,7 +37,7 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     autonumber
-    participant B as Banco Sereno
+    participant B as Banco Ágil
     participant V as Seu Valdir (empréstimo, com app)
     B->>V: Push, WhatsApp e SMS: cartão enviado, com "não pedi"
     B->>V: Carta no envelope: 3 passos, QR Code e telefone
@@ -61,25 +61,25 @@ Se o cliente não desbloquear em 7 dias, entra o lembrete do dia 7.
 
 | Momento | WhatsApp | SMS (sem acento, até 160 caracteres) |
 |---|---|---|
-| Envio | Cida, seu cartão do benefício foi enviado e chega em até 10 dias. 📬 Para desbloquear, é preciso ir a uma loja do Banco Sereno com documento com foto. Quando ele chegar, a gente te ajuda a marcar a hora. Não pediu este cartão? Toque em **Não pedi**. [Botões: Acompanhar entrega · Não pedi] | Banco Sereno: Cida, seu cartao do beneficio foi enviado. Para desbloquear, va a uma loja com documento com foto. Duvidas: 0800 000 0002 |
-| Entrega | Cida, seu cartão chegou! 🎉 Veja neste vídeo de 1 minuto como desbloquear. Depois é só marcar a hora na loja. [Vídeo] [Botões: Marcar hora · Ligar 0800 000 0002] | Banco Sereno: Cida, seu cartao chegou. Ligue 0800 000 0002 para marcar hora na loja que desbloqueia. Leve documento com foto. |
-| Dia 7 sem desbloqueio | Cida, seu cartão ainda está bloqueado. Quer marcar a hora na loja agora? É rápido. [Botões: Marcar hora · Não consigo ir] | Banco Sereno: Cida, seu cartao ainda esta bloqueado. Marque hora na loja pelo 0800 000 0002. O atendimento e rapido. |
-| Horário marcado | Pronto, Cida! Sua hora está marcada: **Loja Centro**, Rua das Flores, 120. **Sexta, 12/12, às 10h.** Leve o cartão e um documento com foto. [Botões: Ver no mapa · Remarcar] | Banco Sereno: Cida, marcado! Loja Centro, R. das Flores 120, dia 12/12 as 10h. Leve o cartao e documento com foto. |
-| Véspera | Cida, amanhã às 10h você vai à Loja Centro. Leve o cartão e um documento com foto. [Botões: Confirmar · Remarcar] | Banco Sereno: Cida, amanha as 10h na Loja Centro. Leve o cartao e documento com foto. Remarcar: 0800 000 0002 |
-| Desbloqueado | Seu cartão está desbloqueado, Cida! Na primeira compra, use o chip e a senha que você criou. | Banco Sereno: Cida, cartao desbloqueado! Na primeira compra, use o chip e a senha que voce criou. |
+| Envio | Cida, seu cartão do benefício foi enviado e chega em até 10 dias. 📬 Para desbloquear, é preciso ir a uma loja do Banco Ágil com documento com foto. Quando ele chegar, a gente te ajuda a marcar a hora. Não pediu este cartão? Toque em **Não pedi**. [Botões: Acompanhar entrega · Não pedi] | Banco Ágil: Cida, seu cartao do beneficio foi enviado. Para desbloquear, va a uma loja com documento com foto. Duvidas: 0800 000 0002 |
+| Entrega | Cida, seu cartão chegou! 🎉 Veja neste vídeo de 1 minuto como desbloquear. Depois é só marcar a hora na loja. [Vídeo] [Botões: Marcar hora · Ligar 0800 000 0002] | Banco Ágil: Cida, seu cartao chegou. Ligue 0800 000 0002 para marcar hora na loja que desbloqueia. Leve documento com foto. |
+| Dia 7 sem desbloqueio | Cida, seu cartão ainda está bloqueado. Quer marcar a hora na loja agora? É rápido. [Botões: Marcar hora · Não consigo ir] | Banco Ágil: Cida, seu cartao ainda esta bloqueado. Marque hora na loja pelo 0800 000 0002. O atendimento e rapido. |
+| Horário marcado | Pronto, Cida! Sua hora está marcada: **Loja Centro**, Rua das Flores, 120. **Sexta, 12/12, às 10h.** Leve o cartão e um documento com foto. [Botões: Ver no mapa · Remarcar] | Banco Ágil: Cida, marcado! Loja Centro, R. das Flores 120, dia 12/12 as 10h. Leve o cartao e documento com foto. |
+| Véspera | Cida, amanhã às 10h você vai à Loja Centro. Leve o cartão e um documento com foto. [Botões: Confirmar · Remarcar] | Banco Ágil: Cida, amanha as 10h na Loja Centro. Leve o cartao e documento com foto. Remarcar: 0800 000 0002 |
+| Desbloqueado | Seu cartão está desbloqueado, Cida! Na primeira compra, use o chip e a senha que você criou. | Banco Ágil: Cida, cartao desbloqueado! Na primeira compra, use o chip e a senha que voce criou. |
 | "Não consigo ir" | Tudo bem, Cida. Um familiar pode ajudar com uma procuração. Ligue no 0800 000 0002 que explicamos o que é preciso. | |
 
 ### 3.2 Cartão do empréstimo (Seu Valdir)
 
 | Momento | Push do app | WhatsApp | SMS |
 |---|---|---|---|
-| Envio | Seu cartão foi enviado. Não pediu? Toque aqui. | Valdir, seu cartão de crédito foi enviado e chega em até 10 dias. Quando chegar, você desbloqueia no app, na tela inicial. Não pediu este cartão? Toque em **Não pedi**. [Botões: Acompanhar · Não pedi] | Banco Sereno: Valdir, seu cartao foi enviado. Ao chegar, desbloqueie no app. Nao pediu este cartao? Ligue 0800 000 0001 |
-| Entrega | Seu cartão chegou! Desbloqueie agora. | Valdir, seu cartão chegou! Abra o app e toque em **Desbloquear**, logo na tela inicial. Veja como no vídeo. [Vídeo] [Botões: Abrir o app · O app não abre] | Banco Sereno: Valdir, seu cartao chegou. Desbloqueie no app, na tela inicial. Se o app falhar: 0800 000 0001 ou uma loja. |
-| Dia 7 sem desbloqueio | Seu cartão ainda está bloqueado. Leva 2 minutos. | Valdir, seu cartão ainda está bloqueado. Leva 2 minutos no app. Se o app não abrir, ligue 0800 000 0001. | Banco Sereno: Valdir, seu cartao ainda esta bloqueado. Abra o app ou ligue 0800 000 0001. Leva 2 minutos. |
+| Envio | Seu cartão foi enviado. Não pediu? Toque aqui. | Valdir, seu cartão de crédito foi enviado e chega em até 10 dias. Quando chegar, você desbloqueia no app, na tela inicial. Não pediu este cartão? Toque em **Não pedi**. [Botões: Acompanhar · Não pedi] | Banco Ágil: Valdir, seu cartao foi enviado. Ao chegar, desbloqueie no app. Nao pediu este cartao? Ligue 0800 000 0001 |
+| Entrega | Seu cartão chegou! Desbloqueie agora. | Valdir, seu cartão chegou! Abra o app e toque em **Desbloquear**, logo na tela inicial. Veja como no vídeo. [Vídeo] [Botões: Abrir o app · O app não abre] | Banco Ágil: Valdir, seu cartao chegou. Desbloqueie no app, na tela inicial. Se o app falhar: 0800 000 0001 ou uma loja. |
+| Dia 7 sem desbloqueio | Seu cartão ainda está bloqueado. Leva 2 minutos. | Valdir, seu cartão ainda está bloqueado. Leva 2 minutos no app. Se o app não abrir, ligue 0800 000 0001. | Banco Ágil: Valdir, seu cartao ainda esta bloqueado. Abra o app ou ligue 0800 000 0001. Leva 2 minutos. |
 | "O app não abre" | | Sem problema. Você pode desbloquear pelo telefone 0800 000 0001, com o cartão e o CPF em mãos, ou em qualquer loja, com documento com foto. | |
 | Desbloqueado | Cartão desbloqueado. Boas compras! | Pronto, Valdir! Cartão desbloqueado. Na primeira compra, use o chip e a senha. | |
-| Função crédito pausada | O crédito do cartão está pausado. Veja o motivo. | Valdir, o crédito do seu cartão está pausado porque há uma parcela em atraso. Quando ela for paga, o crédito volta em até 2 dias. O débito continua funcionando. [Botões: Ver parcela · Falar com a gente] | Banco Sereno: Valdir, a funcao credito esta pausada por parcela em atraso. Pague e ela volta em ate 2 dias. Ajuda: 0800 000 0001 |
-| Cancelado por "não pedi" | | Cancelamos o cartão final 4821, como você pediu. Nenhuma cobrança será feita. | Banco Sereno: Valdir, cancelamos o cartao final 4821 como voce pediu. Nenhuma cobranca sera feita. |
+| Função crédito pausada | O crédito do cartão está pausado. Veja o motivo. | Valdir, o crédito do seu cartão está pausado porque há uma parcela em atraso. Quando ela for paga, o crédito volta em até 2 dias. O débito continua funcionando. [Botões: Ver parcela · Falar com a gente] | Banco Ágil: Valdir, a funcao credito esta pausada por parcela em atraso. Pague e ela volta em ate 2 dias. Ajuda: 0800 000 0001 |
+| Cancelado por "não pedi" | | Cancelamos o cartão final 4821, como você pediu. Nenhuma cobrança será feita. | Banco Ágil: Valdir, cancelamos o cartao final 4821 como voce pediu. Nenhuma cobranca sera feita. |
 
 O prazo de 2 dias para o crédito voltar é ilustrativo. A regra real do banco não é pública.
 
@@ -119,7 +119,7 @@ Um vídeo de cerca de 1 minuto por tipo de cartão, enviado na entrega. Vertical
 
 | Tempo | Cartão do benefício | Cartão do empréstimo |
 |---|---|---|
-| 0 a 10 s | "Oi! Seu cartão do Banco Sereno chegou. Vamos desbloquear juntos?" | Igual |
+| 0 a 10 s | "Oi! Seu cartão do Banco Ágil chegou. Vamos desbloquear juntos?" | Igual |
 | 10 a 25 s | "Passo 1: ligue para o número que está na carta e escolha a loja e a hora." | "Passo 1: abra o app. O cartão aparece logo na tela inicial." |
 | 25 a 40 s | "Passo 2: no dia marcado, leve o cartão e um documento com foto." | "Passo 2: toque em Desbloquear, confirme os números do cartão e crie a senha." |
 | 40 a 52 s | "Passo 3: na loja, você confirma sua digital e cria a senha." | "Se o app não abrir, ligue para o número da carta ou vá a uma loja." |

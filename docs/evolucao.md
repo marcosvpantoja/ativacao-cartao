@@ -215,3 +215,9 @@ timeline
 | Cartão cancelado por "Não pedi" | Só na métrica | Sai do denominador, não recebe carta nem avisos e deixa registro de data e canal | Súmula 532 do STJ; métrica só conta quem quer o cartão |
 | Lembretes | Um lembrete no dia 7 | No máximo um por semana até o dia 30, e nada depois | Evitar cobrança excessiva; precisa de teste |
 
+
+### 07/12 · Nome do banco fictício
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Nome do banco do protótipo | Banco Sereno | **Banco Ágil**, mantendo identidade própria (paleta petróleo e areia, sem logo, cores ou tom do Agibank) | Escolha do dono do estudo. O nome lembra a palavra do mercado, então a regra de não imitar a marca real continua valendo |

@@ -1,4 +1,4 @@
-"""Rascunho visual da carta do envelope (Banco Sereno, fictício). Gera docs/img/pecas/*.svg."""
+"""Rascunho visual da carta do envelope (Banco Ágil, fictício). Gera docs/img/pecas/*.svg."""
 from pathlib import Path
 from xml.sax.saxutils import escape as e
 
@@ -39,7 +39,7 @@ def carta(nome, tipo, cor_tipo, saudacao, passos, telefone, plano_b, rodape):
     c += f"<rect x='0' y='0' width='{w}' height='14' fill='{cor_tipo}'/>"
     for x, y, r in [(470, 64, -15), (512, 104, 20), (40, 840, 8)]:
         c += ramo(x, y, r, PETROLEO)
-    c += f"<text x='40' y='70' {SANS} font-size='20' font-weight='700' fill='{PETROLEO}'>Banco Sereno</text>"
+    c += f"<text x='40' y='70' {SANS} font-size='20' font-weight='700' fill='{PETROLEO}'>Banco Ágil</text>"
     c += f"<text x='40' y='96' {SANS} font-size='15' fill='{TEXTO}'>{e(tipo)}</text>"
     c += f"<text x='40' y='170' {CURSIVA} font-size='46' fill='{PETROLEO}'>{e(saudacao)}</text>"
     c += f"<path d='M40,190 h200 m10,0 c6,-8 14,-8 20,0 c6,8 14,8 20,0 m10,0 h200' stroke='{PETROLEO}' stroke-width='1.5' fill='none'/>"
@@ -70,7 +70,7 @@ carta("carta-beneficio.svg", "Cartão do benefício do INSS", "#C9C1EA", "Cida, 
       "0800 000 0002", "Não pode ir à loja? Ligue: explicamos como um familiar pode ajudar.",
       "Não pediu este cartão? Ligue no mesmo número. Nada será cobrado.")
 carta("carta-emprestimo.svg", "Cartão de crédito do empréstimo", "#A9D6E5", "Valdir, seu cartão chegou!",
-      [("Abra o app do Banco Sereno", "O cartão aparece logo na tela inicial."),
+      [("Abra o app do Banco Ágil", "O cartão aparece logo na tela inicial."),
        ("Toque em Desbloquear", "Confirme os números do cartão e crie a senha."),
        ("Faça a primeira compra", "Use o chip e a senha que você criou.")],
       "0800 000 0001", "O app não abriu? Ligue no número acima ou vá a uma loja com documento.",
