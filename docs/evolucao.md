@@ -360,3 +360,4 @@ timeline
 | Tags | Nenhuma | `v0.1-descoberta` a `v0.6-proposta-e-experimento` e `v1.0` | Pedido do dono do estudo |
 | Tópicos do repositório | Nenhum | 16 tópicos e descrição | Descoberta do repositório no GitHub |
 | README | "Resposta em uma imagem" | Capa e resumo no topo; a resposta é uma referência ao PDF | Pedido do dono do estudo |
+| Tags | Seis marcos e a v1.0 | Mais uma tag por commit: `etapa-01` a `etapa-30` | Pedido do dono do estudo: cada commit em uma tag |

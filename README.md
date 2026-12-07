@@ -227,6 +227,8 @@ Três meses de piloto detectam ganhos de 4 pontos ou mais; o cenário cauteloso 
 
 ## Como o estudo foi feito
 
+**O histórico do Git é o estudo, etapa por etapa.** Cada commit é uma etapa do projeto e tem uma tag, de `etapa-01-enquadramento` a `etapa-30-registro-das-tags`, na ordem em que o estudo foi feito. Seis marcos agrupam as etapas em versões (`v0.1-descoberta`, `v0.2-solucao`, `v0.3-marca`, `v0.4-prototipo`, `v0.5-pecas`, `v0.6-proposta-e-experimento`) e a `v1.0` é o estudo completo. Veja a lista em [Tags](https://github.com/marcosvpantoja/ativacao-cartao/tags) e as versões em [Releases](https://github.com/marcosvpantoja/ativacao-cartao/releases).
+
 O raciocínio, passo a passo, está na [`linha-do-tempo.md`](docs/linha-do-tempo.md), e cada decisão, com o antes, o depois, o motivo e a fonte, em [`evolucao.md`](docs/evolucao.md). Elas mostram também os desvios: as versões da marca que foram recusadas, os erros achados na conferência e o que foi decidido não fazer.
 
 ## Páginas publicadas

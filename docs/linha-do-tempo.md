@@ -516,6 +516,12 @@ flowchart TD
 
 **Cuidado com o envio forçado:** quem tivesse clonado o repositório antes ficaria com um histórico diferente. A cópia do histórico original ficou só na máquina local, na branch `backup/historico-original`, sem ser enviada ao GitHub.
 
+### 42. 07/12 · Uma tag por commit
+
+**O que aconteceu:** o dono do estudo pediu que cada commit fosse organizado em uma tag.
+
+**O que se fez:** cada um dos 30 commits, um por etapa do projeto, recebeu uma tag `etapa-NN-nome`, de `etapa-01-enquadramento` a `etapa-30-registro-das-tags`. As seis tags de versão por marco e a `v1.0` continuam, como agrupamento das etapas. As tags têm a data do commit e como mensagem o título da etapa.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
