@@ -522,9 +522,31 @@ flowchart TD
 
 **O que se fez:** cada um dos 30 commits, um por etapa do projeto, recebeu uma tag `etapa-NN-nome`, de `etapa-01-enquadramento` a `etapa-30-registro-das-tags`. As seis tags de versão por marco e a `v1.0` continuam, como agrupamento das etapas. As tags têm a data do commit e como mensagem o título da etapa.
 
+### 43. 07/12 · Estimativa financeira do problema
+
+**O que aconteceu:** o dono do estudo pediu para explicar o problema, os dados, a solução e o impacto, e depois o custo do problema. Pediu então números de impacto financeiro, e que eles entrassem no README em uma seção detalhada e em um material só sobre essa estimativa, baseado nos dados que o estudo já tem.
+
+**O que se fez:**
+- **Conferência antes de responder:** ao citar os valores por cartão, faltava dizer a base. Foram relidos o README, o plano de experimento e a priorização. O valor é **por ano**, é **receita bruta** e é **teto** (supõe função crédito).
+- **Conta refeita a partir da base simulada:** o novo `scripts/estimar_impacto.py` lê `data/sintetico/baseline.csv` e calcula cartões parados, receita por cenário, mix crédito e débito e contatos humanos. Os números do material saem dele.
+- **Material novo:** [`07-estimativa-financeira.md`](1-descoberta/07-estimativa-financeira.md), com a conta passo a passo, dois gráficos, a sensibilidade ao tipo de cartão e ao mix, os limites e a lista de dados que faltam.
+- **README:** a linha "Valor" do resumo foi reescrita e o capítulo 11 ganhou a seção "O impacto financeiro em detalhe".
+
+```mermaid
+flowchart LR
+    A["Base simulada<br/>10.000 por mês"] --> B["33.492 cartões<br/>parados por ano"]
+    B --> C["R$ 3,5 a 10,6 mi<br/>teto do problema"]
+    B --> D["+4 pontos<br/>3.644 cartões"]
+    D --> E["R$ 379 mil a 1,16 mi<br/>por ano"]
+```
+
+**O que o estudo mostra:** 36,8% dos cartões enviados a quem quer não chegam ao uso; o teto da receita perdida é de R$ 3,5 a 10,6 milhões por ano para cada 10.000 cartões enviados por mês. A solução, no cenário médio, recupera 11% disso. Só a receita tem valor em reais: o custo por contato, o custo de emissão e o custo da solução não existem no estudo, e o material diz isso.
+
+**Registro:** [`1-descoberta/07-estimativa-financeira.md`](1-descoberta/07-estimativa-financeira.md).
+
 ### Onde o estudo está
 
-- **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
+- **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas, a linha de base simulada e ancorada e a estimativa financeira do problema.
 - **Feito na solução:** regra única, jornada futura, textos ao cliente e especificação dos avisos, da carta e do vídeo.
 - **Feito na marca e no produto:** livro de marca do Ágil (26 lâminas), wireframes do app (18 telas, 7 fluxos), design system (tokens e 13 componentes) e protótipo em alta definição, navegável.
 - **Feito nas peças:** carta, envelope, mensagens e roteiro do vídeo com a marca do Ágil.

@@ -103,6 +103,23 @@ def cartoes(nome, titulo, sub, itens, fonte_txt):
     (DESTINO / nome).write_text(svg(w, h, c, titulo), encoding="utf-8")
 
 
+def faixas(nome, titulo, sub, itens, maximo, fonte_txt):
+    """itens: (rotulo, minimo, maximo, rotulo_valor, cor). Barras de faixa (mínimo a máximo), horizontais."""
+    esq, larg, alt_b, passo = 250, 440, 20, 46
+    h = 100 + passo * len(itens) + 40
+    c = t(24, 36, titulo, 18, peso=600) + t(24, 60, sub, 13, TEXTO2)
+    c += f"<line x1='{esq}' y1='82' x2='{esq}' y2='{h - 44}' stroke='{GRADE}'/>"
+    for i, (rot, lo, hi, txt, cor) in enumerate(itens):
+        y = 92 + i * passo
+        x0 = esq + larg * lo / maximo
+        w = larg * (hi - lo) / maximo
+        c += t(esq - 12, y + 15, rot, 13, anc="end")
+        c += barra_h(x0, y, w, alt_b, cor, f"{rot}: {txt}")
+        c += t(x0 + w + 8, y + 15, txt, 13, peso=600)
+    c += t(24, h - 18, fonte_txt, 11, TEXTO2)
+    (DESTINO / nome).write_text(svg(800, h, c, titulo), encoding="utf-8")
+
+
 def main():
     DESTINO.mkdir(parents=True, exist_ok=True)
     etapas("funil-google-play.svg", "Da avaliação negativa ao desbloqueio",
@@ -138,6 +155,17 @@ def main():
             ("Desbloqueados", "5.841", "80%"), ("Primeiro uso em 30 dias", "4.799", "63,2% dos enviados")],
            "Fonte: scripts/simular_baseline.py, semente 2026. Etapa 1.")
 
+    barras("parados-por-ano.svg", "Onde ficam os 33.492 cartões parados em um ano",
+           "Cartões enviados a quem quer, sem primeiro uso em 30 dias; 10.000 enviados por mês, números simulados",
+           [("Tentaram e não desbloquearam", 17088), ("Desbloquearam e não usaram", 12504), ("Não receberam o cartão", 3900)], 18000,
+           fonte_txt="Fonte: scripts/estimar_impacto.py sobre data/sintetico/baseline.csv (12 meses iguais ao mês simulado).")
+    faixas("receita-cenarios.svg", "O problema inteiro e o que cada cenário recupera",
+           "Receita bruta por ano, em milhões de reais; teto: todos os cartões com função crédito",
+           [("Problema inteiro (33.492 cartões)", 3.48, 10.62, "R$ 3,5 a 10,6 mi", LARANJA),
+            ("Cenário otimista (+6 pontos)", 0.57, 1.73, "R$ 0,57 a 1,73 mi", AZUL),
+            ("Cenário médio (+4 pontos)", 0.38, 1.16, "R$ 0,38 a 1,16 mi", AZUL),
+            ("Cenário cauteloso (+2 pontos)", 0.19, 0.58, "R$ 0,19 a 0,58 mi", AZUL)], 12,
+           "Fonte: scripts/estimar_impacto.py; valor por cartão em docs/2-solucao/00-priorizacao.md.")
 
     barras("rice-beneficio.svg", "Prioridade no cartão do benefício (RICE revisado)",
            "Alcance × impacto × confiança ÷ esforço; alcance da linha de base simulada",

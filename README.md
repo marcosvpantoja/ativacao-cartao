@@ -10,7 +10,7 @@ Uma parte dos cartões entregues nunca é usada, porque o cliente não sabe qual
 | **Ponto de partida** | 63,2% de primeiro uso em 30 dias, na linha de base simulada (faixa de 57% a 69%) |
 | **Solução** | Regra única por tipo de cartão, avisos, carta e envelope, app simplificado para a terceira idade |
 | **Entregáveis** | [Protótipo navegável](https://marcosvpantoja.github.io/ativacao-cartao/5-prototipo/index.html) · [peças físicas e mensagens](https://marcosvpantoja.github.io/ativacao-cartao/6-pecas/index.html) · [proposta de uma página](docs/7-proposta/proposta-de-uma-pagina.pdf) |
-| **Valor** | Cada ponto a mais no primeiro uso vale cerca de 911 cartões por ano, entre R$ 95 mil e R$ 290 mil de receita bruta, se forem cartões de crédito. É uma estimativa com médias nacionais |
+| **Valor** | Para cada 10.000 cartões enviados por mês, **33.492 cartões por ano** ficam sem primeiro uso, o que deixa de gerar **R$ 3,5 a 10,6 milhões** de receita bruta (teto). Cada ponto a mais vale 911 cartões, ou R$ 95 a 290 mil; o cenário médio (+4 pontos) vale **R$ 379 mil a 1,16 milhão por ano**. Estimativa com volume simulado e médias nacionais: [veja a conta](docs/1-descoberta/07-estimativa-financeira.md) |
 | **Como provar** | Piloto de três meses com sorteio por cartão e três cenários de meta (+2, +4 e +6 pontos) |
 | **Limite** | Nenhum teste com pessoas e nenhum dado interno do banco: o que é simulado ou hipótese está marcado |
 
@@ -201,6 +201,49 @@ A carta (frente e verso), o envelope, os avisos de envio, entrega, dia 7 e "não
 
 **O valor.** Um cartão parado rende zero, e a emissão e o envio já foram pagos. Um cartão de crédito ativo rende de R$ 104 a R$ 209 por ano de intercâmbio, e de R$ 212 a R$ 317 com anuidade. O de débito, de R$ 16 a R$ 31. Os cálculos usam o intercâmbio de 1,71% do crédito (Banco Central) e de 50% a 100% do gasto médio por cartão ativo (Abecs e Banco Central).
 
+### O impacto financeiro em detalhe
+
+Esta é a conta completa, passo a passo. Tudo é **receita bruta e teto** (supõe cartões com função crédito), para uma escala simulada de **10.000 cartões enviados por mês**; em outro volume, os valores mudam na mesma proporção.
+
+```mermaid
+flowchart LR
+    A["7.590 por mês<br/>enviados a quem quer"] --> B["4.799 com primeiro uso<br/>(63,2%)"]
+    A --> C["2.791 parados<br/>por mês"]
+    C --> D["33.492 por ano"]
+    D --> E["x R$ 104 a 317<br/>por cartão ativo por ano"]
+    E --> F["R$ 3,5 a 10,6 milhões<br/>por ano"]
+```
+
+**1. O tamanho do problema.** Em um ano, 33.492 cartões enviados a quem quer não chegam ao primeiro uso em 30 dias (36,8%). Metade deles (17.088) é de quem tentou desbloquear e não conseguiu, e é onde a solução age. Outros 12.504 desbloquearam e não usaram, e 3.900 nem receberam o cartão. Esses últimos não são problema de desbloqueio e a solução não os recupera.
+
+![Onde ficam os 33.492 cartões parados em um ano](docs/img/parados-por-ano.svg)
+
+**2. O valor de cada cartão.** A receita por cartão ativo vem de médias nacionais: gasto anual de R$ 12.214 no crédito, intercâmbio de 1,71%, 50% a 100% do gasto médio e anuidade de R$ 8,99 por mês.
+
+| Cartão | Receita bruta por cartão ativo, por ano |
+|---|---|
+| Crédito, só intercâmbio | R$ 104 a R$ 209 |
+| Crédito, com anuidade | R$ 212 a R$ 317 |
+| Débito | R$ 16 a R$ 31 |
+
+**3. O que a solução recupera.** Cada ponto percentual de primeiro uso são 911 cartões por ano, ou R$ 95 a 290 mil.
+
+| Cenário | Ganho | Cartões a mais por ano | Receita bruta por ano | Parte do problema |
+|---|---|---|---|---|
+| Cauteloso | +2 pontos | 1.822 | R$ 189 a 578 mil | 5% |
+| **Médio** | **+4 pontos** | **3.644** | **R$ 379 mil a 1,16 milhão** | **11%** |
+| Otimista | +6 pontos | 5.466 | R$ 568 mil a 1,73 milhão | 16% |
+
+![O problema inteiro e o que cada cenário recupera](docs/img/receita-cenarios.svg)
+
+Mesmo no cenário otimista, a solução recupera menos de um sexto do problema: ela ataca o desbloqueio e o caminho até ele, não a entrega nem o uso depois do desbloqueio. Se só metade dos cartões fosse de crédito, o cenário médio cairia para R$ 219 a 634 mil por ano.
+
+**4. O atendimento.** Os mesmos cartões geram 60.576 contatos humanos por ano (1,05 por cartão ativado, e 1,50 no cartão do benefício). Cada R$ 1 de custo por contato vale R$ 60,6 mil por ano. **O custo por contato é desconhecido**, então esse ganho não entra em reais.
+
+**O que não está na conta:** custo de emissão e envio, custo por contato, custo da própria solução, margem e a parcela real de cartões de crédito. Sem eles, não há retorno nem prazo de retorno; a lista dos dados a pedir ao banco está no material completo.
+
+📄 [`docs/1-descoberta/07-estimativa-financeira.md`](docs/1-descoberta/07-estimativa-financeira.md): a conta completa, a sensibilidade ao tipo de cartão e ao mix, os limites e os dados que faltam · script: [`scripts/estimar_impacto.py`](scripts/estimar_impacto.py)
+
 **A prova.** O [plano de experimento](docs/7-proposta/plano-de-experimento.md) divide cartões novos ao acaso em dois grupos e mede o primeiro uso em 30 dias. As metas são três hipóteses, cada uma com a sua referência pública:
 
 | Cenário | Ganho | Primeiro uso | Cartões a mais por ano | Referência |
@@ -227,7 +270,7 @@ Três meses de piloto detectam ganhos de 4 pontos ou mais; o cenário cauteloso 
 
 ## Como o estudo foi feito
 
-**O histórico do Git é o estudo, etapa por etapa.** Cada commit é uma etapa do projeto e tem uma tag, de `etapa-01-enquadramento` a `etapa-30-registro-das-tags`, na ordem em que o estudo foi feito. Seis marcos agrupam as etapas em versões (`v0.1-descoberta`, `v0.2-solucao`, `v0.3-marca`, `v0.4-prototipo`, `v0.5-pecas`, `v0.6-proposta-e-experimento`) e a `v1.0` é o estudo completo. Veja a lista em [Tags](https://github.com/marcosvpantoja/ativacao-cartao/tags) e as versões em [Releases](https://github.com/marcosvpantoja/ativacao-cartao/releases).
+**O histórico do Git é o estudo, etapa por etapa.** Cada commit é uma etapa do projeto e tem uma tag, de `etapa-01-enquadramento` a `etapa-31-estimativa-financeira`, na ordem em que o estudo foi feito. Seis marcos agrupam as etapas em versões (`v0.1-descoberta`, `v0.2-solucao`, `v0.3-marca`, `v0.4-prototipo`, `v0.5-pecas`, `v0.6-proposta-e-experimento`) e a `v1.0` é o estudo completo. Veja a lista em [Tags](https://github.com/marcosvpantoja/ativacao-cartao/tags) e as versões em [Releases](https://github.com/marcosvpantoja/ativacao-cartao/releases).
 
 O raciocínio, passo a passo, está na [`linha-do-tempo.md`](docs/linha-do-tempo.md), e cada decisão, com o antes, o depois, o motivo e a fonte, em [`evolucao.md`](docs/evolucao.md). Elas mostram também os desvios: as versões da marca que foram recusadas, os erros achados na conferência e o que foi decidido não fazer.
 
@@ -249,7 +292,7 @@ Cada página tem o seu próprio endereço, sem página de entrada.
 
 ```
 docs/
-  1-descoberta/         enquadramento, evidências, relatos, dados, práticas do setor, personas e métricas
+  1-descoberta/         enquadramento, evidências, relatos, dados, práticas do setor, personas, métricas e estimativa financeira
   2-solucao/            priorização, regra única, jornada futura, textos e especificação
   3-marca/              livro de marca do Ágil (26 lâminas), abertura, fontes e fotos
   4-design-system/      tokens e componentes (agil.css) e a página do design system

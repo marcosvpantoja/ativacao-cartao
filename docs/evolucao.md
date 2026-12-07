@@ -361,3 +361,14 @@ timeline
 | Tópicos do repositório | Nenhum | 16 tópicos e descrição | Descoberta do repositório no GitHub |
 | README | "Resposta em uma imagem" | Capa e resumo no topo; a resposta é uma referência ao PDF | Pedido do dono do estudo |
 | Tags | Seis marcos e a v1.0 | Mais uma tag por commit: `etapa-01` a `etapa-30` | Pedido do dono do estudo: cada commit em uma tag |
+
+### 07/12 · Estimativa financeira
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Valor do problema | Uma frase: cada ponto vale 911 cartões, de R$ 95 a 290 mil | Conta completa: 33.492 cartões parados por ano, teto de R$ 3,5 a 10,6 milhões, três cenários, mix de crédito e atendimento | Pedido do dono do estudo: números de impacto financeiro |
+| Material | Nenhum documento só sobre o valor | `1-descoberta/07-estimativa-financeira.md`, com dois gráficos e a lista de dados que faltam | Pedido do dono do estudo |
+| Cálculo | Conta feita à mão no plano e na priorização | `scripts/estimar_impacto.py` lê a base simulada e imprime as tabelas | Os números do material precisam ser reproduzíveis |
+| Custo de atendimento | "Atendimento caro", sem número | Volume em contatos (60.576 por ano) e custo por R$ 1 de contato; sem valor em reais | O custo por contato é desconhecido e não foi inventado |
+| README | Parágrafo curto de valor | Seção detalhada no capítulo 11 e linha "Valor" do resumo reescrita | Pedido do dono do estudo |
+| Tags | `etapa-01` a `etapa-30` | Mais uma, `etapa-31-estimativa-financeira` | Cada commit é uma etapa com tag |
