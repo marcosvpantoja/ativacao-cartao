@@ -480,6 +480,14 @@ flowchart TD
 
 **Pendente:** a publicação no GitHub Pages, que depende de o dono do estudo decidir se quer.
 
+### 38. 07/12 · Publicação no GitHub Pages
+
+**O que aconteceu:** depois de explicado o que é o GitHub Pages e que não é obrigatório, o dono do estudo pediu para publicar todas as páginas, mas sem uma página de entrada que reúna tudo, só com os links separados.
+
+**O que se fez:** o Pages foi ligado na pasta `docs/` do ramo principal, com um arquivo que impede o processamento do Jekyll. Seis páginas e o PDF da proposta ficaram no ar, cada uma no seu endereço, e o endereço raiz ficou sem página, de propósito. Conferido no endereço público: todas respondem, as fontes Archivo e Poppins carregam, nenhuma imagem está quebrada e o ícone da aba aparece. Os endereços estão no README.
+
+**Por que sem página de entrada:** é uma decisão do dono do estudo; a página inicial feita antes também tinha sido removida por não ter sido pedida.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
@@ -489,4 +497,4 @@ flowchart TD
 - **Feito na proposta:** PDF de uma página para quem decide.
 - **Feito no fechamento:** plano de experimento, usabilidade por hipóteses e declaração de limites.
 - **Decidido não fazer:** teste com pessoas e especificação de regra, telefones e bastidores.
-- **Pendente:** publicação no GitHub Pages, aguardando decisão.
+- **Publicado:** seis páginas e o PDF no GitHub Pages, com endereços separados e sem página de entrada.

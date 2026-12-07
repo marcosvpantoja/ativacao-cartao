@@ -38,7 +38,7 @@ flowchart LR
 | 5. Peças físicas e mensagens: carta, envelope, SMS, WhatsApp e push (entregável) | Feito. O vídeo existe como roteiro em quadros |
 | 6. Proposta de uma página, em PDF (entregável) | Feita |
 | 7. Plano de experimento | Feito: três cenários de meta, tamanho de amostra, proteções e regra de decisão |
-| Publicação no GitHub Pages | Pendente de decisão do dono do estudo |
+| Publicação no GitHub Pages | Feita: seis páginas e o PDF, cada um com seu endereço, sem página de entrada |
 
 ## O estudo em números
 
@@ -54,6 +54,22 @@ flowchart LR
 ![Funil da Google Play até o desbloqueio](docs/img/funil-google-play.svg)
 
 ![Quatro instruções oficiais para o mesmo desbloqueio](docs/img/instrucoes-desbloqueio.svg)
+
+## Páginas publicadas
+
+Cada página tem o seu próprio endereço, sem página de entrada. O GitHub Pages serve a pasta `docs/`.
+
+| Página | Endereço |
+|---|---|
+| Protótipo do app | https://marcosvpantoja.github.io/ativacao-cartao/5-prototipo/index.html |
+| Wireframes | https://marcosvpantoja.github.io/ativacao-cartao/5-prototipo/wireframes.html |
+| Livro de marca | https://marcosvpantoja.github.io/ativacao-cartao/3-marca/index.html |
+| Abertura animada | https://marcosvpantoja.github.io/ativacao-cartao/3-marca/abertura.html |
+| Design system | https://marcosvpantoja.github.io/ativacao-cartao/4-design-system/index.html |
+| Peças físicas e mensagens | https://marcosvpantoja.github.io/ativacao-cartao/6-pecas/index.html |
+| Proposta de uma página (PDF) | https://marcosvpantoja.github.io/ativacao-cartao/7-proposta/proposta-de-uma-pagina.pdf |
+
+O endereço raiz não tem página: é proposital.
 
 ## Estrutura do repositório
 
@@ -73,7 +89,7 @@ scripts/                geradores das páginas e dos gráficos, e o conferidor d
 data/sintetico/         linha de base simulada
 ```
 
-Para ver as páginas: `python3 scripts/servir.py` e abrir, por exemplo, `http://localhost:8765/5-prototipo/index.html`. O servidor também redireciona os endereços antigos, de antes da renumeração das pastas.
+Para ver as páginas sem a internet: `python3 scripts/servir.py` e abrir, por exemplo, `http://localhost:8765/5-prototipo/index.html`. O servidor também redireciona os endereços antigos, de antes da renumeração das pastas.
 
 ## Como ler
 

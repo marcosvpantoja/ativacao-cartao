@@ -329,3 +329,10 @@ timeline
 | Especificação de regra, telefones, app e bastidores | Pendente | Não será feita; declarada como risco | Decisão do dono do estudo |
 | Prazo do piloto | Três meses | Três meses, que detecta ganhos de 4 pontos ou mais; +2 pontos pede cerca de 2,5 meses de envio | Cálculo do tamanho da amostra |
 | GitHub Pages | Previsto | Pendente de decisão | O dono do estudo não entendeu o que é nem se é obrigatório |
+
+### 07/12 · Publicação
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| GitHub Pages | Pendente de decisão | Publicado, a partir de `docs/`, com `.nojekyll` | Pedido do dono do estudo |
+| Página de entrada | Uma página inicial chegou a ser criada e removida | Nenhuma; endereço raiz sem página; links separados no README | Decisão do dono do estudo |
