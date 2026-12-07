@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ágil · abertura</title>
+<style>
+@font-face{font-family:Poppins;src:url(fontes/Poppins-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Archivo;src:url(fontes/Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}
+html,body{margin:0;height:100%;background:#003734;color:#FCFCFC;overflow:hidden}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px}
+.arco{position:fixed;border-radius:50%;border:1px solid rgba(64,255,188,.2);width:1500px;height:1500px;animation:ap 1.6s .2s both}
+.lg{display:flex;align-items:center;gap:.24em;font:600 clamp(64px,12vw,150px)/1 Poppins;letter-spacing:-.025em}
+.lg svg{height:1.02em;fill:#40FFBC;animation:cai .5s cubic-bezier(.5,0,.9,.4) both}
+.lg b{font-weight:600;animation:rev .9s .7s both cubic-bezier(.2,.7,.2,1)}
+p{margin:0;font:500 15px Archivo;font-stretch:120%;letter-spacing:.1em;color:#40FFBC;animation:rev .9s 1.5s both}
+button{font:500 13px Archivo;font-stretch:115%;background:#40FFBC;color:#003734;border:0;border-radius:99px;padding:11px 24px;cursor:pointer;animation:rev .9s 2.1s both}
+#flash{position:fixed;inset:0;background:#40FFBC;opacity:0;pointer-events:none;animation:fl .6s .45s}
+@keyframes cai{from{transform:translateY(-160%);opacity:0}55%{opacity:1}to{transform:none}}
+@keyframes rev{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes fl{0%{opacity:0}18%{opacity:.45}100%{opacity:0}}@keyframes ap{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}#flash{display:none}}
+</style></head><body>
+<i class="arco" style="left:-900px;top:-1000px"></i><i class="arco" style="right:-900px;top:-900px"></i><i class="arco" style="left:-800px;bottom:-1100px"></i><i class="arco" style="right:-800px;bottom:-1100px"></i>
+<div id="flash"></div>
+<div class="lg"><svg viewBox="0 0 106 150"><path d="M50,0 L96,0 L78.12,43.22 Q72,58 88,58 L104,58 L30,150 L41.88,105.46 Q46,90 30,90 L2,90 Z"/></svg><b>Ágil</b></div>
+<p>SEU BANCO, COM CALMA</p><button onclick="location.reload()">Repetir abertura</button>
+</body></html>

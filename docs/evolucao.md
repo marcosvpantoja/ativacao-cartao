@@ -221,3 +221,34 @@ timeline
 | Decisão | Antes | Depois | Motivo e fonte |
 |---|---|---|---|
 | Nome do banco do protótipo | Banco Sereno | **Banco Ágil**, mantendo identidade própria (paleta petróleo e areia, sem logo, cores ou tom do Agibank) | Escolha do dono do estudo. O nome lembra a palavra do mercado, então a regra de não imitar a marca real continua valendo |
+
+### 07/12 · Livro de marca
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Visual da marca | Paleta areia e petróleo, tom acolhedor | Sóbrio, cores profundas: verde-profundo, menta, névoa, abismo | Pedido do dono do estudo: é um banco |
+| Paleta | Petróleo, âmbar, lavanda, azul-gelo | Menta `#40FFBC`, verde-profundo `#003734`, névoa `#D2FCE3`, abismo `#001410`, branco, progresso `#23C48E` | Referência Kollab (Behance) indicada pelo dono do estudo |
+| Mascote | "Fagulha", raio de feltro com rosto | Cancelado. O raio é só o símbolo | Pedido do dono do estudo, com a nova referência |
+| Cor por tipo de cartão | Lavanda e azul-gelo | Empréstimo verde-profundo; benefício menta | Usar só a paleta da marca |
+| Texto sobre menta ou progresso | Livre | Menta nunca sobre fundo claro; branco nunca sobre progresso | Contraste de 1,3:1 e 2,2:1 |
+
+### 07/12 · Livro de marca refeito
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Formato do livro | Página corrida com 16 seções e desenhos | 26 lâminas na ordem e composição da referência, com fotos e mockups | Pedido do dono do estudo: réplica fiel da referência Kollab |
+| Logotipo | "ágil" em minúsculas com raio no acento | Símbolo do raio ao lado da palavra "Ágil", como o K da referência | Definição do dono do estudo |
+| Símbolo | Raio arredondado com gradiente | Raio plano de duas formas encaixadas, com junções em curva e grade de construção | Mesmo princípio de construção da referência |
+| Tipografia | Sora e Atkinson Hyperlegible | Archivo Expandida e Poppins | Aproximar da referência (Bomstad Display e Poppins) com fontes livres |
+| Imagens | Só desenhos | Fotos do Unsplash com créditos, pessoas recortadas | Pedido do dono do estudo |
+| O que não se copia | Não definido | Logotipo, textos e fotos da referência ficam de fora; a inspiração é declarada | Evitar plágio em portfólio público |
+
+### 07/12 · Revisão das peças com foto
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Tratamento de foto | Recortes de fundo, cena de tecido e outdoor fotografado | Foto dentro de forma de canto arredondado, com luz em diagonal; recorte só no retrato de estúdio | O dono do estudo aprovou apenas esses dois modelos |
+| Capa | Cartão dentro de uma dobra de tecido | Composição plana: foto, cartão e título | Mesmo motivo |
+| Outdoor | Arte aplicada em perspectiva sobre foto de estrada | Anúncio plano | Mesmo motivo |
+| Fotos | 12 de autores diferentes | Série única para os clientes (7 fotos), mais os retratos de equipe | Unidade de luz e ambiente |
+| Cor das lâminas exportadas | Levemente lavada | Igual à paleta (`#40FFBC`) | A captura vinha no perfil de cor da tela; passou a ser convertida |

@@ -342,6 +342,34 @@ flowchart TD
 
 **Decisão:** o dono do estudo trocou o nome do banco fictício de Banco Sereno para **Banco Ágil**. Documentos, script e peças foram atualizados; os registros de decisão antigos mantêm o nome anterior como histórico. A identidade visual continua própria, sem elementos do Agibank.
 
+### 26. 07/12 · Livro de marca (três versões) e fim do mascote
+
+**O que aconteceu:** a primeira versão trouxe um mascote em forma de raio ("Fagulha"), no estilo de feltro de uma referência. O dono do estudo achou simples e pediu mais complexidade, com visual sóbrio e cores profundas, porque é um banco. A segunda versão usou petróleo, floresta e ouro. Depois ele enviou uma referência de livro de marca (projeto Kollab, no Behance) e pediu o banco nas cores dela. O Behance bloqueou a leitura automática (erro 403); abrir pelo Chrome funcionou, e as 25 páginas foram lidas para entender a paleta e a ordem das lâminas.
+
+**O que se fez:** livro de marca em lâminas (capa, propósito, três camadas, desafio e solução, conceito do logotipo, variações, personalidade, cores, tipografia, ícones e padrão, cartões, app, envelope, voz, acessibilidade, limites), logotipo em Sora com o raio no lugar do acento, símbolo e sua construção, ícones, padrão, dois cartões físicos, envelopes, duas telas do app e uma abertura animada. Paleta: menta `#40FFBC`, verde-profundo `#003734`, névoa `#D2FCE3`, abismo `#001410`, branco e verde-progresso.
+
+**Decisão:** o mascote foi **cancelado**. O raio fica como símbolo sóbrio da marca, sem rosto nem expressões. O cartão do empréstimo é verde-profundo e o do benefício é menta; a cor lavanda e azul-gelo dos rascunhos antigos sai.
+
+**Aprendizado:** a referência era o nível de trabalho e a sobriedade, não um estilo ilustrado; e vale pedir a referência visual antes de desenhar. Nenhuma imagem da referência foi copiada para o repositório.
+
+### 27. 07/12 · Livro de marca refeito na composição da referência
+
+**O que aconteceu:** o dono do estudo disse que o livro não estava parecido com a referência e pediu uma réplica fiel, com fotos de banco de imagens e mais refino, e definiu que o logotipo teria o raio no lugar do K.
+
+**O que se fez:** as 24 páginas da referência foram estudadas uma a uma e o livro foi refeito em 26 lâminas de 1400 px, na mesma ordem e composição: cartão no tecido, colagem, logotipo, manifesto, três camadas, oportunidade e solução, conceito, propósito, construção do símbolo, navegador, ícones, atributos, cores, tipografia, outdoor, notebook, loja de apps, painel, celular, loja, cartões de visita, posts, equipe e crachá. Duas lâminas são do estudo: os dois cartões e os créditos. Fotos do Unsplash, com as pessoas recortadas do fundo; mockups feitos em HTML e CSS (perspectiva calculada para o outdoor).
+
+**Decisão:** copiar a estrutura, a paleta e os tipos de peça, e declarar isso; não copiar o logotipo, os textos nem as fotos da referência. O símbolo é um raio feito de duas formas encaixadas. Clientes das fotos são pessoas maduras, como o público do estudo.
+
+**Limite:** o livro usa Poppins no texto, como a referência; a fonte de alta legibilidade para o app e a carta fica como recomendação a testar.
+
+### 28. 07/12 · Revisão das peças com foto e refino final
+
+**O que aconteceu:** o dono do estudo aprovou só dois usos de foto: o retrato de estúdio recortado sobre a menta e a foto dentro da forma de canto arredondado. Explicou que o problema era a forma como as fotos tinham sido desenhadas nas outras peças.
+
+**O que se fez:** saíram a cena do tecido, o outdoor fotografado e os clientes recortados do fundo. Entraram sete fotos de uma mesma série (mesma luz e ambiente), sempre dentro de formas de canto arredondado, com luz em diagonal. A capa virou uma composição plana com foto, cartão e título; o outdoor virou um anúncio plano. No refino: cor de destaque corrigida dentro de peças escuras, ícone de aproximação do cartão redesenhado, retratos redondos trocados e lâminas exportadas com a cor exata da paleta.
+
+**Aprendizado:** recorte de fundo só funciona em retrato de estúdio; para foto de ambiente, a forma arredondada resolve melhor e dá unidade ao livro.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.

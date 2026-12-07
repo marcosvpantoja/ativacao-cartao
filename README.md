@@ -69,7 +69,8 @@ Para seguir o raciocínio do início, comece pela [`docs/linha-do-tempo.md`](doc
 10. [`docs/solucao/02-jornada-futura.md`](docs/solucao/02-jornada-futura.md): a jornada com a solução aplicada, por persona, com mapas de serviço.
 11. [`docs/solucao/03-textos-ao-cliente.md`](docs/solucao/03-textos-ao-cliente.md): SMS, WhatsApp, push, carta do envelope, vídeo e áudio das telas, no Banco Ágil (fictício).
 12. [`docs/solucao/04-especificacao-avisos-carta-video.md`](docs/solucao/04-especificacao-avisos-carta-video.md): histórias e critérios de aceite dos avisos, da carta e do vídeo.
-13. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
+13. [`docs/marca/livro-de-marca.md`](docs/marca/livro-de-marca.md): livro de marca do Ágil, o banco fictício do estudo, em 26 lâminas (`docs/marca/index.html`), com abertura animada, fotos creditadas e o protótipo do app em `docs/prototipo/index.html`.
+14. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
 
 ## Limites do estudo
 
