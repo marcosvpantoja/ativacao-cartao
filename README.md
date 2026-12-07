@@ -21,7 +21,7 @@ flowchart LR
     M --> D2["5. Peças físicas<br/>e mensagens"]:::feito
     D1 --> D3["6. Proposta de<br/>uma página"]:::feito
     D2 --> D3
-    D3 --> X["7. Plano de experimento<br/>e publicação"]
+    D3 --> X["7. Plano de<br/>experimento"]:::feito
     classDef feito fill:#d9f2e3,stroke:#2e7d4f,color:#1b4332
 ```
 
@@ -34,10 +34,11 @@ flowchart LR
 | 2. Solução e priorização (RICE revisado com referências externas) | Feita |
 | 3. Regra única, jornada futura, textos ao cliente e especificação dos avisos, da carta e do vídeo | Feita. Não foram especificados: regra e telefones, app e bastidores |
 | Marca do Ágil (banco fictício) e design system | Feitos |
-| 4. Protótipo navegável do app, dois cartões (entregável) | Feito: wireframes, alta definição e análise automática de usabilidade. Falta teste com pessoas |
+| 4. Protótipo navegável do app, dois cartões (entregável) | Feito: wireframes, alta definição, análise automática e usabilidade por hipóteses. Sem teste com pessoas, por decisão |
 | 5. Peças físicas e mensagens: carta, envelope, SMS, WhatsApp e push (entregável) | Feito. O vídeo existe como roteiro em quadros |
 | 6. Proposta de uma página, em PDF (entregável) | Feita |
-| 7. Plano de experimento e publicação no GitHub Pages | A fazer |
+| 7. Plano de experimento | Feito: três cenários de meta, tamanho de amostra, proteções e regra de decisão |
+| Publicação no GitHub Pages | Pendente de decisão do dono do estudo |
 
 ## O estudo em números
 
@@ -97,10 +98,15 @@ Para seguir o raciocínio do início, comece pela [`docs/linha-do-tempo.md`](doc
 17. [`docs/5-prototipo/03-usabilidade.md`](docs/5-prototipo/03-usabilidade.md): simplificação para a terceira idade, análise automática das telas, mapas de alcance e roteiro dos testes com pessoas.
 18. [`docs/6-pecas/pecas-e-mensagens.md`](docs/6-pecas/pecas-e-mensagens.md): carta, envelope, mensagens e roteiro do vídeo (`docs/6-pecas/index.html`).
 19. [`docs/7-proposta/proposta-de-uma-pagina.pdf`](docs/7-proposta/proposta-de-uma-pagina.pdf): a proposta para quem decide, em um PDF de uma página.
-20. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
+20. [`docs/7-proposta/plano-de-experimento.md`](docs/7-proposta/plano-de-experimento.md): como o piloto seria feito, com três cenários de meta, tamanho de amostra e regra de decisão.
+21. [`docs/5-prototipo/04-usabilidade-por-hipoteses.md`](docs/5-prototipo/04-usabilidade-por-hipoteses.md): onde a pessoa pode travar, por tela, com dados reais, e o que o protótipo não cobre.
+22. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
 
 ## Limites do estudo
 
 - **Sem dados internos.** O volume de contatos, a taxa real de ativação e o custo por atendimento são desconhecidos.
 - **Linha de base simulada.** Os números de métricas vêm de `scripts/simular_baseline.py`, com parâmetros marcados como evidência ou suposição.
 - **Fontes de imprensa.** Os números públicos vêm de imprensa e agregadores, não de relatórios oficiais.
+- **Nenhum teste com pessoas.** O protótipo e as peças não foram testados com clientes, e não serão neste estudo. A usabilidade é tratada por medição de tela, modelo de alcance e hipóteses com dados reais, em `docs/5-prototipo/04-usabilidade-por-hipoteses.md`. Não se afirma que o app é fácil para a terceira idade, só que foi desenhado para isso e que os riscos conhecidos estão listados.
+- **Metas são hipóteses.** Os três cenários do plano de experimento vêm de referências públicas de fornecedores e de uma rede de cartões, que não mediram este pacote.
+- **Não foi especificado:** regra e telefones, bastidores (atendente, agenda das lojas) e procurador. Os dados reais indicam que o telefone é a maior barreira de hoje (38% das avaliações de desbloqueio), então este é o ponto mais frágil do desenho.

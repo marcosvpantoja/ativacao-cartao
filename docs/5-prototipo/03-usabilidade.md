@@ -2,6 +2,8 @@
 
 Este documento registra o que foi simplificado no protótipo, o que uma análise automática das telas mediu e o que só um teste com pessoas pode responder.
 
+**Nota:** o estudo não fará teste com pessoas. A parte de usabilidade que depende de pessoas é tratada por hipóteses, com dados reais, em [`04-usabilidade-por-hipoteses.md`](04-usabilidade-por-hipoteses.md). A seção 6 abaixo, com o roteiro dos testes, fica como referência do que seria feito, não como pendência.
+
 **Aviso de leitura:** nada aqui é dado de usuário. Os mapas são um modelo de alcance do polegar aplicado às telas, e as medidas vêm do próprio código. Servem para achar defeitos objetivos; não provam que o app é fácil para quem tem mais de 60 anos.
 
 ```mermaid

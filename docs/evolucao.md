@@ -319,3 +319,13 @@ timeline
 |---|---|---|---|
 | Formato | Documento no repositório | PDF de uma página, sem página web | Definição do dono do estudo |
 | Meta do piloto | Em aberto | Continua em aberto, dita no rodapé | Depende do plano de experimento e de dados reais |
+
+### 07/12 · Fechamento do estudo
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Teste com pessoas | Pendente, com roteiro | Descartado; usabilidade tratada por hipóteses com dados reais e limites declarados | Decisão do dono do estudo |
+| Meta do piloto | Em aberto | Três cenários: +2, +4 e +6 pontos, cada um com referência pública | Escolha do dono do estudo |
+| Especificação de regra, telefones, app e bastidores | Pendente | Não será feita; declarada como risco | Decisão do dono do estudo |
+| Prazo do piloto | Três meses | Três meses, que detecta ganhos de 4 pontos ou mais; +2 pontos pede cerca de 2,5 meses de envio | Cálculo do tamanho da amostra |
+| GitHub Pages | Previsto | Pendente de decisão | O dono do estudo não entendeu o que é nem se é obrigatório |

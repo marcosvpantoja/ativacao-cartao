@@ -113,7 +113,10 @@ flowchart LR
 
 Nenhuma referência externa mediu o efeito de cada peça isolada. A referência mais próxima é o banco indiano ICICI, em que e-mail, push e lembretes por SMS levaram a ativação no mês da emissão de 3,6% para 7,6%, com os canais juntos.
 
-## Fora desta versão
+## Fora desta versão, por decisão do dono do estudo
+
+O estudo não vai especificar o restante. O protótipo cobre o app; regra e telefones, bastidores e procurador ficam como fase seguinte e como riscos declarados em [`04-usabilidade-por-hipoteses.md`](../5-prototipo/04-usabilidade-por-hipoteses.md).
+
 
 - Regra única e telefones: o que cada telefone faz, validação de CPF e cartão, e a tabela lida por todos os canais.
 - App: tela inicial, desbloqueio, motivo do bloqueio e botão Ouvir.

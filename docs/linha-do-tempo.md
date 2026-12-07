@@ -468,6 +468,18 @@ flowchart TD
 
 **Limite:** a meta do piloto não está definida; isso fica para o plano de experimento.
 
+### 37. 07/12 · Plano de experimento, usabilidade por hipóteses e decisões de encerramento
+
+**O que aconteceu:** o dono do estudo perguntou o que faltava para concluir e definiu que nada será testado com pessoas reais: ou se pula, ou se criam suposições com os dados reais que existem. Respondeu quatro perguntas: usabilidade por hipóteses, com declaração de limites; metas em três cenários ancorados; especificação restante pulada e declarada; e não entendeu o que é o GitHub Pages nem se é obrigatório.
+
+**O que se fez:** o plano de experimento, com desenho, três cenários (+2, +4 e +6 pontos), tamanho de amostra conferido por simulação, proteções, regra de decisão combinada antes e riscos. E um documento que cruza cada tela do protótipo com as 165 avaliações reais, as 50 de desbloqueio e a pesquisa do Procon-SP, para apontar onde o risco de a pessoa travar é maior.
+
+**O achado que mais importa:** o dado real mostra que a maior queixa é o acesso ao app (45%) e a maior barreira no desbloqueio é o telefone que não resolve (38%). O protótipo começa depois do acesso ao app, e o plano B depende de um telefone que o estudo não especificou. Os dois pontos mais citados estão fora do que foi desenhado, e o estudo declara isso.
+
+**Decisão:** as regras de telefone, os bastidores e o procurador ficam fora, declarados como risco. O estudo não afirma que a usabilidade está simplificada, só que foi desenhada para isso.
+
+**Pendente:** a publicação no GitHub Pages, que depende de o dono do estudo decidir se quer.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
@@ -475,4 +487,6 @@ flowchart TD
 - **Feito na marca e no produto:** livro de marca do Ágil (26 lâminas), wireframes do app (18 telas, 7 fluxos), design system (tokens e 13 componentes) e protótipo em alta definição, navegável.
 - **Feito nas peças:** carta, envelope, mensagens e roteiro do vídeo com a marca do Ágil.
 - **Feito na proposta:** PDF de uma página para quem decide.
-- **Falta:** plano de experimento; publicação no GitHub Pages; teste com pessoas; especificação de regra e telefones, do app e dos bastidores.
+- **Feito no fechamento:** plano de experimento, usabilidade por hipóteses e declaração de limites.
+- **Decidido não fazer:** teste com pessoas e especificação de regra, telefones e bastidores.
+- **Pendente:** publicação no GitHub Pages, aguardando decisão.
