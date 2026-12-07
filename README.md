@@ -71,7 +71,8 @@ Para seguir o raciocínio do início, comece pela [`docs/linha-do-tempo.md`](doc
 12. [`docs/solucao/04-especificacao-avisos-carta-video.md`](docs/solucao/04-especificacao-avisos-carta-video.md): histórias e critérios de aceite dos avisos, da carta e do vídeo.
 13. [`docs/marca/livro-de-marca.md`](docs/marca/livro-de-marca.md): livro de marca do Ágil, o banco fictício do estudo, em 26 lâminas (`docs/marca/index.html`), com abertura animada, fotos creditadas e o protótipo do app em `docs/prototipo/index.html`.
 14. [`docs/prototipo/01-wireframes.md`](docs/prototipo/01-wireframes.md): wireframes do app, 18 telas em 7 fluxos (`docs/prototipo/wireframes.html`).
-15. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
+15. [`docs/design-system/design-system.md`](docs/design-system/design-system.md): design system do Ágil, com tokens e 13 componentes (`docs/design-system/index.html`).
+16. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
 
 ## Limites do estudo
 

@@ -252,3 +252,13 @@ timeline
 | Outdoor | Arte aplicada em perspectiva sobre foto de estrada | Anúncio plano | Mesmo motivo |
 | Fotos | 12 de autores diferentes | Série única para os clientes (7 fotos), mais os retratos de equipe | Unidade de luz e ambiente |
 | Cor das lâminas exportadas | Levemente lavada | Igual à paleta (`#40FFBC`) | A captura vinha no perfil de cor da tela; passou a ser convertida |
+
+### 07/12 · Design system
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Sistema de componentes | Só o livro de marca | Tokens e 13 componentes em `agil.css` | Pedido do dono do estudo; base para a alta definição |
+| Cor de erro e de atenção | Não existiam | `#B42318` e `#7A4B00` | O app precisa sinalizar erro e bloqueio |
+| Botão principal em fundo claro | Menta | Verde-profundo com texto branco | Contraste de menta sobre branco é 1,3:1 |
+| Fonte do texto no app | Em aberto | Poppins regular, 18 px no mínimo | Manter a marca sem usar o peso fino |
+| Botões no livro de marca | "Abertura" e "Protótipo" flutuantes | Removidos | Pedido do dono do estudo |

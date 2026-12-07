@@ -29,6 +29,23 @@ timeline
     19h33 : Balanço e publicação no GitHub
     19h36 : Tom, canais, carta e a questão da marca
     19h55 : Textos ao cliente, carta e vídeo
+    19h59 : Especificação dos avisos, da carta e do vídeo
+```
+
+```mermaid
+timeline
+    title 07/12/2026, da marca ao protótipo
+    Nome : Banco fictício passa a se chamar Ágil
+         : Primeira versão do protótipo
+    Marca : Três versões do livro de marca
+          : Mascote cancelado
+    Referência : Livro refeito em 26 lâminas
+               : Raio no lugar do K, fotos creditadas
+    Refino : Fotos em formas de canto arredondado
+           : Lâminas na cor exata da paleta
+    Wireframes : 18 telas em 7 fluxos
+    Design system : Tokens e 13 componentes
+                  : Cores de erro e atenção criadas
 ```
 
 **Como o problema foi se estreitando:**
@@ -378,9 +395,18 @@ flowchart TD
 
 **Decisão:** o caminho do procurador, a tela do atendente e o login ficam fora desta versão.
 
+### 30. 07/12 · Design system
+
+**O que aconteceu:** os wireframes foram aprovados. O dono do estudo perguntou se havia um design system; não havia, só o livro de marca. Pediu um, baseado no livro, direto e objetivo, e pediu para tirar do livro os botões de abertura e de protótipo.
+
+**O que se fez:** tokens (cor por função, texto, espaço, raio, toque) e 13 componentes tirados dos wireframes, em `docs/design-system/agil.css`, com uma página viva e um resumo. Os botões flutuantes saíram do livro de marca.
+
+**Decisão:** criadas as cores de erro e de atenção, que a paleta não tinha; botão principal em fundo claro é verde-profundo, porque menta sobre branco não tem contraste; texto do app em Poppins regular, com 18 px no mínimo.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
-- **Em andamento:** especificação das outras partes (regra e telefones, app, bastidores). Os avisos, a carta e o vídeo estão especificados.
-- **Em andamento:** protótipo do app (primeira versão feita, falta revisar no navegador).
-- **Próximo passo:** revisar o protótipo, peças físicas e mensagens, e proposta de uma página.
+- **Feito na solução:** regra única, jornada futura, textos ao cliente e especificação dos avisos, da carta e do vídeo.
+- **Feito na marca e no produto:** livro de marca do Ágil (26 lâminas), wireframes do app (18 telas, 7 fluxos) e design system (tokens e 13 componentes).
+- **Em andamento:** protótipo em alta definição. Existe uma primeira versão funcional, anterior à marca, que será refeita com o design system.
+- **Falta:** especificação de regra e telefones, do app e dos bastidores; peças físicas e mensagens com a marca nova; proposta de uma página; plano de experimento e publicação no GitHub Pages.
