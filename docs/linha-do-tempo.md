@@ -488,6 +488,14 @@ flowchart TD
 
 **Por que sem página de entrada:** é uma decisão do dono do estudo; a página inicial feita antes também tinha sido removida por não ter sido pedida.
 
+### 39. 07/12 · Abertura animada refeita
+
+**O que aconteceu:** o dono do estudo gostou da ideia da abertura, uma luz e depois o raio aparecendo, e pediu um design de apresentação mais profissional.
+
+**O que se fez:** a animação virou uma sequência de cinco tempos, em cerca de cinco segundos: a luz cresce no escuro enquanto os círculos da marca se desenham; o contorno do raio é traçado no meio da luz; o raio acende, com um anel de luz e faíscas; o raio desliza para a esquerda e o nome se revela; um fio e a frase "Seu banco, com calma" fecham. Depois, o raio respira em repouso. Há botão e tecla R para repetir, e a animação respeita a opção "reduzir movimento".
+
+**Defeito achado na conferência:** o raio aparecia acima da luz. Uma caixa vazia dentro da página dividia a tela em duas linhas e empurrava o conjunto para cima. Foi corrigido e conferido em sete instantes da animação.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.

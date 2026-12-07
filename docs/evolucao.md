@@ -336,3 +336,10 @@ timeline
 |---|---|---|---|
 | GitHub Pages | Pendente de decisão | Publicado, a partir de `docs/`, com `.nojekyll` | Pedido do dono do estudo |
 | Página de entrada | Uma página inicial chegou a ser criada e removida | Nenhuma; endereço raiz sem página; links separados no README | Decisão do dono do estudo |
+
+### 07/12 · Abertura animada
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Abertura | Clarão de tela cheia e o raio caindo | Luz que cresce, raio traçado e aceso, nome revelado e frase; cinco tempos | Pedido do dono do estudo: mais profissional, mantendo "luz e depois o raio" |
+| Movimento reduzido | Sem tratamento completo | Mostra o estado final, sem animar | Acessibilidade |
