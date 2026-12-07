@@ -228,4 +228,4 @@ Ainda não há metas. Elas serão hipóteses do plano de experimento (etapa 5), 
 
 - [Banco Central: API de dados abertos, estoque e transações de cartões](https://olinda.bcb.gov.br/olinda/servico/MPV_DadosAbertos/versao/v1/aplicacao#!/recursos/Quantidadeetransacoesdecartoes), consultada em 05/12/2026.
 - [Finsiders, 13/11/2026: base de clientes e beneficiários do INSS](https://finsidersbrasil.com.br/bancos-digitais/agibank-ja-fatura-do-aposentado-sem-emprestar-mas-credito-mais-rentavel-continua-empacado/).
-- Pesquisas 1 a 3 deste estudo, em `docs/pesquisa/`.
+- Pesquisas 1 a 3 deste estudo, em `docs/1-descoberta/`.

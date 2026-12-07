@@ -1,4 +1,4 @@
-"""Gera docs/pecas/index.html: carta, envelope, mensagens e roteiro do vídeo do Ágil (banco fictício)."""
+"""Gera docs/6-pecas/index.html: carta, envelope, mensagens e roteiro do vídeo do Ágil (banco fictício)."""
 from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 RAIO = "<svg viewBox='0 0 106 150'><use href='#raio'/></svg>"
@@ -52,10 +52,11 @@ def envelope(k):
     d = T[k]
     fora = ("<div class='env %s'><div class='tira'></div><span class='ag-logo'>%sÁgil</span>"
             "<div class='selo-post'>Porte<br>pago</div><div class='dest'><b>%s</b><br>Rua das Flores, 120 · Centro<br>00000-000 · Cidade Exemplo</div><span class='rem'>Remetente: Caixa Postal 000 · Cidade Exemplo</span></div>") % (d["cls"], RAIO, "Cida Souza" if k == "ben" else "Valdir Lima")
-    um = "%s<i>%s</i>%s<i>%s</i>" % (d["dentro"][0], RAIO, d["dentro"][1], RAIO)
-    linhas = "".join("<div class='ln' style='top:%dpx;left:%dpx'>%s</div>" % (10 + i * 36, -60 - (i % 2) * 150, um * 3) for i in range(5))
-    dentro = ("<div class='env dentro %s'><div class='aba'>%s</div><div class='forro'>%s</div>"
-              "<div class='bolso'></div><span class='rot-int'>Envelope aberto: a aba e o forro repetem a instrução</span></div>") % (d["cls"], linhas, linhas)
+    um = "<span>%s</span><i>%s</i><span>%s</span><i>%s</i>" % (d["dentro"][0], RAIO, d["dentro"][1], RAIO)
+    # um padrão só, contínuo, para a aba e o forro: linhas a cada 40 px, a dobra (y=170) cai no meio de duas linhas
+    linhas = "".join("<div class='ln' style='top:%dpx;transform:translateX(calc(-50%% + %dpx))'>%s</div>" % (20 + i * 40, (i % 2) * 150 - 75, um * 4) for i in range(8))
+    dentro = ("<div class='env dentro %s'><div class='losango'>%s<i class='sombra-forro'></i></div>"
+              "<div class='bolso'></div><span class='rot-int'>Envelope aberto: a aba e o forro repetem a instrução</span></div>") % (d["cls"], linhas)
     return fora + dentro
 
 def bolha(canal, txt, botoes=(), nota=""):
@@ -137,10 +138,10 @@ h4{font:600 15px/1 var(--f-texto);letter-spacing:.05em;text-transform:uppercase;
 .env .ch{font:500 22px/1.2 var(--f-titulo);font-stretch:116%;color:var(--profundo);margin:14px 0 0 14px}
 .dest{position:absolute;left:210px;top:176px;right:26px;border:1.5px solid #C9D6D3;border-radius:10px;padding:14px;font-size:15px;line-height:1.4;background:#fff}
 .rem{position:absolute;left:40px;bottom:22px;font-size:13px;color:var(--texto-suave)}
-.env.dentro{padding:0;background:transparent;box-shadow:none;height:430px;overflow:visible}.aba,.forro{position:absolute;left:0;right:0;overflow:hidden}.aba{top:0;height:170px;clip-path:polygon(0 100%,50% 0,100% 100%);filter:drop-shadow(0 -4px 10px rgba(0,55,52,.1))}.forro{top:170px;height:150px;clip-path:polygon(0 0,100% 0,50% 100%)}.emp .forro{background:#012a28;color:#7FCDB4}.ben .forro{background:#2fe0a4;color:var(--profundo)}
-.emp .aba{background:var(--profundo);color:#9FE9CF}.ben .aba{background:var(--menta);color:var(--profundo)}
-.ln{position:absolute;white-space:nowrap;font:500 15px/1 var(--f-texto);display:flex;align-items:center;gap:14px}.ln i{display:inline-flex}.ln svg{height:20px;fill:currentColor;opacity:.75}
-.selo-post{position:absolute;right:26px;top:26px;width:62px;height:72px;border:1.5px dashed #9DB5AF;border-radius:6px;display:grid;place-items:center;text-align:center;font-size:11px;line-height:1.2;color:var(--texto-suave)}.carta-saindo .ag-logo{color:inherit;margin-left:0}.env.dentro.emp .carta-saindo .ag-logo svg{fill:var(--menta)}.env.dentro.ben .carta-saindo .ag-logo svg{fill:var(--profundo)}.carta-saindo{position:absolute;left:104px;right:104px;top:104px;height:230px;background:#FDFCF9;border-radius:6px 6px 0 0;box-shadow:0 -4px 18px rgba(0,55,52,.2);overflow:hidden}.carta-saindo p{margin:0;padding:0 18px;font-size:15px;font-weight:500}.carta-saindo .faixa{padding:10px 18px;font-size:12px}.carta-saindo .faixa .ag-logo{font-size:19px}.carta-saindo b{display:block;font:500 22px/1.1 var(--f-titulo);font-stretch:118%;color:var(--profundo);padding:14px 18px}.bolso{position:absolute;left:0;right:0;top:170px;height:230px;background:linear-gradient(#F6F3EC,#EFEBE2);clip-path:polygon(0 0,50% 62%,100% 0,100% 100%,0 100%);border-radius:0 0 8px 8px;filter:drop-shadow(0 12px 22px rgba(0,55,52,.2))}.rot-int{position:absolute;left:0;right:0;top:408px;text-align:center;font-size:13px;color:var(--texto-suave)}
+.env.dentro{padding:0;background:transparent;box-shadow:none;height:430px;overflow:visible}.losango{position:absolute;left:0;right:0;top:0;height:320px;overflow:hidden;clip-path:polygon(50% 0,100% 170px,50% 100%,0 170px)}.emp .losango{background:var(--profundo);color:#9FE9CF}.ben .losango{background:var(--menta);color:var(--profundo)}.sombra-forro{position:absolute;left:0;right:0;top:170px;bottom:0;background:linear-gradient(rgba(0,20,16,.26),rgba(0,20,16,.12));border-top:1px solid rgba(0,20,16,.28)}
+
+.ln{position:absolute;left:50%;height:20px;white-space:nowrap;font:500 15px/20px var(--f-texto);display:flex;align-items:center;gap:16px}.ln i{display:inline-flex}.ln svg{height:18px;fill:currentColor;opacity:.7}
+.selo-post{position:absolute;right:26px;top:26px;width:62px;height:72px;border:1.5px dashed #9DB5AF;border-radius:6px;display:grid;place-items:center;text-align:center;font-size:11px;line-height:1.2;color:var(--texto-suave)}.carta-saindo .ag-logo{color:inherit;margin-left:0}.env.dentro.emp .carta-saindo .ag-logo svg{fill:var(--menta)}.env.dentro.ben .carta-saindo .ag-logo svg{fill:var(--profundo)}.carta-saindo{position:absolute;left:104px;right:104px;top:104px;height:230px;background:#FDFCF9;border-radius:6px 6px 0 0;box-shadow:0 -4px 18px rgba(0,55,52,.2);overflow:hidden}.carta-saindo p{margin:0;padding:0 18px;font-size:15px;font-weight:500}.carta-saindo .faixa{padding:10px 18px;font-size:12px}.carta-saindo .faixa .ag-logo{font-size:19px}.carta-saindo b{display:block;font:500 22px/1.1 var(--f-titulo);font-stretch:118%;color:var(--profundo);padding:14px 18px}.bolso{position:absolute;left:0;right:0;top:170px;height:230px;background:linear-gradient(#F6F3EC,#EFEBE2);clip-path:polygon(0 0,50% 150px,100% 0,100% 100%,0 100%);border-radius:0 0 8px 8px;filter:drop-shadow(0 12px 22px rgba(0,55,52,.2))}.rot-int{position:absolute;left:0;right:0;top:408px;text-align:center;font-size:13px;color:var(--texto-suave)}
 .momento{background:#fff;border:1px solid #D7E2DF;border-radius:20px;padding:18px;margin-bottom:14px}.momento h5{font:600 18px/1 var(--f-texto);margin:0 0 14px;color:var(--profundo)}
 .canais{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;align-items:start}
 .canal{font:600 12px/1 var(--f-texto);letter-spacing:.06em;text-transform:uppercase;color:var(--texto-suave);margin-bottom:8px}
@@ -164,11 +165,11 @@ def secao_msgs(k, tit):
     return h
 
 html = ("<!DOCTYPE html><html lang='pt-BR'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Ágil · peças físicas e mensagens (estudo de caso)</title>"
-        "<link rel='icon' type='image/svg+xml' href='../favicon.svg'><link rel='stylesheet' href='../design-system/agil.css'><style>%s</style></head><body class='ag'>"
+        "<link rel='icon' href='../favicon.ico?v=3' sizes='any'><link rel='icon' type='image/png' sizes='32x32' href='../favicon-32.png?v=3'><link rel='apple-touch-icon' href='../apple-touch-icon.png?v=3'><link rel='stylesheet' href='../4-design-system/agil.css'><style>%s</style></head><body class='ag'>"
         "<svg width='0' height='0' style='position:absolute'><defs><symbol id='raio' viewBox='0 0 106 150'><path d='M50,0 L96,0 L78.12,43.22 Q72,58 88,58 L104,58 L30,150 L41.88,105.46 Q46,90 30,90 L2,90 Z'/></symbol></defs></svg>"
         "<header class='cab'><div><span class='ag-logo' style='font-size:34px'>%sÁgil</span><h1>Peças físicas e <em>mensagens</em></h1>"
         "<p>O que chega às mãos e ao celular do cliente: a carta, o envelope, os avisos e o vídeo. Tudo diz a mesma coisa que o app.</p>"
-        "<div class='seq'><span><b>Dia 0</b>Aviso de envio</span><i></i><span><b>Até 10 dias</b>Envelope e carta</span><i></i><span><b>Na entrega</b>Aviso com o vídeo</span><i></i><span><b>Dia 7</b>Lembrete</span><i></i><span><b>Dia 30</b>Fim dos lembretes</span></div><nav><a href='#carta'>Carta</a><a href='#envelope'>Envelope</a><a href='#mensagens'>Mensagens</a><a href='#video'>Vídeo</a><a href='#regras'>Regras</a><a href='../prototipo/index.html'>Protótipo</a></nav></div></header><main>" % (CSS, RAIO))
+        "<div class='seq'><span><b>Dia 0</b>Aviso de envio</span><i></i><span><b>Até 10 dias</b>Envelope e carta</span><i></i><span><b>Na entrega</b>Aviso com o vídeo</span><i></i><span><b>Dia 7</b>Lembrete</span><i></i><span><b>Dia 30</b>Fim dos lembretes</span></div><nav><a href='#carta'>Carta</a><a href='#envelope'>Envelope</a><a href='#mensagens'>Mensagens</a><a href='#video'>Vídeo</a><a href='#regras'>Regras</a><a href='../5-prototipo/index.html'>Protótipo</a></nav></div></header><main>" % (CSS, RAIO))
 html += ("<section id='carta'><h2><small>01</small>Carta do envelope</h2><p class='sub'>Uma folha, frente e verso. A cor da faixa é a cor do cartão. A frente responde “o que eu faço agora?”; o verso cuida da senha e da segurança.</p>"
          "<h4>Cartão do benefício</h4><div class='par' id='carta-ben'>%s%s</div><h4>Cartão do empréstimo</h4><div class='par' id='carta-emp'>%s%s</div></section>") % (carta_frente("ben"), carta_verso("ben"), carta_frente("emp"), carta_verso("emp"))
 html += ("<section id='envelope'><h2><small>02</small>Envelope</h2><p class='sub'>Por fora, discreto: não diz que há um cartão dentro, só traz o logotipo e uma tira na cor do tipo. Por dentro, o padrão do raio repete a instrução: mesmo que a carta se perca, o envelope lembra o que fazer.</p>"
@@ -184,7 +185,7 @@ html += ("<section id='regras'><h2><small>05</small>Regras de envio</h2><table><
          "<tr><td>Quem não pediu</td><td>Cartão cancelado por “não pedi” não recebe carta, lembrete nem vídeo</td></tr><tr><td>Sem WhatsApp</td><td>O SMS leva o mesmo conteúdo, com o telefone no lugar do vídeo</td></tr>"
          "<tr><td>Mesma frase em todo lugar</td><td>Carta, mensagem, vídeo e app usam as mesmas palavras para o mesmo passo</td></tr></table></section>"
          "<p class='rod'>Ágil é um banco fictício de estudo de caso. Nomes, endereços e telefones são inventados; o código da carta é ilustrativo e não abre nada. Mensagens com botões no WhatsApp dependem de modelos aprovados pela plataforma.</p></main></body></html>")
-(RAIZ / "docs" / "pecas" / "index.html").write_text(html, encoding="utf-8")
+(RAIZ / "docs" / "6-pecas" / "index.html").write_text(html, encoding="utf-8")
 import re
 for k in MSG:
     for m, cs in MSG[k]:

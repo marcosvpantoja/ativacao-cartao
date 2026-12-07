@@ -1,6 +1,6 @@
 # Solução 2: jornada futura
 
-Versão 1, de 06/12/2026. Mostra como fica o caminho até o primeiro uso com a [regra única validada](01-regra-unica.md) e as soluções da [etapa 2](../etapas/02-solucao-priorizacao.md) aplicadas. É a ponte entre a priorização e os entregáveis: cada passo aponta para uma tela do protótipo ou para uma peça física.
+Versão 1, de 06/12/2026. Mostra como fica o caminho até o primeiro uso com a [regra única validada](01-regra-unica.md) e as soluções da [etapa 2](00-priorizacao.md) aplicadas. É a ponte entre a priorização e os entregáveis: cada passo aponta para uma tela do protótipo ou para uma peça física.
 
 As notas de experiência dos diagramas de jornada (1 a 5) são estimativas do estudo, apoiadas nas pesquisas. Não foram medidas.
 
@@ -192,7 +192,7 @@ flowchart LR
 
 O que muda: hoje a resposta padrão é "só o titular", e a regra da procuração só aparece depois da reclamação (pesquisa 3, seção 3.3). Na jornada futura, a regra é dita no primeiro contato.
 
-**Procurador não é representante legal** ([pesquisa 4](../pesquisa/04-praticas-do-setor.md)). Para o INSS, a biometria do procurador não comprova a identidade do titular; a do representante legal (curador ou tutor) sim (Portaria 1.347/2026). Na jornada, o telefone do benefício pergunta qual é o caso:
+**Procurador não é representante legal** ([pesquisa 4](../1-descoberta/04-praticas-do-setor.md)). Para o INSS, a biometria do procurador não comprova a identidade do titular; a do representante legal (curador ou tutor) sim (Portaria 1.347/2026). Na jornada, o telefone do benefício pergunta qual é o caso:
 
 | Caso | Quem é | O que pode fazer no desbloqueio |
 |---|---|---|

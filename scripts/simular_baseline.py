@@ -2,7 +2,7 @@
 
 Todos os números são ILUSTRATIVOS. Os parâmetros vêm das pesquisas do estudo
 quando há evidência pública, e de suposições declaradas quando não há
-(ver docs/etapas/01-metricas.md, tabela de parâmetros).
+(ver docs/1-descoberta/06-metricas.md, tabela de parâmetros).
 
 Uso: python3 scripts/simular_baseline.py  (gera data/sintetico/baseline.csv)
 """

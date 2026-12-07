@@ -1,6 +1,6 @@
-"""Monta docs/marca/index.html: livro de marca do Ágil (banco fictício) em lâminas de 1400 px.
+"""Monta docs/3-marca/index.html: livro de marca do Ágil (banco fictício) em lâminas de 1400 px.
 Composição e ordem das lâminas seguem a referência Kollab (Behance); logotipo, textos, símbolo e peças são próprios.
-Fotos: Unsplash (ver docs/marca/creditos-imagens.md)."""
+Fotos: Unsplash (ver docs/3-marca/creditos-imagens.md)."""
 from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 CAB = (RAIZ / "scripts" / "marca_cabeca.html").read_text(encoding="utf-8")
@@ -389,5 +389,5 @@ l.style.transform='scale('+s+')';l.style.marginLeft=((document.documentElement.c
 addEventListener('resize',aj);addEventListener('load',aj);aj();
 document.querySelectorAll('[data-pilha]').forEach(function(e){var n=+e.dataset.pilha,p=e.parentNode;for(var i=n;i>=1;i--){var c=document.createElement('div');c.style.cssText='position:absolute;left:'+e.style.left+';top:'+(parseFloat(e.style.top)+i*1.25)+'px;width:'+e.style.width+';height:'+e.style.height+';transform:'+e.style.transform+';background:'+(i%5?'#022420':'#0c423c')+(i==n?';box-shadow:-30px 40px 50px rgba(0,60,40,.45)':'');p.insertBefore(c,e)}});
 </script></body></html>"""
-(RAIZ / "docs" / "marca" / "index.html").write_text(CAB + "".join(L) + RODAPE, encoding="utf-8")
+(RAIZ / "docs" / "3-marca" / "index.html").write_text(CAB + "".join(L) + RODAPE, encoding="utf-8")
 print("laminas:", len(L))

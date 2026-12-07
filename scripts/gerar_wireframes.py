@@ -1,4 +1,4 @@
-"""Gera docs/prototipo/wireframes.html: wireframes em cinza de todas as telas do app, por fluxo."""
+"""Gera docs/5-prototipo/wireframes.html: wireframes em cinza de todas as telas do app, por fluxo."""
 from pathlib import Path
 from html import escape as e
 RAIZ = Path(__file__).resolve().parent.parent
@@ -94,7 +94,7 @@ figcaption{font-size:11px;line-height:1.4;color:#444;margin-top:8px}figcaption b
 .seta{align-self:center;font-size:22px;color:#555;margin-top:-60px;flex:none;width:26px;text-align:center}.seta.ou{font-size:11px;border:1px solid #777;border-radius:99px;padding:3px 0;background:#fff}
 .leg{font-size:12px;margin-top:10px;color:#444}"""
 
-h = ["<!DOCTYPE html><html lang='pt-BR'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><link rel='icon' type='image/svg+xml' href='../favicon.svg'><title>Ágil · wireframes do app</title><style>%s</style></head><body>" % CSS,
+h = ["<!DOCTYPE html><html lang='pt-BR'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><link rel='icon' href='../favicon.ico?v=3' sizes='any'><link rel='icon' type='image/png' sizes='32x32' href='../favicon-32.png?v=3'><link rel='apple-touch-icon' href='../apple-touch-icon.png?v=3'><title>Ágil · wireframes do app</title><style>%s</style></head><body>" % CSS,
      "<h1>Wireframes do app</h1><p>Todas as telas do protótipo em baixa fidelidade, sem marca, organizadas por fluxo. Servem para validar a ordem das telas, o texto e os botões antes do visual. Os quadradinhos com seta (→ 2.1) dizem para onde cada botão leva.</p>",
      "<p class='leg'>Em todas as telas: botão <b>Ouvir</b> no topo, um passo por tela, e um caminho de ajuda. Banco fictício de estudo de caso.</p><nav>"]
 for n, tit, quem, _, _ in FLUXOS: h.append("<a href='#f%s'>%s. %s</a>" % (n, n, e(tit)))
@@ -104,5 +104,5 @@ for n, tit, quem, desc, telas in FLUXOS:
     tot += sum(1 for t in telas if t.startswith("<figure"))
     h.append("<section id='f%s'><h2>Fluxo %s · %s<span>%s</span></h2><p>%s</p><div class='linha'>%s</div></section>" % (n, n, e(tit), e(quem), e(desc), "".join(telas)))
 h.append("</body></html>")
-(RAIZ / "docs" / "prototipo" / "wireframes.html").write_text("".join(h), encoding="utf-8")
+(RAIZ / "docs" / "5-prototipo" / "wireframes.html").write_text("".join(h), encoding="utf-8")
 print("fluxos:", len(FLUXOS), "telas:", tot)

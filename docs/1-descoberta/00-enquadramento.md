@@ -103,11 +103,11 @@ flowchart LR
 | Antes | 600 mil clientes no 2º trimestre e custos 21% maiores "adiaram a projeção de lucro para 2027" |
 | Depois | O banco lucra (R$ 276 milhões no 3º trimestre). O que foi para 2027 é a recuperação plena da eficiência. Dados do 2º e do 3º trimestre separados |
 | Motivo | A fonte do 2º trimestre fala em recuperação, não em lucro. A pressão é de eficiência |
-| Fonte | Finsiders (14/08 e 13/11/2026), Letsmoney (12/11/2026); ver `docs/pesquisa/01-evidencias-publicas.md` |
+| Fonte | Finsiders (14/08 e 13/11/2026), Letsmoney (12/11/2026); ver `docs/1-descoberta/01-evidencias-publicas.md` |
 
 ## Achados da pesquisa pública
 
-Detalhes e fontes em [`docs/pesquisa/01-evidencias-publicas.md`](../pesquisa/01-evidencias-publicas.md).
+Detalhes e fontes em [`docs/1-descoberta/01-evidencias-publicas.md`](01-evidencias-publicas.md).
 
 - As instruções de desbloqueio se contradizem entre canais: a cartilha oficial manda ligar, as respostas do banco dizem que é pelo app, e clientes relatam que a central manda ir à loja.
 - Há casos em que o cartão não aparece no app por regra interna, e casos em que a função crédito está bloqueada por atraso. Nesses casos o cliente "não consegue usar o cartão", mas o motivo não é o desbloqueio.
@@ -116,13 +116,13 @@ Detalhes e fontes em [`docs/pesquisa/01-evidencias-publicas.md`](../pesquisa/01-
 
 ## Fatores que entram na abordagem e na solução
 
-O problema continua sendo o desbloqueio e a ativação do cartão. A pesquisa com relatos de usuários ([`docs/pesquisa/02-relatos-de-usuarios.md`](../pesquisa/02-relatos-de-usuarios.md)) mostrou barreiras no caminho até o desbloqueio, que a proposta de solução precisa tratar:
+O problema continua sendo o desbloqueio e a ativação do cartão. A pesquisa com relatos de usuários ([`docs/1-descoberta/02-relatos-de-usuarios.md`](02-relatos-de-usuarios.md)) mostrou barreiras no caminho até o desbloqueio, que a proposta de solução precisa tratar:
 
 | Fator | Por que entra | Evidência |
 |---|---|---|
 | Acesso ao app | O desbloqueio pelo app pressupõe entrar no app. Senha bloqueada, reconhecimento facial e cadastro impedem o cliente de chegar até ele | 143 de 500 avaliações da App Store (29%) |
 | Canal alternativo que falha | Quando o app não funciona, o telefone de desbloqueio também pode falhar | Reclamação "aplicativo e telefone de desbloqueio não funcionam" |
-| Instrução contraditória entre canais | O próprio banco dá quatro instruções diferentes: telefone, app, app ou loja, só loja, conforme o cartão e a fonte | Cartilha oficial e respostas do banco no Reclame Aqui (`docs/pesquisa/03-dados-de-cartoes.md`, seção 3.4) |
+| Instrução contraditória entre canais | O próprio banco dá quatro instruções diferentes: telefone, app, app ou loja, só loja, conforme o cartão e a fonte | Cartilha oficial e respostas do banco no Reclame Aqui (`docs/1-descoberta/03-dados-de-cartoes.md`, seção 3.4) |
 | Regra diferente por tipo de cartão | O cartão do benefício do INSS exige loja no primeiro desbloqueio; o cartão consignado de benefício sem conta não tem app | Respostas do banco no Reclame Aqui (09 e 10/2026) |
 | Motivo do bloqueio não explicado | O cliente só descobre o motivo (senha errada, atraso, limite) depois de reclamar | 7 de 38 reclamações lidas |
 | Cartão ausente no app | Cartão de débito sem função crédito e cartão com dívida cedida não aparecem na aba Cartões | Avaliação de 01/11/2026 e resposta do banco no Reclame Aqui |

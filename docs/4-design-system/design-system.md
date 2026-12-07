@@ -1,6 +1,6 @@
 # Design system do Ágil
 
-As peças e as regras para montar as telas do app. Deriva do [livro de marca](../marca/livro-de-marca.md) e fecha o que ele deixou em aberto. Página viva em [`index.html`](index.html); tokens e componentes em [`agil.css`](agil.css).
+As peças e as regras para montar as telas do app. Deriva do [livro de marca](../3-marca/livro-de-marca.md) e fecha o que ele deixou em aberto. Página viva em [`index.html`](index.html); tokens e componentes em [`agil.css`](agil.css).
 
 ```mermaid
 flowchart LR

@@ -1,6 +1,6 @@
 # Peças físicas e mensagens
 
-O que chega às mãos e ao celular do cliente: a carta, o envelope, os avisos e o vídeo. É o segundo dos três entregáveis do estudo. A página com todas as peças está em [`index.html`](index.html). Os textos nasceram em [`03-textos-ao-cliente.md`](../solucao/03-textos-ao-cliente.md) e os critérios em [`04-especificacao-avisos-carta-video.md`](../solucao/04-especificacao-avisos-carta-video.md).
+O que chega às mãos e ao celular do cliente: a carta, o envelope, os avisos e o vídeo. É o segundo dos três entregáveis do estudo. A página com todas as peças está em [`index.html`](index.html). Os textos nasceram em [`03-textos-ao-cliente.md`](../2-solucao/03-textos-ao-cliente.md) e os critérios em [`04-especificacao-avisos-carta-video.md`](../2-solucao/04-especificacao-avisos-carta-video.md).
 
 ```mermaid
 flowchart LR

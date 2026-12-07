@@ -1,6 +1,6 @@
 # Protótipo, etapa 2: alta definição
 
-As 18 telas dos [wireframes](01-wireframes.md), montadas com os componentes do [design system](../design-system/design-system.md) e navegáveis de verdade. O protótipo está em [`index.html`](index.html). Para abrir: `python3 -m http.server 8765` dentro de `docs/` e acessar `/prototipo/index.html`.
+As 18 telas dos [wireframes](01-wireframes.md), montadas com os componentes do [design system](../4-design-system/design-system.md) e navegáveis de verdade. O protótipo está em [`index.html`](index.html). Para abrir: `python3 scripts/servir.py` e acessar `http://localhost:8765/5-prototipo/index.html`.
 
 ```mermaid
 flowchart LR

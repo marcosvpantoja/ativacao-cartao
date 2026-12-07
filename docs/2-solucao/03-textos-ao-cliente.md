@@ -101,7 +101,7 @@ flowchart TB
 
 **Verso:** como criar e guardar a senha, aviso de segurança ("o banco nunca pede a senha por telefone") e, só no cartão do empréstimo, o QR Code para abrir o app.
 
-**Desenho final:** a carta e o envelope foram desenhados com a marca do Ágil em [`docs/pecas/pecas-e-mensagens.md`](../pecas/pecas-e-mensagens.md). A direção de correspondência pessoal, com caligrafia e estampa botânica, foi substituída pela identidade sóbria da marca; a ideia de repetir a instrução no interior do envelope foi mantida, agora com o padrão do raio. Os rascunhos antigos saíram do repositório.
+**Desenho final:** a carta e o envelope foram desenhados com a marca do Ágil em [`docs/6-pecas/pecas-e-mensagens.md`](../6-pecas/pecas-e-mensagens.md). A direção de correspondência pessoal, com caligrafia e estampa botânica, foi substituída pela identidade sóbria da marca; a ideia de repetir a instrução no interior do envelope foi mantida, agora com o padrão do raio. Os rascunhos antigos saíram do repositório.
 
 ## 5. Vídeo pelo WhatsApp
 

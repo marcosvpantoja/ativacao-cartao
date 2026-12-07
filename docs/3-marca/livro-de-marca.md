@@ -1,6 +1,6 @@
 # Livro de marca do Ágil
 
-Banco fictício do estudo de caso. O livro completo tem 26 lâminas e está em [`index.html`](index.html); a abertura animada, em [`abertura.html`](abertura.html). Para abrir: `python3 -m http.server 8765` dentro de `docs/` e acessar `/marca/index.html`. As lâminas também estão exportadas em [`laminas/`](laminas/).
+Banco fictício do estudo de caso. O livro completo tem 26 lâminas e está em [`index.html`](index.html); a abertura animada, em [`abertura.html`](abertura.html). Para abrir: `python3 scripts/servir.py` e acessar `http://localhost:8765/3-marca/index.html`. As lâminas também estão exportadas em [`laminas/`](laminas/).
 
 A composição, a ordem das lâminas e a paleta seguem a referência indicada pelo dono do estudo, o projeto [Kollab, no Behance](https://www.behance.net/gallery/253620959/Kollab-Brand-Identity-Branding). O símbolo (um raio no lugar do K), o logotipo, os textos e as peças são próprios. As fotos são do Unsplash: [`creditos-imagens.md`](creditos-imagens.md).
 

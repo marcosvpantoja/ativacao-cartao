@@ -17,7 +17,7 @@ Versão 2, de 06/12/2026, com as decisões de desenho validadas pelo dono do est
 | Resposta no Reclame Aqui | 10/2026 | Cartão magnético do benefício | Só loja: "o primeiro desbloqueio não pode ser realizado de forma remota ou digital" | |
 | Relato de cliente no Reclame Aqui | 09/2026 | Consignado de benefício, sem conta | Sem app: "este cartão nao tem app" | |
 
-Fontes: [FAQ](https://static.agibank.com.br/web_public/site/faq.pdf), [cartilha](https://static.agibank.com.br/web_public/site/CARTILHA+CARTAO+CONSIGNADO+E+BENEFICIO+CONSIGNADO.pdf), [condições do múltiplo](https://static.agibank.com.br/web_public/site/CONDI%C3%87%C3%95ES+GERAIS+DO+CART%C3%83O+M%C3%9ALTIPLO+(D%C3%89BITO+EOU+CR%C3%89DITO).pdf), [condições do consignado](https://static.agibank.com.br/web_public/site/CONDI%C3%87%C3%95ES+GERAIS+DO+CART%C3%83O+CONSIGNADO+E+CART%C3%83O+CONSIGNADO+DE+BENEF%C3%8DCIO+INSS.pdf), respostas e relatos em [`pesquisa/03-dados-de-cartoes.md`](../pesquisa/03-dados-de-cartoes.md), seção 3.4.
+Fontes: [FAQ](https://static.agibank.com.br/web_public/site/faq.pdf), [cartilha](https://static.agibank.com.br/web_public/site/CARTILHA+CARTAO+CONSIGNADO+E+BENEFICIO+CONSIGNADO.pdf), [condições do múltiplo](https://static.agibank.com.br/web_public/site/CONDI%C3%87%C3%95ES+GERAIS+DO+CART%C3%83O+M%C3%9ALTIPLO+(D%C3%89BITO+EOU+CR%C3%89DITO).pdf), [condições do consignado](https://static.agibank.com.br/web_public/site/CONDI%C3%87%C3%95ES+GERAIS+DO+CART%C3%83O+CONSIGNADO+E+CART%C3%83O+CONSIGNADO+DE+BENEF%C3%8DCIO+INSS.pdf), respostas e relatos em [`pesquisa/03-dados-de-cartoes.md`](../1-descoberta/03-dados-de-cartoes.md), seção 3.4.
 
 **Duas fontes oficiais lado a lado:**
 

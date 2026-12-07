@@ -32,7 +32,7 @@ timeline
 
 | Decisão | Antes | Depois | Motivo e fonte |
 |---|---|---|---|
-| Imagens do banco | Tela do app e foto do cartão recebidas para análise | Analisadas e descritas em `docs/pesquisa/`; arquivos fora do repositório | O material é do banco; o repositório é público |
+| Imagens do banco | Tela do app e foto do cartão recebidas para análise | Analisadas e descritas em `docs/1-descoberta/`; arquivos fora do repositório | O material é do banco; o repositório é público |
 
 ### 22:50 · Pesquisa em fontes públicas
 
@@ -47,13 +47,13 @@ timeline
 
 | Decisão | Antes | Depois | Motivo e fonte |
 |---|---|---|---|
-| Acesso ao app e canais | Fora do case | O problema continua sendo desbloqueio e ativação. Acesso ao app (senha, reconhecimento facial, cadastro), falha do telefone e instrução contraditória entre canais entram como fatores da abordagem e da proposta de solução | 143 de 500 avaliações da App Store (29%) tratam de acesso e nenhuma de desbloqueio; reclamações de desbloqueio citam falha de cadastro e de telefone (`docs/pesquisa/02-relatos-de-usuarios.md`). Proposta de trocar o problema por "acesso ao app" recusada pelo dono do estudo: o recorte de ativação se mantém e as evidências se somam à solução |
+| Acesso ao app e canais | Fora do case | O problema continua sendo desbloqueio e ativação. Acesso ao app (senha, reconhecimento facial, cadastro), falha do telefone e instrução contraditória entre canais entram como fatores da abordagem e da proposta de solução | 143 de 500 avaliações da App Store (29%) tratam de acesso e nenhuma de desbloqueio; reclamações de desbloqueio citam falha de cadastro e de telefone (`docs/1-descoberta/02-relatos-de-usuarios.md`). Proposta de trocar o problema por "acesso ao app" recusada pelo dono do estudo: o recorte de ativação se mantém e as evidências se somam à solução |
 
 ### 23:06 · Dados das lojas de apps
 
 | Decisão | Antes | Depois | Motivo e fonte |
 |---|---|---|---|
-| Base quantitativa | Só 500 avaliações da App Store | 40.000 avaliações da Google Play (911 sobre cartão, 50 sobre desbloqueio) e 524 da App Store, com gráficos | Pedido do dono do estudo por dados de satisfação, reclamações e problemas só do processo de cartões. Ver `docs/pesquisa/03-dados-de-cartoes.md` |
+| Base quantitativa | Só 500 avaliações da App Store | 40.000 avaliações da Google Play (911 sobre cartão, 50 sobre desbloqueio) e 524 da App Store, com gráficos | Pedido do dono do estudo por dados de satisfação, reclamações e problemas só do processo de cartões. Ver `docs/1-descoberta/03-dados-de-cartoes.md` |
 | Barreira principal do desbloqueio | Fluxo do app ou falta de orientação | Canal de apoio que não resolve (19 de 50) e acesso ao app (7 de 50); erro no próprio fluxo só em 2 | Leitura manual das 50 avaliações de desbloqueio da Google Play |
 | Medida de satisfação | "NPS após a tarefa" | NPS do processo não é público; substitutos são as notas das lojas (média 2,41 nas avaliações de cartão), com ressalva: parte do público usa a avaliação como pedido de ajuda | 20 das 235 avaliações de 5 estrelas sobre cartão são reclamações |
 | Reclame Aqui | Fonte de contagem por tema | Só nota geral e reclamações individuais; contagem depende de coleta manual | O site bloqueia leitura automática (403) e o estudo não contorna o bloqueio |
@@ -63,21 +63,21 @@ timeline
 | Decisão | Antes | Depois | Motivo e fonte |
 |---|---|---|---|
 | Reclame Aqui (revisto em 05/12/2026) | Só nota geral | Reputação de seis meses, principais problemas de três anos e leitura de 38 reclamações de bloqueio ou desbloqueio | Coleta em navegador visível, com a verificação anti-robô resolvida pelo dono do estudo |
-| Instrução de desbloqueio | Contradição entre canais vista em relatos | Contradição confirmada nas próprias respostas do banco: telefone (cartilha), app (2ª via), app ou loja (cartão benefício consignado), só loja (cartão magnético do benefício) | `docs/pesquisa/03-dados-de-cartoes.md`, seção 3.4 |
+| Instrução de desbloqueio | Contradição entre canais vista em relatos | Contradição confirmada nas próprias respostas do banco: telefone (cartilha), app (2ª via), app ou loja (cartão benefício consignado), só loja (cartão magnético do benefício) | `docs/1-descoberta/03-dados-de-cartoes.md`, seção 3.4 |
 | Tipo de cartão | A escolher | O tipo muda a regra de desbloqueio; o cartão do benefício do INSS exige loja no primeiro acesso, e o cartão consignado de benefício sem conta não tem app | Respostas do banco no Reclame Aqui (09 e 10/2026) |
 
 ### 23:26 · Funil dos dados até o recorte
 
 | Decisão | Antes | Depois | Motivo e fonte |
 |---|---|---|---|
-| Leitura dos dados | Números por fonte, sem ligação entre si | Funil igual para as três fontes: base → negativas → sobre cartão → caminho até o primeiro uso → desbloqueio. Google Play: 19.121 → 570 → 165 → 35. App Store: 457 → 14 → 2 → 0. Reclame Aqui: 185 → 38 lidas → 13 → 4 | Pedido do dono do estudo: mostrar o caminho dos dados até o recorte. Ver `docs/pesquisa/03-dados-de-cartoes.md` |
+| Leitura dos dados | Números por fonte, sem ligação entre si | Funil igual para as três fontes: base → negativas → sobre cartão → caminho até o primeiro uso → desbloqueio. Google Play: 19.121 → 570 → 165 → 35. App Store: 457 → 14 → 2 → 0. Reclame Aqui: 185 → 38 lidas → 13 → 4 | Pedido do dono do estudo: mostrar o caminho dos dados até o recorte. Ver `docs/1-descoberta/03-dados-de-cartoes.md` |
 | Peso dos passos no caminho | Desbloqueio como centro | Na Google Play, acesso ao app (45%) e recebimento (27%) aparecem mais que o desbloqueio (21%) entre as 165 negativas do caminho | Funil da Google Play, seção 1.2 |
 
 ### 23:32 · Personas
 
 | Decisão | Antes | Depois | Motivo e fonte |
 |---|---|---|---|
-| Personas | Rascunho com cliente novo, cliente pouco digital e operação | Principal: pensionista do INSS com cartão do benefício. Secundária: familiar ou procurador. Comparação e restrição da métrica: cliente que recebe o cartão com o empréstimo, às vezes sem pedir. Anti-persona: cliente digital de iPhone. Ator: atendente de loja e central | Pesquisas 1 a 3. Escolha do dono do estudo entre cinco perfis propostos. Ver `docs/persona.md` |
+| Personas | Rascunho com cliente novo, cliente pouco digital e operação | Principal: pensionista do INSS com cartão do benefício. Secundária: familiar ou procurador. Comparação e restrição da métrica: cliente que recebe o cartão com o empréstimo, às vezes sem pedir. Anti-persona: cliente digital de iPhone. Ator: atendente de loja e central | Pesquisas 1 a 3. Escolha do dono do estudo entre cinco perfis propostos. Ver `docs/1-descoberta/05-persona.md` |
 | Tipo de cartão (decidido) | A escolher; recomendação: só o cartão do benefício do INSS | Os dois comparados: cartão do benefício do INSS e cartão múltiplo ou consignado do empréstimo | Decisão do dono do estudo. Tensão: dobra as jornadas e pode diluir a solução |
 | Restrição da métrica de ativação | Ativação como métrica de apoio, sem condição | Ativação só entre quem quer o cartão, ou com proteção: reclamações de cartão não solicitado não podem subir | Relatos de cartão recebido sem pedido (Google Play) |
 
@@ -95,7 +95,7 @@ timeline
 |---|---|---|---|
 | Métrica principal | "Solicitações de cartão resolvidas no app" (rascunho) | Primeiro uso em até 30 dias, entre cartões enviados a quem quer o cartão | Mede o fim do problema ("não chegam ao primeiro uso"). Escolha do dono do estudo entre três opções; alternativas viraram apoio (acerto de canal, contatos por cartão ativado) |
 | Denominador da métrica principal | Cartões entregues | Cartões enviados | Recebimento é 27% das queixas do caminho; contar a partir da entrega esconderia quem não recebeu |
-| Natureza dos dados | Dados sintéticos para demonstrar o método | Toda a etapa de métricas é hipótese; linha de base simulada com 10.000 cartões, calibrada com a composição de barreiras da pesquisa 3 (diferença máxima de 7 pontos) | Decisão do dono do estudo: sem dados reais, simular a partir das pesquisas. Ver `docs/etapas/01-metricas.md` e `scripts/simular_baseline.py` |
+| Natureza dos dados | Dados sintéticos para demonstrar o método | Toda a etapa de métricas é hipótese; linha de base simulada com 10.000 cartões, calibrada com a composição de barreiras da pesquisa 3 (diferença máxima de 7 pontos) | Decisão do dono do estudo: sem dados reais, simular a partir das pesquisas. Ver `docs/1-descoberta/06-metricas.md` e `scripts/simular_baseline.py` |
 | "NPS após a tarefa" | Métrica de apoio | CSAT após o desbloqueio, como proteção | Era CSAT na definição |
 
 ### 23:52 · Ancoragem da simulação nos dados reais
@@ -120,7 +120,7 @@ timeline
 |---|---|---|---|
 | Método de priorização | Proposta de estimar o impacto pelo simulador da etapa 1 | RICE clássico, com alcance tirado da linha de base simulada e impacto, confiança e esforço por julgamento declarado | Escolha do dono do estudo. O simulador devolveria como número o efeito que nós mesmos supuséssemos |
 | Cartão que orienta a priorização | Foco narrativo no cartão do benefício (Dona Cida) | Dois rankings, um por tipo de cartão | Na simulação, o cartão do empréstimo tem 80% do volume e o pior acerto de canal (47,5%); o do benefício tem mais contatos por cartão (1,50) e o público mais vulnerável. Escolha do dono do estudo |
-| Soluções | Quatro frentes, sem soluções | Nove candidatas; envelope por tipo de cartão lidera os dois rankings; a regra única vira pré-requisito | `docs/etapas/02-solucao-priorizacao.md` |
+| Soluções | Quatro frentes, sem soluções | Nove candidatas; envelope por tipo de cartão lidera os dois rankings; a regra única vira pré-requisito | `docs/2-solucao/00-priorizacao.md` |
 | Escopo do protótipo | Suposto só para o cartão do benefício | Os dois tipos de cartão | Decisão do dono do estudo (06/12/2026). O pacote da primeira entrega segue em revisão |
 | Leitura da nota de impacto | Escala citada sem explicação | Tabela com o significado de cada degrau, exemplos do estudo e uma conta completa | Pedido do dono do estudo: a nota de impacto não estava clara |
 
@@ -148,7 +148,7 @@ timeline
 
 | Decisão | Antes | Depois | Motivo e fonte |
 |---|---|---|---|
-| Critério do canal | Varia por fonte: conta digital (FAQ), tipo de cartão (respostas), nenhum (cartilha) | Tipo de cartão + ter ou não conta digital com app | Junta os dois critérios que o próprio banco usa. `docs/solucao/01-regra-unica.md` |
+| Critério do canal | Varia por fonte: conta digital (FAQ), tipo de cartão (respostas), nenhum (cartilha) | Tipo de cartão + ter ou não conta digital com app | Junta os dois critérios que o próprio banco usa. `docs/2-solucao/01-regra-unica.md` |
 | Telefone de desbloqueio | Três conjuntos de números nas fontes oficiais | Um telefone único de desbloqueio (decisão de desenho) | FAQ, cartilha e contratos citam números diferentes |
 | Plano B do cartão do empréstimo | Telefone só na cartilha do consignado | Telefone único como plano B oficial quando o app falha | Acesso ao app é a maior barreira; Procon-SP: 53,9% dos idosos já ficaram sem atendimento só por app |
 | Segunda via | Sempre pelo app (resposta do banco, 05/2026) | Segue a regra do cartão original | A regra atual exclui quem não tem conta digital |
@@ -177,13 +177,13 @@ timeline
 | Comunicação com o cliente | O cliente pergunta depois que trava | O banco avisa no envio, na entrega e no dia 7 sem desbloqueio, sempre com a regra do cartão | Recebimento é 27% das queixas do caminho; o aviso é a solução mais bem sustentada no RICE revisado |
 | Proteção contra cartão não solicitado | Só na métrica | Opção "não pedi este cartão" já no primeiro aviso | Súmula 532 do STJ; risco registrado na persona do Seu Valdir |
 | Familiar ou procurador | Frente sem desenho | Caminho mínimo: o telefone do benefício informa e agenda o cadastro do procurador, sem sistema novo | Jornada completa enxuta; a regra só aparecia depois da reclamação |
-| Telas e peças | Lista genérica | Lista de telas do protótipo e de peças físicas derivada da jornada | `docs/solucao/02-jornada-futura.md`, seção 5 |
+| Telas e peças | Lista genérica | Lista de telas do protótipo e de peças físicas derivada da jornada | `docs/2-solucao/02-jornada-futura.md`, seção 5 |
 
 ### 19:27 · Práticas do setor para quem não pode ir à loja
 
 | Decisão | Antes | Depois | Motivo e fonte |
 |---|---|---|---|
-| Base dos planos B | Desenho do estudo | Comparado com o setor: procurador é comum (regra do INSS); agendamento é comum lá fora (Espanha) e raro aqui (só Mercantil); visita em casa é rara | `docs/pesquisa/04-praticas-do-setor.md` |
+| Base dos planos B | Desenho do estudo | Comparado com o setor: procurador é comum (regra do INSS); agendamento é comum lá fora (Espanha) e raro aqui (só Mercantil); visita em casa é rara | `docs/1-descoberta/04-praticas-do-setor.md` |
 | Jornada da Márcia | Familiar ou procurador como um caso só | Separa procurador de representante legal | Portaria INSS 1.347/2026: a biometria do procurador não identifica o titular |
 | Próxima fase | Não existia | Desbloqueio sem ir à loja por reconhecimento facial e cartão do cuidador com limite | Índia (19 milhões de provas de vida digitais) e Reino Unido (Lloyds, Starling) |
 | RICE | Preparação da ida à loja com confiança de 50% | Mantido | Nenhuma fonte mede o efeito sobre a ativação |
@@ -201,7 +201,7 @@ timeline
 
 | Decisão | Antes | Depois | Motivo e fonte |
 |---|---|---|---|
-| Mensagens | Lista de momentos | 11 mensagens por canal (WhatsApp, SMS, push) para os dois cartões, com a regra do cartão, o plano B e "não pedi" | `docs/solucao/03-textos-ao-cliente.md` |
+| Mensagens | Lista de momentos | 11 mensagens por canal (WhatsApp, SMS, push) para os dois cartões, com a regra do cartão, o plano B e "não pedi" | `docs/2-solucao/03-textos-ao-cliente.md` |
 | Carta do envelope | Instrução por tipo de cartão | Direção de correspondência pessoal (referência enviada pelo dono do estudo); caligrafia só na saudação, passos em letra grande sem serifa | Legibilidade para baixa visão |
 | Interior do envelope | Não existia | Ideia: estampa botânica repetindo a instrução do cartão, cor por tipo. Registrada como ideia, a evoluir no protótipo | Sugestão do dono do estudo |
 | Vídeo e áudio | Não existia | Vídeo de 1 minuto no WhatsApp por cartão; botão Ouvir em cada tela do app | Escolha do dono do estudo |
@@ -301,3 +301,14 @@ timeline
 | Carta | Só texto na saudação | Miniatura do cartão ao lado, na cor do tipo | A pessoa reconhece o cartão que tem na mão |
 | Interior do envelope | Vazio | Carta aparecendo, com a faixa | Mostra a peça em uso |
 | Quadros do vídeo | Ícone solto e frase | Número do passo, legenda em bloco e progresso | Leitura mais clara do roteiro |
+
+### 07/12 · Organização do repositório
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Pastas de `docs/` | `etapas`, `pesquisa`, `solucao`, `marca`, `design-system`, `prototipo`, `pecas`, sem ordem | `1-descoberta` a `6-pecas`, na ordem do estudo | Pedido do dono do estudo; a árvore passa a contar a história |
+| Entrada | Só o README | Só o README. Uma página inicial chegou a ser criada e foi removida | Não foi pedida; o dono do estudo considerou desnecessária |
+| Ícone da aba | Só SVG | ICO, PNG e ícone de toque | O Safari não usa SVG como ícone de aba |
+| Links | Conferidos à mão | `scripts/conferir_links.py` | Evitar link quebrado depois de mover arquivos |
+| Servidor local | `python3 -m http.server` | `scripts/servir.py`, que redireciona os endereços antigos | As abas abertas caíram depois da renumeração |
+| Padrão do envelope aberto | Dois desenhos, um na aba e outro no forro | Um padrão único, com a dobra entre duas linhas | As linhas não casavam na dobra |

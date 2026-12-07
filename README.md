@@ -53,28 +53,47 @@ flowchart LR
 
 ![Quatro instruções oficiais para o mesmo desbloqueio](docs/img/instrucoes-desbloqueio.svg)
 
+## Estrutura do repositório
+
+```
+docs/
+  1-descoberta/         enquadramento, evidências, relatos, dados, práticas do setor, personas e métricas
+  2-solucao/            priorização, regra única, jornada futura, textos e especificação
+  3-marca/              livro de marca do Ágil (26 lâminas), abertura, fontes e fotos
+  4-design-system/      tokens e componentes (agil.css) e a página do design system
+  5-prototipo/          protótipo navegável, wireframes e análise de usabilidade
+  6-pecas/              carta, envelope, mensagens e roteiro do vídeo
+  img/                  gráficos, prints e imagens dos documentos
+  linha-do-tempo.md     o raciocínio, passo a passo
+  evolucao.md           as decisões, com antes e depois
+scripts/                geradores das páginas e dos gráficos, e o conferidor de links
+data/sintetico/         linha de base simulada
+```
+
+Para ver as páginas: `python3 scripts/servir.py` e abrir, por exemplo, `http://localhost:8765/5-prototipo/index.html`. O servidor também redireciona os endereços antigos, de antes da renumeração das pastas.
+
 ## Como ler
 
 Para seguir o raciocínio do início, comece pela [`docs/linha-do-tempo.md`](docs/linha-do-tempo.md).
 
-1. [`docs/etapas/00-enquadramento.md`](docs/etapas/00-enquadramento.md): contexto, problema e recorte.
-2. [`docs/pesquisa/01-evidencias-publicas.md`](docs/pesquisa/01-evidencias-publicas.md): o que as fontes públicas mostram sobre o desbloqueio, a base de clientes e o app.
-3. [`docs/pesquisa/02-relatos-de-usuarios.md`](docs/pesquisa/02-relatos-de-usuarios.md): 500 avaliações do app, reclamações e vídeos sobre desbloqueio.
-4. [`docs/pesquisa/03-dados-de-cartoes.md`](docs/pesquisa/03-dados-de-cartoes.md): números e gráficos das avaliações sobre cartão nas lojas de apps.
-5. [`docs/pesquisa/04-praticas-do-setor.md`](docs/pesquisa/04-praticas-do-setor.md): como bancos do Brasil e do mundo atendem quem não pode ir à loja.
-6. [`docs/persona.md`](docs/persona.md): quem passa pelo problema, com a fonte de cada característica.
-7. [`docs/etapas/01-metricas.md`](docs/etapas/01-metricas.md): métrica principal, árvore de métricas e linha de base simulada.
-8. [`docs/etapas/02-solucao-priorizacao.md`](docs/etapas/02-solucao-priorizacao.md): nove soluções candidatas e a priorização RICE por tipo de cartão.
-9. [`docs/solucao/01-regra-unica.md`](docs/solucao/01-regra-unica.md): a regra única de desbloqueio por tipo de cartão, base de todas as peças.
-10. [`docs/solucao/02-jornada-futura.md`](docs/solucao/02-jornada-futura.md): a jornada com a solução aplicada, por persona, com mapas de serviço.
-11. [`docs/solucao/03-textos-ao-cliente.md`](docs/solucao/03-textos-ao-cliente.md): SMS, WhatsApp, push, carta do envelope, vídeo e áudio das telas, no Banco Ágil (fictício).
-12. [`docs/solucao/04-especificacao-avisos-carta-video.md`](docs/solucao/04-especificacao-avisos-carta-video.md): histórias e critérios de aceite dos avisos, da carta e do vídeo.
-13. [`docs/marca/livro-de-marca.md`](docs/marca/livro-de-marca.md): livro de marca do Ágil, o banco fictício do estudo, em 26 lâminas (`docs/marca/index.html`), com abertura animada, fotos creditadas e o protótipo do app em `docs/prototipo/index.html`.
-14. [`docs/prototipo/01-wireframes.md`](docs/prototipo/01-wireframes.md): wireframes do app, 18 telas em 7 fluxos (`docs/prototipo/wireframes.html`).
-15. [`docs/design-system/design-system.md`](docs/design-system/design-system.md): design system do Ágil, com tokens e 13 componentes (`docs/design-system/index.html`).
-16. [`docs/prototipo/02-alta-definicao.md`](docs/prototipo/02-alta-definicao.md): protótipo navegável do app em alta definição (`docs/prototipo/index.html`).
-17. [`docs/prototipo/03-usabilidade.md`](docs/prototipo/03-usabilidade.md): simplificação para a terceira idade, análise automática das telas, mapas de alcance e roteiro dos testes com pessoas.
-18. [`docs/pecas/pecas-e-mensagens.md`](docs/pecas/pecas-e-mensagens.md): carta, envelope, mensagens e roteiro do vídeo (`docs/pecas/index.html`).
+1. [`docs/1-descoberta/00-enquadramento.md`](docs/1-descoberta/00-enquadramento.md): contexto, problema e recorte.
+2. [`docs/1-descoberta/01-evidencias-publicas.md`](docs/1-descoberta/01-evidencias-publicas.md): o que as fontes públicas mostram sobre o desbloqueio, a base de clientes e o app.
+3. [`docs/1-descoberta/02-relatos-de-usuarios.md`](docs/1-descoberta/02-relatos-de-usuarios.md): 500 avaliações do app, reclamações e vídeos sobre desbloqueio.
+4. [`docs/1-descoberta/03-dados-de-cartoes.md`](docs/1-descoberta/03-dados-de-cartoes.md): números e gráficos das avaliações sobre cartão nas lojas de apps.
+5. [`docs/1-descoberta/04-praticas-do-setor.md`](docs/1-descoberta/04-praticas-do-setor.md): como bancos do Brasil e do mundo atendem quem não pode ir à loja.
+6. [`docs/1-descoberta/05-persona.md`](docs/1-descoberta/05-persona.md): quem passa pelo problema, com a fonte de cada característica.
+7. [`docs/1-descoberta/06-metricas.md`](docs/1-descoberta/06-metricas.md): métrica principal, árvore de métricas e linha de base simulada.
+8. [`docs/2-solucao/00-priorizacao.md`](docs/2-solucao/00-priorizacao.md): nove soluções candidatas e a priorização RICE por tipo de cartão.
+9. [`docs/2-solucao/01-regra-unica.md`](docs/2-solucao/01-regra-unica.md): a regra única de desbloqueio por tipo de cartão, base de todas as peças.
+10. [`docs/2-solucao/02-jornada-futura.md`](docs/2-solucao/02-jornada-futura.md): a jornada com a solução aplicada, por persona, com mapas de serviço.
+11. [`docs/2-solucao/03-textos-ao-cliente.md`](docs/2-solucao/03-textos-ao-cliente.md): SMS, WhatsApp, push, carta do envelope, vídeo e áudio das telas, no Banco Ágil (fictício).
+12. [`docs/2-solucao/04-especificacao-avisos-carta-video.md`](docs/2-solucao/04-especificacao-avisos-carta-video.md): histórias e critérios de aceite dos avisos, da carta e do vídeo.
+13. [`docs/3-marca/livro-de-marca.md`](docs/3-marca/livro-de-marca.md): livro de marca do Ágil, o banco fictício do estudo, em 26 lâminas (`docs/3-marca/index.html`), com abertura animada, fotos creditadas e o protótipo do app em `docs/5-prototipo/index.html`.
+14. [`docs/5-prototipo/01-wireframes.md`](docs/5-prototipo/01-wireframes.md): wireframes do app, 18 telas em 7 fluxos (`docs/5-prototipo/wireframes.html`).
+15. [`docs/4-design-system/design-system.md`](docs/4-design-system/design-system.md): design system do Ágil, com tokens e 13 componentes (`docs/4-design-system/index.html`).
+16. [`docs/5-prototipo/02-alta-definicao.md`](docs/5-prototipo/02-alta-definicao.md): protótipo navegável do app em alta definição (`docs/5-prototipo/index.html`).
+17. [`docs/5-prototipo/03-usabilidade.md`](docs/5-prototipo/03-usabilidade.md): simplificação para a terceira idade, análise automática das telas, mapas de alcance e roteiro dos testes com pessoas.
+18. [`docs/6-pecas/pecas-e-mensagens.md`](docs/6-pecas/pecas-e-mensagens.md): carta, envelope, mensagens e roteiro do vídeo (`docs/6-pecas/index.html`).
 19. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
 
 ## Limites do estudo

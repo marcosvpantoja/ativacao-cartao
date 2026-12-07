@@ -1,8 +1,8 @@
 /* Ágil · design system (banco fictício de estudo de caso). Tokens e componentes do app. */
-@font-face{font-family:Archivo;src:url(../marca/fontes/Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}
-@font-face{font-family:Poppins;src:url(../marca/fontes/Poppins-Regular.ttf);font-weight:400}
-@font-face{font-family:Poppins;src:url(../marca/fontes/Poppins-Medium.ttf);font-weight:500}
-@font-face{font-family:Poppins;src:url(../marca/fontes/Poppins-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Archivo;src:url(../3-marca/fontes/Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:Poppins;src:url(../3-marca/fontes/Poppins-Regular.ttf);font-weight:400}
+@font-face{font-family:Poppins;src:url(../3-marca/fontes/Poppins-Medium.ttf);font-weight:500}
+@font-face{font-family:Poppins;src:url(../3-marca/fontes/Poppins-SemiBold.ttf);font-weight:600}
 :root{
   /* marca */
   --menta:#40FFBC;--profundo:#003734;--nevoa:#D2FCE3;--abismo:#001410;--branco:#FCFCFC;--progresso:#23C48E;

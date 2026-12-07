@@ -114,7 +114,7 @@ flowchart TD
 - Uma premissa da análise inicial estava errada. A maioria da base não é do INSS: cerca de 1,7 milhão de 8,3 milhões recebem o benefício no banco.
 - O banco não adiou lucro. Ele lucra; o que ficou para 2027 foi a recuperação da eficiência.
 
-**Registro:** [`pesquisa/01-evidencias-publicas.md`](pesquisa/01-evidencias-publicas.md).
+**Registro:** [`pesquisa/01-evidencias-publicas.md`](1-descoberta/01-evidencias-publicas.md).
 
 ### 5. 22:51 · Relatos de usuários: o que fortalece as teses
 
@@ -130,7 +130,7 @@ flowchart TD
 
 **Decisão:** o problema continua sendo a ativação. Acesso ao app, telefone que falha, instrução contraditória, cartão ausente no app, uso por terceiros e bloqueios por política **entram como fatores da abordagem e da solução**.
 
-**Registro:** [`pesquisa/02-relatos-de-usuarios.md`](pesquisa/02-relatos-de-usuarios.md) e a tabela de fatores na [etapa 0](etapas/00-enquadramento.md).
+**Registro:** [`pesquisa/02-relatos-de-usuarios.md`](1-descoberta/02-relatos-de-usuarios.md) e a tabela de fatores na [etapa 0](1-descoberta/00-enquadramento.md).
 
 ### 6. 23:02 · Dados quantitativos das lojas de apps
 
@@ -143,7 +143,7 @@ flowchart TD
 - Foram lidas à mão as 50 que citam desbloqueio. A barreira mais citada é o **telefone ou atendimento que não resolve** (19 de 50). Só 2 apontam erro na própria tela de desbloqueio.
 - **Não há NPS público do processo.** As estrelas são um substituto fraco: parte do público dá 5 estrelas pedindo ajuda.
 
-**Registro:** [`pesquisa/03-dados-de-cartoes.md`](pesquisa/03-dados-de-cartoes.md).
+**Registro:** [`pesquisa/03-dados-de-cartoes.md`](1-descoberta/03-dados-de-cartoes.md).
 
 ### 7. 23:07 · Reclame Aqui
 
@@ -185,7 +185,7 @@ flowchart TD
 - 94% das notas do app vêm do Android, o que sustenta o perfil da persona principal.
 - O cliente que não pediu o cartão impõe uma restrição: a ativação não pode ser meta sem proteção contra empurrar cartão para quem não quer.
 
-**Registro:** [`persona.md`](persona.md).
+**Registro:** [`persona.md`](1-descoberta/05-persona.md).
 
 ### 10. 23:40 · O que vamos resolver e onde vamos chegar
 
@@ -201,7 +201,7 @@ flowchart TD
 - **Fora do escopo:** taxas reais, mudança de regras de segurança e conserto do app.
 - **Ponto de chegada:** especificação, protótipo navegável e plano de experimento com dados sintéticos.
 
-**Registro:** seção "O que o estudo resolve e onde chega" na [etapa 0](etapas/00-enquadramento.md) e o roteiro no README.
+**Registro:** seção "O que o estudo resolve e onde chega" na [etapa 0](1-descoberta/00-enquadramento.md) e o roteiro no README.
 
 ### 11. 23:45 · Métricas e linha de base simulada
 
@@ -221,7 +221,7 @@ flowchart TD
 - 65,1% dos cartões enviados a quem quer chegam ao primeiro uso em 30 dias.
 - O cartão do benefício gera quase o dobro de contatos humanos por cartão ativado (1,51 contra 0,86).
 
-**Registro:** [etapa 1](etapas/01-metricas.md), [`scripts/simular_baseline.py`](../scripts/simular_baseline.py) e [`data/sintetico/baseline.csv`](../data/sintetico/baseline.csv).
+**Registro:** [etapa 1](1-descoberta/06-metricas.md), [`scripts/simular_baseline.py`](../scripts/simular_baseline.py) e [`data/sintetico/baseline.csv`](../data/sintetico/baseline.csv).
 
 ### 12. 23:48 · Ancorar a simulação nos dados reais
 
@@ -240,7 +240,7 @@ flowchart TD
 
 **Divergência registrada:** nas avaliações que citam desbloqueio, o atendimento pesa mais que o acesso ao app. Na simulação, calibrada pelo caminho inteiro, acontece o contrário.
 
-**Resultado:** linha de base de 63,2% de primeiro uso em 30 dias, com a justificativa e os gráficos no topo da [etapa 1](etapas/01-metricas.md).
+**Resultado:** linha de base de 63,2% de primeiro uso em 30 dias, com a justificativa e os gráficos no topo da [etapa 1](1-descoberta/06-metricas.md).
 
 ### 13. 23:53 · Revisão e publicação
 
@@ -360,7 +360,7 @@ flowchart TD
 
 ### 25. 07/12 · Protótipo do app e nome do banco
 
-**O que se fez:** primeira versão do protótipo em HTML (`docs/prototipo/index.html`), com as duas jornadas (empréstimo: desbloqueio no app; benefício: agendamento na loja), botão Ouvir, plano B, status com motivo e "Não pedi este cartão".
+**O que se fez:** primeira versão do protótipo em HTML (`docs/5-prototipo/index.html`), com as duas jornadas (empréstimo: desbloqueio no app; benefício: agendamento na loja), botão Ouvir, plano B, status com motivo e "Não pedi este cartão".
 
 **Decisão:** o dono do estudo trocou o nome do banco fictício de Banco Sereno para **Banco Ágil**. Documentos, script e peças foram atualizados; os registros de decisão antigos mantêm o nome anterior como histórico. A identidade visual continua própria, sem elementos do Agibank.
 
@@ -404,7 +404,7 @@ flowchart TD
 
 **O que aconteceu:** os wireframes foram aprovados. O dono do estudo perguntou se havia um design system; não havia, só o livro de marca. Pediu um, baseado no livro, direto e objetivo, e pediu para tirar do livro os botões de abertura e de protótipo.
 
-**O que se fez:** tokens (cor por função, texto, espaço, raio, toque) e 13 componentes tirados dos wireframes, em `docs/design-system/agil.css`, com uma página viva e um resumo. Os botões flutuantes saíram do livro de marca.
+**O que se fez:** tokens (cor por função, texto, espaço, raio, toque) e 13 componentes tirados dos wireframes, em `docs/4-design-system/agil.css`, com uma página viva e um resumo. Os botões flutuantes saíram do livro de marca.
 
 **Decisão:** criadas as cores de erro e de atenção, que a paleta não tinha; botão principal em fundo claro é verde-profundo, porque menta sobre branco não tem contraste; texto do app em Poppins regular, com 18 px no mínimo.
 
@@ -443,6 +443,20 @@ flowchart TD
 **Por quê:** as páginas abriam com um ícone que não era da marca, apontado pelo dono do estudo.
 
 **Correção:** o primeiro desenho do envelope aberto estava errado: a aba apontava para baixo, como num envelope fechado, com a carta na frente. O dono do estudo não entendeu a imagem, com razão. Foi redesenhado com a aba levantada e o forro à mostra. A pedido do dono do estudo, a carta saiu da imagem: fica só o envelope aberto.
+
+### 35. 07/12 · Organização das pastas e ícone das páginas
+
+**O que aconteceu:** o dono do estudo pediu para reajustar o visual e a organização dos arquivos, e avisou que o ícone da aba continuava errado.
+
+**O que se fez:** as pastas de `docs/` passaram a seguir a ordem do estudo, numeradas de 1 a 6 (descoberta, solução, marca, design system, protótipo, peças). Um roteiro reescreveu os links e outro confere que nenhum quebrou. O ícone da aba ganhou versões PNG e ICO.
+
+**Por que o ícone não tinha mudado:** a primeira correção usou só um arquivo SVG, que o Safari não aceita como ícone de aba, e não havia o `favicon.ico` que os navegadores procuram por padrão.
+
+**Conferência:** 204 links locais verificados, nenhum quebrado.
+
+**O que quebrou e foi corrigido:** a renumeração mudou os endereços das páginas, e as abas abertas no endereço antigo caíram. O conferidor só olhava os links de dentro do repositório, não os endereços já abertos no navegador. Um servidor próprio (`scripts/servir.py`) passou a redirecionar os endereços antigos. No envelope aberto, a aba e o forro eram dois desenhos com padrões separados, que não casavam na dobra; viraram um padrão único e contínuo.
+
+**Removido:** uma página inicial com o resumo do estudo tinha sido criada sem pedido. O dono do estudo considerou desnecessária, e ela saiu.
 
 ### Onde o estudo está
 
