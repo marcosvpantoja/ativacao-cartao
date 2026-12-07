@@ -370,6 +370,14 @@ flowchart TD
 
 **Aprendizado:** recorte de fundo só funciona em retrato de estúdio; para foto de ambiente, a forma arredondada resolve melhor e dá unidade ao livro.
 
+### 29. 07/12 · Protótipo, etapa 1: wireframes
+
+**O que aconteceu:** o dono do estudo aprovou o livro de marca e pediu ênfase no protótipo, em duas etapas: wireframes e depois alta definição. Aprovou os sete fluxos propostos.
+
+**O que se fez:** 18 telas em baixa fidelidade, sem marca, em 7 fluxos (chegada do cartão, desbloqueio no app, marcar hora na loja, plano B, status com motivo, "não pedi este cartão" e lembrete do dia 7), com a indicação de para onde cada botão leva e uma nota do que cada tela resolve.
+
+**Decisão:** o caminho do procurador, a tela do atendente e o login ficam fora desta versão.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
