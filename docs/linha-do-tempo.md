@@ -504,6 +504,18 @@ flowchart TD
 
 **Conferência:** os números foram relidos contra os documentos de origem. Uma frase sobre as "quatro instruções" estava imprecisa e foi corrigida para os quatro canais e três conjuntos de telefones que a regra única registra.
 
+### 41. 07/12 · Capa, resumo e histórico por etapas
+
+**O que aconteceu:** o dono do estudo pediu para subir tudo ao GitHub com commits, organizar as tags, retirar o Claude como coautor, trocar a "resposta em uma imagem" do README por uma referência ao documento, acrescentar uma foto de capa e um resumo no topo, e fazer de todo o histórico uma sequência de etapas do projeto, em vários commits.
+
+**O que se fez:**
+- **README:** capa e resumo no topo. A proposta deixou de aparecer como imagem; o README aponta para o PDF e para os capítulos.
+- **Coautor:** conferido, e nenhum commit tinha o Claude como coautor; todos os 50 tinham só o dono do estudo como autor. O GitHub também lista só ele como contribuidor.
+- **Histórico:** os 50 commits foram reorganizados em **28 commits, um por etapa**, na ordem do estudo (enquadramento, três pesquisas, personas, métrica, priorização, quatro peças de solução, marca, protótipo em três etapas, design system, peças, organização, proposta, plano de experimento, publicação, abertura e README). Os commits de correção foram incorporados à etapa a que pertenciam. As datas originais foram mantidas, e a árvore de arquivos final ficou idêntica à anterior. Foi preciso um envio forçado, porque o histórico mudou.
+- **Tags:** seis marcos e a versão 1.0; descrição e tópicos do repositório definidos.
+
+**Cuidado com o envio forçado:** quem tivesse clonado o repositório antes ficaria com um histórico diferente. A cópia do histórico original ficou só na máquina local, na branch `backup/historico-original`, sem ser enviada ao GitHub.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.

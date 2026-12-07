@@ -350,3 +350,13 @@ timeline
 |---|---|---|---|
 | Estrutura do README | Roteiro, tabela de etapas e lista de documentos | Narrativa em onze capítulos, do problema à prova, cada um com pergunta, achado, imagem e link | Pedido do dono do estudo: ordem de informações e storytelling até a resolução |
 | Abertura do README | Descrição do estudo | Problema em uma frase e a resposta em uma imagem, com três tempos de leitura | Quem decide lê em dois minutos |
+
+### 07/12 · Histórico e tags
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Histórico do Git | 50 commits, com correções e refeitos misturados | 28 commits, um por etapa do projeto, com as datas originais | Pedido do dono do estudo |
+| Coautoria | Sem coautor nos commits | Sem coautor: conferido, sem mudança necessária | Pedido do dono do estudo |
+| Tags | Nenhuma | `v0.1-descoberta` a `v0.6-proposta-e-experimento` e `v1.0` | Pedido do dono do estudo |
+| Tópicos do repositório | Nenhum | 16 tópicos e descrição | Descoberta do repositório no GitHub |
+| README | "Resposta em uma imagem" | Capa e resumo no topo; a resposta é uma referência ao PDF | Pedido do dono do estudo |
