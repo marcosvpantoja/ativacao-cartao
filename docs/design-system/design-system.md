@@ -45,7 +45,7 @@ Espaços: 4, 8, 12, 16, 24, 32 e 48 px. Raio: 12 px em campos, 20 px em blocos, 
 
 ## Componentes
 
-Treze: botão (principal, secundário, perigo, texto), campo de texto, opção de escolha, barra de passos, etiqueta de estado, cartão (dois tipos), bloco de telefone, aviso (sucesso, erro, atenção, informação), barra do topo, botão Ouvir, lista, notificação e foto.
+Quinze: botão (principal, secundário, perigo, texto), campo de texto, opção de escolha, barra de passos, etiqueta de estado, cartão (dois tipos), bloco de telefone, aviso (sucesso, erro, atenção, informação), barra do topo, botão Ouvir, lista, notificação, foto, casas de dígito e teclado de números.
 
 ![Botões e campos](../img/design-system/componentes-1.png)
 

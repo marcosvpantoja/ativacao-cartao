@@ -93,3 +93,17 @@
 .ag-tela{background:var(--fundo);display:flex;flex-direction:column;min-height:100%}
 .ag-corpo{flex:1;padding:var(--e5) 20px;display:flex;flex-direction:column;gap:var(--e4)}
 .ag-foto{background-size:cover;background-position:50% 30%;border-radius:0 80px 0 0}
+/* casas de dígito (senha e final do cartão) */
+.ag-casas{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ag-casas i{height:68px;border:2px solid var(--borda-suave);border-radius:var(--r-campo);background:#fff;display:grid;place-items:center;font:600 30px/1 var(--f-texto);font-style:normal;color:var(--texto)}
+.ag-casas i.cheia{border-color:var(--borda)}
+.ag-casas i.vez{border-color:var(--borda);box-shadow:var(--foco)}
+.ag-casas.erro i{border-color:var(--erro);background:var(--erro-fundo)}
+.ag-casas.oculta i.cheia{font-size:0}.ag-casas.oculta i.cheia:after{content:"";width:16px;height:16px;border-radius:50%;background:var(--texto)}
+/* teclado de números */
+.ag-teclado{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ag-teclado button{font:600 26px/1 var(--f-texto);min-height:58px;border:0;border-radius:var(--r-campo);background:var(--fundo-suave);color:var(--profundo);cursor:pointer}
+.ag-teclado button:active{background:var(--menta)}
+.ag-teclado button:focus-visible{outline:0;box-shadow:var(--foco)}
+.ag-teclado button.aux{font-size:15px;background:transparent;border:2px solid #C9D6D3}
+.ag-teclado button[disabled]{opacity:.35;cursor:default}

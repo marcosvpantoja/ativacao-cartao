@@ -70,6 +70,10 @@ flowchart LR
 | "Não pedi este cartão" visível na tela inicial e no status | Súmula 532 do STJ; proteção contra cartão não solicitado |
 | Erro diz o que conferir | "Olhe a frente do cartão" é mais útil que "dados inválidos" |
 
+## O que mudou depois
+
+Na alta definição, o passo 1 deixou de pedir o CPF e a senha passou a ser digitada uma vez só, em quatro casas, com teclado na tela. Os wireframes acima mostram a versão anterior. Ver [`03-usabilidade.md`](03-usabilidade.md).
+
 ## Fora desta versão
 
 - Caminho da Márcia (procurador ou representante legal), que depende da loja.

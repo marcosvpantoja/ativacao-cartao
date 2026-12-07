@@ -15,7 +15,7 @@ flowchart LR
 | Dois tipos de cartão | Troca entre empréstimo (Seu Valdir) e benefício (Dona Cida); telas, cores, telefone e botão principal mudam |
 | Os 7 fluxos | Do aviso de entrega ao cartão funcionando, cancelado ou com hora marcada |
 | Estado do cartão | Bloqueado, com hora marcada, ativo ou cancelado; a tela "Meu cartão" e a tela inicial acompanham |
-| Validação | Final do cartão, CPF com 11 números, senha de 4 números repetida e não óbvia |
+| Validação | Final do cartão em quatro casas e senha de 4 números, digitada uma vez e não óbvia |
 | Erro com saída | Na segunda falha dos dados, ligar para o telefone do cartão vira o botão principal |
 | Ouvir | Lê o título e a instrução de cada tela em português; nunca lê senha nem número completo |
 | Retomada | O lembrete do dia 7 volta para o passo em que a pessoa parou |
@@ -55,13 +55,16 @@ flowchart LR
 |---|---|---|---|
 | Tela inicial | Lista simples | Bloco verde-profundo com a saudação e o botão principal em menta | O passo principal ganha peso; o resto fica abaixo |
 | Tela inicial do benefício depois de marcar | Não existia | Mostra "Sua hora está marcada" e o botão para ver | A tela inicial precisa refletir o estado |
-| Senha | Só "repita a senha" | Recusa sequências óbvias, como 1234 | Segurança sem atrito |
+| Senha | Senha e repetição | Quatro casas, digitada uma vez, com "Mostrar os números"; recusa as óbvias | Menos digitação para a terceira idade |
+| Dados do passo 1 | Final do cartão e CPF | Só o final do cartão, com teclado na tela | O app já sabe quem é o cliente |
 | Cartão cancelado | Igual ao ativo | Aparece em cinza | O estado não depende só da etiqueta |
 | Plano B do empréstimo | "Ir a uma loja" como botão | "Tentar de novo no app" como botão; a loja vira aviso | O telefone e o app resolvem antes da loja |
 
 ## Como foi conferido
 
 Os sete fluxos foram percorridos no navegador por um roteiro automático de 24 passos, incluindo os erros de dados e de senha, sem nenhum erro de código. As imagens deste documento vêm desse roteiro.
+
+A análise de usabilidade e as simplificações estão em [`03-usabilidade.md`](03-usabilidade.md).
 
 ## Limites
 

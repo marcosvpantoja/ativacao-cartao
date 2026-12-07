@@ -271,3 +271,14 @@ timeline
 | Tela inicial | Igual em qualquer estado | Reflete o estado: chegou, hora marcada, falta um passo | Coerência entre telas |
 | Plano B do empréstimo | Loja como botão | App e telefone como botões; loja como aviso | Regra única: o telefone desbloqueia |
 | Senha | Aceitava qualquer sequência | Recusa as óbvias, como 1234 | Segurança |
+
+### 07/12 · Simplificação para a terceira idade
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Campos de número | Campo largo | Quatro casas de um dígito | Pedido do dono do estudo; a pessoa vê quantos números faltam |
+| Senha | Senha e repetição (8 números) | Digitada uma vez (4 números), com "Mostrar os números" | Mais direto para a terceira idade |
+| Teclado | Do aparelho | De números, grande, na tela | Não cobre o botão nem muda de teclado |
+| CPF no app | Pedido no passo 1 | Não pedido | O app já identifica o cliente. A regra única continua exigindo CPF no telefone |
+| Telas com rolagem | Duas | Nenhuma | Achado da análise automática |
+| Página de teste | Rodapé ilegível | Três colunas com aviso legível | Pedido do dono do estudo |

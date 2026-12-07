@@ -415,6 +415,16 @@ flowchart TD
 
 **Limite:** ainda não testado com clientes.
 
+### 32. 07/12 · Simplificação para a terceira idade e análise de usabilidade
+
+**O que aconteceu:** o dono do estudo apontou que a página de teste tinha texto ilegível no rodapé, que os campos de número eram largos demais e que a senha podia ser mais direta, por se tratar de terceira idade. Pediu um teste de usabilidade, como mapa de calor.
+
+**O que se fez:** página de teste reorganizada (cabeçalho, três colunas, aviso legível). Final do cartão e senha em quatro casas de um dígito, com teclado grande na própria tela; a senha passa a ser digitada uma vez, com "Mostrar os números"; o CPF saiu do app. O desbloqueio caiu de 31 para 12 toques. Um roteiro mediu 14 telas (alvos de toque, espaços, texto, leitura) e gerou mapas de alcance do polegar.
+
+**O que a análise achou:** duas telas exigiam rolagem e três textos estavam difíceis; foram corrigidos.
+
+**Limite, dito com clareza:** os mapas são um modelo, não toques de pessoas. O teste com clientes de 60 anos ou mais continua faltando e é o único que pode dizer se a usabilidade está simplificada. O roteiro dos testes está no documento.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
