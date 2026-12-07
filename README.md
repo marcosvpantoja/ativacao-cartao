@@ -1,18 +1,28 @@
-# O cartão chega. E depois?
+![O cartão chega. E depois? Estudo de caso de produto sobre desbloqueio e ativação de cartão](docs/img/capa.png)
 
-Estudo de caso de produto sobre o **desbloqueio e a ativação de cartão** em um banco de porte médio que combina atendimento digital e presencial. Vai do problema à proposta, passando por pesquisa, métrica, solução, marca, protótipo, peças físicas e plano de experimento.
+## Resumo
 
-> **Independente e declarado.** O banco de referência do problema é o Agibank, descrito só com informação pública, sem vínculo e sem dados internos. A solução é desenhada para um banco fictício, o **Ágil**, com identidade própria, para não imitar nenhuma marca real. Todo número sem fonte pública é simulado e está marcado como tal.
+Uma parte dos cartões entregues nunca é usada, porque o cliente não sabe qual canal o desbloqueia. Este estudo de caso de produto parte de dados públicos de um banco com atendimento digital e presencial, mede o problema com uma linha de base simulada e declarada, e propõe **uma regra de desbloqueio por tipo de cartão, dita do mesmo jeito em todos os canais**, com avisos no caminho, carta e envelope que repetem a instrução e um app com um passo por tela.
+
+| | |
+|---|---|
+| **Problema** | Pensionistas do INSS e clientes de empréstimo recebem o cartão e não chegam ao primeiro uso: o banco indica quatro canais diferentes para o mesmo desbloqueio |
+| **Ponto de partida** | 63,2% de primeiro uso em 30 dias, na linha de base simulada (faixa de 57% a 69%) |
+| **Solução** | Regra única por tipo de cartão, avisos, carta e envelope, app simplificado para a terceira idade |
+| **Entregáveis** | [Protótipo navegável](https://marcosvpantoja.github.io/ativacao-cartao/5-prototipo/index.html) · [peças físicas e mensagens](https://marcosvpantoja.github.io/ativacao-cartao/6-pecas/index.html) · [proposta de uma página](docs/7-proposta/proposta-de-uma-pagina.pdf) |
+| **Valor** | Cada ponto a mais no primeiro uso vale cerca de 911 cartões por ano, entre R$ 95 mil e R$ 290 mil de receita bruta, se forem cartões de crédito. É uma estimativa com médias nacionais |
+| **Como provar** | Piloto de três meses com sorteio por cartão e três cenários de meta (+2, +4 e +6 pontos) |
+| **Limite** | Nenhum teste com pessoas e nenhum dado interno do banco: o que é simulado ou hipótese está marcado |
+
+> **Independente e declarado.** O banco de referência do problema é o Agibank, descrito só com informação pública, sem vínculo e sem dados internos. A solução é desenhada para um banco fictício, o **Ágil**, com identidade própria, para não imitar nenhuma marca real.
 
 ## O problema, em uma frase
 
 Clientes que recebem um cartão, principalmente pensionistas do INSS com o cartão do benefício, não chegam ao primeiro uso porque **não sabem qual canal desbloqueia o cartão deles**, e os caminhos até o desbloqueio (app, telefone, loja) falham ou se contradizem.
 
-## A resposta, em uma imagem
+## A resposta
 
-![Proposta de uma página](docs/img/proposta.png)
-
-**Uma regra de desbloqueio por tipo de cartão, dita do mesmo jeito em todos os canais**, com avisos no caminho, carta e envelope que repetem a instrução e um app com um passo por tela. Cada ponto a mais no primeiro uso em 30 dias vale cerca de 911 cartões por ano e, se forem cartões de crédito, entre R$ 95 mil e R$ 290 mil de receita bruta por ano. É uma estimativa com médias nacionais, não uma projeção do banco.
+Está na [proposta de uma página](docs/7-proposta/proposta-de-uma-pagina.pdf), um PDF para quem decide, e se desdobra nos capítulos abaixo: a regra e a jornada no [capítulo 7](#7-a-solução), o produto no [9](#9-o-produto) e o valor e a prova no [11](#11-quanto-vale-e-como-provar).
 
 ## Como ler
 
