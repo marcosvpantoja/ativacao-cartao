@@ -48,6 +48,9 @@ timeline
                   : Cores de erro e atenção criadas
     Alta definição : 18 telas navegáveis, com áudio
                    : 7 fluxos conferidos por roteiro
+    Usabilidade : Casas de dígito e teclado na tela
+                : 14 telas medidas
+    Peças : Carta, envelope, mensagens e vídeo
 ```
 
 **Como o problema foi se estreitando:**
@@ -425,9 +428,26 @@ flowchart TD
 
 **Limite, dito com clareza:** os mapas são um modelo, não toques de pessoas. O teste com clientes de 60 anos ou mais continua faltando e é o único que pode dizer se a usabilidade está simplificada. O roteiro dos testes está no documento.
 
+### 33. 07/12 · Peças físicas e mensagens
+
+**O que se fez:** carta do envelope (frente e verso) para os dois cartões, envelope por fora e por dentro, as mensagens de cada momento em WhatsApp, SMS e push, e o roteiro do vídeo em cinco quadros. Tudo com a marca do Ágil e as mesmas frases do app.
+
+**Decisão:** a frente do envelope não cita o cartão, porque anunciar o conteúdo facilita furto de correspondência; a instrução vai por dentro, no padrão do raio. A carta deixou a direção de correspondência pessoal (caligrafia e estampa botânica) e seguiu a marca. O passo do empréstimo não cita mais o CPF.
+
+**Conferência:** o gerador contou os SMS; todos cabem em 160 caracteres.
+
+### 34. 07/12 · Refino das peças e ícone das páginas
+
+**O que se fez:** mais uma passada de desenho nas peças. A carta ganhou a miniatura do cartão ao lado da saudação e uma faixa no verso; o interior do envelope passou a mostrar a carta saindo; os quadros do vídeo ganharam o número do passo, a legenda em bloco e a marca de progresso; a página ganhou a sequência dos dias no topo. Todas as páginas do estudo passaram a usar o mesmo ícone de aba, o raio do Ágil.
+
+**Por quê:** as páginas abriam com um ícone que não era da marca, apontado pelo dono do estudo.
+
+**Correção:** o primeiro desenho do envelope aberto estava errado: a aba apontava para baixo, como num envelope fechado, com a carta na frente. O dono do estudo não entendeu a imagem, com razão. Foi redesenhado com a aba levantada e o forro à mostra. A pedido do dono do estudo, a carta saiu da imagem: fica só o envelope aberto.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
 - **Feito na solução:** regra única, jornada futura, textos ao cliente e especificação dos avisos, da carta e do vídeo.
 - **Feito na marca e no produto:** livro de marca do Ágil (26 lâminas), wireframes do app (18 telas, 7 fluxos), design system (tokens e 13 componentes) e protótipo em alta definição, navegável.
-- **Falta:** especificação de regra e telefones, do app e dos bastidores; peças físicas e mensagens com a marca nova; proposta de uma página; plano de experimento e publicação no GitHub Pages.
+- **Feito nas peças:** carta, envelope, mensagens e roteiro do vídeo com a marca do Ágil.
+- **Falta:** proposta de uma página; plano de experimento e publicação no GitHub Pages; teste com pessoas; especificação de regra e telefones, do app e dos bastidores.

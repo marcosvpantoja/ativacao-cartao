@@ -74,7 +74,8 @@ Para seguir o raciocínio do início, comece pela [`docs/linha-do-tempo.md`](doc
 15. [`docs/design-system/design-system.md`](docs/design-system/design-system.md): design system do Ágil, com tokens e 13 componentes (`docs/design-system/index.html`).
 16. [`docs/prototipo/02-alta-definicao.md`](docs/prototipo/02-alta-definicao.md): protótipo navegável do app em alta definição (`docs/prototipo/index.html`).
 17. [`docs/prototipo/03-usabilidade.md`](docs/prototipo/03-usabilidade.md): simplificação para a terceira idade, análise automática das telas, mapas de alcance e roteiro dos testes com pessoas.
-18. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
+18. [`docs/pecas/pecas-e-mensagens.md`](docs/pecas/pecas-e-mensagens.md): carta, envelope, mensagens e roteiro do vídeo (`docs/pecas/index.html`).
+19. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
 
 ## Limites do estudo
 

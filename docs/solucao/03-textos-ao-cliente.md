@@ -101,17 +101,7 @@ flowchart TB
 
 **Verso:** como criar e guardar a senha, aviso de segurança ("o banco nunca pede a senha por telefone") e, só no cartão do empréstimo, o QR Code para abrir o app.
 
-**Rascunhos** (primeira ideia, o desenho final fica para o protótipo):
-
-| Cartão do benefício | Cartão do empréstimo |
-|---|---|
-| ![Rascunho da carta do cartão do benefício](../img/pecas/carta-beneficio.svg) | ![Rascunho da carta do cartão do empréstimo](../img/pecas/carta-emprestimo.svg) |
-
-**Ideia para o envelope, a evoluir no protótipo:** o interior do envelope com estampa botânica que repete, no meio das folhas, a instrução do cartão ("ligue 0800 000 0002 · marque a hora · vá à loja"). Mesmo que a carta se perca, o envelope lembra o que fazer. A cor do envelope muda por tipo de cartão: lavanda para o benefício, azul-claro para o empréstimo. A instrução fica legível e explícita, não escondida: é um reforço, não uma mensagem oculta.
-
-| Interior, cartão do benefício | Interior, cartão do empréstimo |
-|---|---|
-| ![Rascunho do interior do envelope do cartão do benefício](../img/pecas/envelope-beneficio.svg) | ![Rascunho do interior do envelope do cartão do empréstimo](../img/pecas/envelope-emprestimo.svg) |
+**Desenho final:** a carta e o envelope foram desenhados com a marca do Ágil em [`docs/pecas/pecas-e-mensagens.md`](../pecas/pecas-e-mensagens.md). A direção de correspondência pessoal, com caligrafia e estampa botânica, foi substituída pela identidade sóbria da marca; a ideia de repetir a instrução no interior do envelope foi mantida, agora com o padrão do raio. Os rascunhos antigos saíram do repositório.
 
 ## 5. Vídeo pelo WhatsApp
 

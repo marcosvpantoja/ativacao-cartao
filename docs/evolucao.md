@@ -282,3 +282,22 @@ timeline
 | CPF no app | Pedido no passo 1 | Não pedido | O app já identifica o cliente. A regra única continua exigindo CPF no telefone |
 | Telas com rolagem | Duas | Nenhuma | Achado da análise automática |
 | Página de teste | Rodapé ilegível | Três colunas com aviso legível | Pedido do dono do estudo |
+
+### 07/12 · Peças físicas e mensagens
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Estilo da carta | Correspondência pessoal, caligrafia e estampa botânica | Marca do Ágil, faixa na cor do cartão | A marca mudou depois da direção original |
+| Frente do envelope | Sem definição | Discreta, sem citar o cartão | Segurança: não anunciar o conteúdo |
+| Interior do envelope | Estampa botânica com a instrução | Padrão do raio com a instrução e o telefone | Mantém a ideia do dono do estudo, na marca nova |
+| Passo do empréstimo na carta e no vídeo | Cartão e CPF | Só os 4 últimos números | Coerência com o app |
+| Rascunhos antigos | `docs/img/pecas/*.svg` | Removidos | Substituídos pelas peças finais |
+
+### 07/12 · Refino das peças e ícone das páginas
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Ícone da aba | O do navegador, ou de outro projeto | Raio do Ágil em todas as seis páginas | Pedido do dono do estudo |
+| Carta | Só texto na saudação | Miniatura do cartão ao lado, na cor do tipo | A pessoa reconhece o cartão que tem na mão |
+| Interior do envelope | Vazio | Carta aparecendo, com a faixa | Mostra a peça em uso |
+| Quadros do vídeo | Ícone solto e frase | Número do passo, legenda em bloco e progresso | Leitura mais clara do roteiro |
