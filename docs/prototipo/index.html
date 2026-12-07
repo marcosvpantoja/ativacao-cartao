@@ -1,141 +1,220 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Banco Ágil · protótipo de desbloqueio do cartão (estudo de caso)</title>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ágil · protótipo do app (estudo de caso)</title>
+<link rel="stylesheet" href="../design-system/agil.css">
 <style>
-:root{--petroleo:#003734;--areia:#F3FDF7;--texto:#001410;--benef:#40FFBC;--benef-d:#003734;--emp:#D2FCE3;--emp-d:#003734;--cor:var(--emp);--cor-d:var(--emp-d);--ok:#0B7A55;--alerta:#8A3B12}
-*{box-sizing:border-box}
-body{margin:0;font-family:"Atkinson Hyperlegible",Verdana,Arial,sans-serif;background:#D2FCE3;color:var(--texto);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:16px}
-body.benef{--cor:var(--benef);--cor-d:var(--benef-d)}
-h1{font-size:18px;margin:0 0 4px;text-align:center}
-.aviso{max-width:760px;text-align:center;font-size:13px;margin:0 0 12px}
-.painel{display:flex;gap:24px;flex-wrap:wrap;justify-content:center;align-items:flex-start}
-.ctrl{width:280px;font-size:14px}
-.ctrl h2{font-size:14px;margin:14px 0 6px}
-.seg{display:flex;gap:6px}
-.seg button,.atalhos button{font:inherit;border:2px solid var(--petroleo);background:#fff;color:var(--petroleo);border-radius:10px;padding:8px 10px;cursor:pointer;flex:1}
-.seg button[aria-pressed=true]{background:var(--petroleo);color:#fff}
-.atalhos{display:grid;gap:6px}.atalhos button{text-align:left}
-.fone{width:340px;height:660px;background:#101820;border-radius:38px;padding:12px;box-shadow:0 10px 30px #0004}
-.tela{background:var(--areia);height:100%;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;position:relative}
-.topo{background:var(--petroleo);color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;font-weight:700}
-.topo small{font-weight:400;opacity:.85}
-.corpo{flex:1;overflow:auto;padding:18px;display:flex;flex-direction:column;gap:14px}
-.corpo h3{font-size:24px;line-height:1.2;margin:0}
-.corpo p{font-size:18px;line-height:1.4;margin:0}
-.cartao{border-radius:16px;padding:16px;background:linear-gradient(135deg,var(--cor),#fff);color:var(--cor-d);height:130px;display:flex;flex-direction:column;justify-content:space-between;border:2px solid var(--cor-d)}
-.cartao b{font-size:16px}.cartao span{font-size:20px;letter-spacing:2px}
-.tag{display:inline-block;font-size:14px;font-weight:700;padding:4px 10px;border-radius:99px;background:#fff;border:2px solid var(--cor-d);color:var(--cor-d)}
-.btn{font:inherit;font-size:20px;font-weight:700;border:0;border-radius:14px;padding:16px;background:var(--petroleo);color:#fff;cursor:pointer;width:100%;text-align:center;text-decoration:none;display:block}
-.btn.sec{background:#fff;color:var(--petroleo);border:2px solid var(--petroleo)}
-.btn.link{background:none;color:var(--alerta);border:0;font-size:16px;text-decoration:underline;padding:8px}
-.ouvir{font:inherit;font-size:16px;font-weight:700;border:2px solid var(--petroleo);background:#fff;color:var(--petroleo);border-radius:99px;padding:8px 14px;cursor:pointer;align-self:flex-start}
-label{font-size:17px;font-weight:700;display:block;margin-bottom:6px}
-input{font:inherit;font-size:22px;width:100%;padding:12px;border:2px solid var(--petroleo);border-radius:12px;background:#fff}
-.fone-box{background:var(--petroleo);color:#fff;border-radius:14px;padding:14px;text-align:center}
-.fone-box b{font-size:28px;display:block}
-.opcoes{display:grid;gap:8px}.opcoes button{font:inherit;font-size:18px;text-align:left;border:2px solid var(--petroleo);background:#fff;border-radius:12px;padding:12px;cursor:pointer}
-.opcoes button[aria-pressed=true]{background:var(--cor);border-color:var(--cor-d);font-weight:700}
-.ok{color:var(--ok)}.erro{color:var(--alerta);font-size:16px;font-weight:700}
-.nota{font-size:14px!important;opacity:.85}
-.passos{display:flex;gap:6px;justify-content:center}.passos i{width:34px;height:6px;border-radius:3px;background:#0002}.passos i.on{background:var(--petroleo)}
-.legenda{max-width:300px;font-size:13px}
-</style>
-</head>
-<body>
-<h1>Banco Ágil · desbloqueio do cartão</h1>
-<p class="aviso">Protótipo de estudo de caso. O Banco Ágil, os clientes, os telefones e os números são fictícios. Nada aqui é um serviço real e nenhuma informação digitada é enviada ou guardada.</p>
-<div class="painel">
-  <div class="ctrl">
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}body{background:var(--nevoa)}
+.pagina{max-width:1180px;margin:0 auto;padding:28px 20px 40px;display:grid;grid-template-columns:330px 1fr 300px;gap:28px;align-items:start}
+@media(max-width:1080px){.pagina{grid-template-columns:1fr}.fone{margin:0 auto}}
+.painel{background:var(--branco);border-radius:24px;padding:22px;font-size:15px}
+.painel h1{font:500 26px/1.1 var(--f-titulo);font-stretch:120%;margin:14px 0 8px;color:var(--profundo)}
+.painel h2{font:600 13px/1 var(--f-texto);letter-spacing:.06em;text-transform:uppercase;color:var(--sucesso);margin:22px 0 10px}
+.painel p{margin:0 0 8px;color:var(--texto-suave);line-height:1.45}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg button,.atalho{font:600 14px/1.2 var(--f-texto);border:2px solid var(--profundo);background:#fff;color:var(--profundo);border-radius:14px;padding:10px;cursor:pointer;text-align:left}
+.seg button small{display:block;font-weight:400;font-size:12px;margin-top:2px}
+.seg button[aria-pressed=true]{background:var(--profundo);color:#fff}
+.atalhos{display:grid;gap:6px}.atalho{border-width:1.5px;border-color:#C9D6D3;font-weight:500;display:flex;gap:10px;align-items:center;padding:9px 12px}
+.atalho b{font:600 12px/1 var(--f-texto);background:var(--nevoa);border-radius:6px;padding:4px 6px;min-width:34px;text-align:center}
+.atalho.aqui{border-color:var(--profundo);background:var(--nevoa)}
+.nota{background:var(--nevoa);border-radius:16px;padding:14px;color:var(--profundo)!important;font-weight:500}
+.fone{width:392px;height:812px;border-radius:54px;background:#0c1110;padding:12px;box-shadow:0 30px 60px rgba(0,55,52,.25),inset 0 0 0 2px #3c4443;position:sticky;top:20px}
+.vidro{height:100%;border-radius:42px;overflow:hidden;position:relative;background:var(--branco)}
+.rolagem{height:100%;overflow-y:auto;scrollbar-width:none}.rolagem::-webkit-scrollbar{display:none}
+.ag-tela{min-height:100%}
+.heroi{background:var(--profundo);color:var(--branco);border-radius:0 0 32px 32px;padding:8px 20px 24px;display:grid;gap:14px}
+.heroi p{margin:0;color:var(--nevoa)}
+.bloqueio{min-height:100%;background:linear-gradient(170deg,#0b5a52,var(--profundo) 45%,var(--abismo));color:#fff;padding:70px 16px 24px;display:flex;flex-direction:column}
+.bloqueio .hora{font:500 76px/1 var(--f-titulo);font-stretch:112%;text-align:center}.bloqueio .data{text-align:center;font-size:17px;color:var(--nevoa);margin-bottom:auto}
+.bloqueio .ag-notificacao{cursor:pointer}.bloqueio .acoes span{cursor:pointer}
+.centro{text-align:center;display:grid;gap:10px;justify-items:center;padding-top:8px}
+.selo{width:84px;height:84px;border-radius:50%;background:var(--nevoa);display:grid;place-items:center}.selo svg{width:40px;height:40px;fill:none;stroke:var(--sucesso);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.linha-dado{display:flex;justify-content:space-between;gap:12px;font-size:16px;padding:12px 0;border-bottom:1px solid #E3EAE8}.linha-dado b{font-weight:600;text-align:right}
+.voltar{background:none;border:0;color:var(--nevoa);font:500 15px var(--f-texto);cursor:pointer;padding:6px 0;min-height:40px}
+.foto-topo{height:150px;border-radius:0 0 0 90px;background:url(../marca/img/f-senhora-celular.jpg) 56% 28%/cover;margin:-24px -20px 4px}
+.rod{grid-column:1/-1;font-size:13px;color:var(--texto-suave);text-align:center}
+</style></head><body class="ag">
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="raio" viewBox="0 0 106 150"><path d="M50,0 L96,0 L78.12,43.22 Q72,58 88,58 L104,58 L30,150 L41.88,105.46 Q46,90 30,90 L2,90 Z"/></symbol>
+<symbol id="som" viewBox="0 0 24 24"><path d="M4 10v4h3l5 4V6L7 10zM15.5 9a4 4 0 0 1 0 6M18 6.500a7.500 7.500 0 0 1 0 11"/></symbol>
+<symbol id="certo" viewBox="0 0 24 24"><path d="M5 12.5l4.500 4.500L19 7.500"/></symbol>
+</defs></svg>
+
+<div class="pagina">
+  <aside class="painel">
+    <span class="ag-logo" style="color:var(--profundo);font-size:28px"><svg viewBox="0 0 106 150" style="fill:var(--progresso)"><use href="#raio"/></svg>Ágil</span>
+    <h1>Protótipo do app</h1>
+    <p>Do “cartão chegou” ao “cartão funcionando”, para os dois tipos de cartão. Banco fictício: nada é enviado nem guardado.</p>
     <h2>Tipo de cartão</h2>
-    <div class="seg"><button id="t-emp" aria-pressed="true">Empréstimo (Seu Valdir)</button><button id="t-ben" aria-pressed="false">Benefício (Dona Cida)</button></div>
-    <h2>Ir direto para</h2>
+    <div class="seg"><button id="t-emp" aria-pressed="true">Empréstimo<small>Seu Valdir</small></button><button id="t-ben" aria-pressed="false">Benefício<small>Dona Cida</small></button></div>
+    <h2>Ir para a tela</h2>
     <div class="atalhos" id="atalhos"></div>
-    <h2>O que esta tela mostra</h2>
-    <p class="legenda" id="legenda"></p>
-  </div>
-  <div class="fone"><div class="tela" id="tela" aria-live="polite"></div></div>
+    <button class="ag-btn secundario" style="margin-top:14px;min-height:46px;font-size:15px" onclick="recomecar()">Recomeçar do aviso</button>
+  </aside>
+
+  <div class="fone"><div class="vidro"><div class="rolagem" id="tela" aria-live="polite"></div></div></div>
+
+  <aside class="painel">
+    <h2 style="margin-top:0">Esta tela</h2>
+    <p id="ref" style="font:600 20px/1.2 var(--f-texto);color:var(--profundo)"></p>
+    <p class="nota" id="nota"></p>
+    <h2>Para testar</h2>
+    <p id="dica"></p>
+    <h2>Mais</h2>
+    <p><a href="wireframes.html" style="color:var(--profundo)">Wireframes</a> · <a href="../design-system/index.html" style="color:var(--profundo)">Design system</a> · <a href="../marca/index.html" style="color:var(--profundo)">Livro de marca</a></p>
+  </aside>
+  <p class="rod">Ágil é um banco fictício de estudo de caso. Clientes, telefones, lojas e datas são inventados.</p>
 </div>
+
 <script>
-const TIPOS={
-  emp:{nome:'Valdir',tel:'0800 000 0001',ultimos:'4821',cartao:'Cartão de crédito do empréstimo'},
-  ben:{nome:'Cida',tel:'0800 000 0002',ultimos:'7305',cartao:'Cartão do benefício do INSS'}
-};
-let tipo='emp',tela='home',estado={};
-const $=s=>document.querySelector(s);
-function falar(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='pt-BR';u.rate=.85;speechSynthesis.speak(u)}catch(e){}}
-function ir(t){tela=t;desenhar()}
-const T=()=>TIPOS[tipo];
-const cartao=()=>`<div class="cartao"><b>Banco Ágil · ${T().cartao}</b><span>•••• •••• •••• ${T().ultimos}</span></div>`;
-const ouvir=t=>`<button class="ouvir" onclick='falar(${JSON.stringify(t)})' aria-label="Ouvir esta tela">🔊 Ouvir</button>`;
-const foneBox=()=>`<div class="fone-box">Telefone do seu cartão<b>${T().tel}</b></div>`;
-const naoPedi=()=>`<button class="btn link" onclick="ir('naopedi')">Não pedi este cartão</button>`;
+const TIPOS={emp:{nome:'Valdir',tel:'0800 000 0001',fim:'4821',rotulo:'Empréstimo',classe:''},
+             ben:{nome:'Cida',tel:'0800 000 0002',fim:'7305',rotulo:'Benefício',classe:'beneficio'}};
+let tipo='emp',tela='aviso',E={};
+function zera(){E={emp:{status:'bloqueado',erros:0,parou:null},ben:{status:'bloqueado',loja:null,hora:null,parou:null}}}
+zera();
+const $=s=>document.querySelector(s), T=()=>TIPOS[tipo], S=()=>E[tipo];
+let falando=false;
+function ouvir(){const b=$('.ag-ouvir');if(!('speechSynthesis' in window))return;
+  if(falando){speechSynthesis.cancel();falando=false;b&&b.classList.remove('tocando');return}
+  const u=new SpeechSynthesisUtterance(TELAS[tela]().fala);u.lang='pt-BR';u.rate=.9;u.onend=()=>{falando=false;const x=$('.ag-ouvir');x&&x.classList.remove('tocando')};
+  speechSynthesis.cancel();speechSynthesis.speak(u);falando=true;b&&b.classList.add('tocando')}
+function ir(t){if('speechSynthesis' in window)speechSynthesis.cancel();falando=false;tela=t;desenhar()}
+function recomecar(){zera();ir('aviso')}
+
+const RAIO="<svg viewBox='0 0 106 150'><use href='#raio'/></svg>";
+const topo=(volta)=>`<div class="ag-topo"><span class="ag-logo">${RAIO}Ágil</span><button class="ag-ouvir" onclick="ouvir()" aria-label="Ouvir esta tela"><svg viewBox="0 0 24 24"><use href="#som"/></svg>Ouvir</button></div>`;
+const cartao=()=>`<div class="ag-cartao ${T().classe}" style="${S().status==='cancelado'?'filter:grayscale(1) opacity(.6)':''}"><svg class="marca" viewBox="0 0 106 150"><use href="#raio"/></svg><span class="ag-logo">${RAIO}Ágil</span><i class="chip"></i><span class="num">•••• ${T().fim}</span><span class="tipo">${T().rotulo}</span></div>`;
+const fone=()=>`<div class="ag-telefone"><small>Telefone do seu cartão</small><b>${T().tel}</b></div>`;
+const passos=(n)=>`<div><div class="ag-passos">${[1,2,3].map(i=>`<i class="${i<=n?'feito':''}"></i>`).join('')}</div><span class="ag-passos-rotulo">Passo ${n} de 3</span></div>`;
+const btn=(txt,acao,cls='')=>`<button class="ag-btn ${cls}" onclick="${acao}">${txt}</button>`;
+const corpo=h=>`<div class="ag-tela">${topo()}<div class="ag-corpo">${h}</div></div>`;
+const naoPedi=()=>btn('Não pedi este cartão',"ir('naopedi')",'texto');
+const selo=`<div class="selo"><svg viewBox="0 0 24 24"><use href="#certo"/></svg></div>`;
+const telFala=()=>T().tel.split('').join(' ').replace(/\s+/g,' ');
 
 const TELAS={
- home:{leg:'A1/A2: o aviso leva à tela inicial já com o cartão e o próximo passo. O botão principal depende do tipo de cartão.',
-  r:()=>{const f=`Olá, ${T().nome}. Seu ${T().cartao.toLowerCase()} chegou. `;
-   return {txt:f+(tipo==='emp'?'Para usar, toque em Desbloquear meu cartão.':'Para desbloquear, é preciso ir a uma loja. Toque em Marcar hora.'),
-   h:`<span class="tag">Chegou</span><h3>Olá, ${T().nome}! Seu cartão chegou.</h3>${cartao()}<p>${tipo==='emp'?'Falta só um passo para usar: desbloquear.':'Para desbloquear este cartão, você vai a uma loja com documento com foto. A gente ajuda a marcar a hora.'}</p>`+
-   (tipo==='emp'?`<button class="btn" onclick="ir('dados')">Desbloquear meu cartão</button>`:`<button class="btn" onclick="ir('agenda')">Marcar hora na loja</button>`)+
-   `<button class="btn sec" onclick="ir('ajuda')">Preciso de ajuda</button>`+naoPedi()}}},
- dados:{leg:'Cartão do empréstimo: confirma o cartão e o CPF. Só os últimos 4 números, nunca o número completo.',
-  r:()=>({txt:'Passo 1 de 3. Confirme os últimos quatro números do cartão e o seu CPF.',
-   h:`<div class="passos"><i class="on"></i><i></i><i></i></div><h3>Passo 1 de 3: confirme seus dados</h3>
-   <div><label for="u4">Últimos 4 números do cartão</label><input id="u4" inputmode="numeric" maxlength="4" placeholder="${T().ultimos}"></div>
-   <div><label for="cpf">Seu CPF</label><input id="cpf" inputmode="numeric" maxlength="14" placeholder="000.000.000-00"></div><div id="e1" class="erro"></div>
-   <button class="btn" onclick="valida1()">Continuar</button><button class="btn sec" onclick="ir('ajuda')">Não consigo</button>`})},
- senha:{leg:'Cartão do empréstimo: o cliente cria a senha de 4 números. A senha nunca é mostrada em mensagem ou vídeo.',
-  r:()=>({txt:'Passo 2 de 3. Crie uma senha de quatro números. Não use a data de nascimento.',
-   h:`<div class="passos"><i class="on"></i><i class="on"></i><i></i></div><h3>Passo 2 de 3: crie sua senha</h3><p>4 números. Não use sua data de nascimento.</p>
-   <div><label for="s1">Senha</label><input id="s1" type="password" inputmode="numeric" maxlength="4"></div>
-   <div><label for="s2">Repita a senha</label><input id="s2" type="password" inputmode="numeric" maxlength="4"></div><div id="e2" class="erro"></div>
-   <button class="btn" onclick="valida2()">Desbloquear</button>`})},
- pronto:{leg:'Fim do caminho feliz. A métrica principal mede quem chega aqui e usa o cartão em 30 dias.',
-  r:()=>({txt:'Pronto! Seu cartão está desbloqueado e já pode ser usado.',
-   h:`<div class="passos"><i class="on"></i><i class="on"></i><i class="on"></i></div><h3 class="ok">✔ Pronto, ${T().nome}! Cartão desbloqueado.</h3>${cartao()}<p>Já pode usar. Guarde o cartão e a senha em lugares diferentes.</p><button class="btn" onclick="ir('home')">Voltar ao início</button>`})},
- agenda:{leg:'Cartão do benefício: o app não desbloqueia; ele agenda o atendimento na loja. O cliente escolhe dia e horário.',
-  r:()=>({txt:'Escolha o dia e o horário para ir à loja. Leve um documento com foto.',
-   h:`<h3>Marque sua hora na loja</h3><p>Leve um documento com foto. O atendimento é calmo e sem fila.</p>
-   <div class="opcoes" id="op">${['Terça, 10h · Loja Centro','Quarta, 14h · Loja Centro','Quinta, 9h · Loja Norte'].map((o,i)=>`<button aria-pressed="${estado.hora===o}" onclick="estado.hora='${o}';desenhar()">${o}</button>`).join('')}</div>
-   <button class="btn" onclick="estado.hora?ir('agendado'):alert('Escolha um horário')">Confirmar</button><button class="btn sec" onclick="ir('ajuda')">Prefiro ligar</button>`})},
- agendado:{leg:'Confirmação do agendamento: diz o que levar, onde e quando, e repete o telefone do cartão.',
-  r:()=>({txt:`Marcado. ${estado.hora}. Leve um documento com foto e o cartão.`,
-   h:`<h3 class="ok">✔ Hora marcada</h3><p><b>${estado.hora||''}</b></p><p>Leve: documento com foto e o cartão.</p>${foneBox()}<button class="btn sec" onclick="ir('home')">Voltar ao início</button>`})},
- ajuda:{leg:'Plano B: aparece em toda tela de instrução. Sempre o telefone do tipo de cartão do cliente, mais a loja.',
-  r:()=>({txt:`Sem problema. Ligue para ${T().tel.replace(/ /g,' ')} ou vá a uma loja com documento com foto.`,
-   h:`<h3>Sem problema, a gente ajuda</h3><p>Ligue para o telefone do seu cartão, ou vá a uma loja com documento com foto.</p>${foneBox()}<a class="btn" href="tel:${T().tel.replace(/\D/g,'')}">Ligar agora</a><button class="btn sec" onclick="ir('home')">Voltar</button>`})},
- status:{leg:'Status com motivo: quando o cartão não está livre, o cliente vê o porquê e o que fazer. Sem “contate o atendimento”.',
-  r:()=>({txt:tipo==='emp'?'Seu cartão está bloqueado porque ainda não foi desbloqueado. Toque em Desbloquear.':'Seu cartão está bloqueado até o atendimento na loja. Toque em Marcar hora.',
-   h:`<h3>Meu cartão</h3>${cartao()}<p><span class="tag">Bloqueado</span></p><p><b>Por quê?</b> ${tipo==='emp'?'Ele ainda não foi desbloqueado. É um passo de segurança, leva 2 minutos.':'Ele só é liberado em uma loja, com documento com foto. É para proteger o seu benefício.'}</p>
-   <button class="btn" onclick="ir('${tipo==='emp'?'dados':'agenda'}')">${tipo==='emp'?'Desbloquear agora':'Marcar hora na loja'}</button>${naoPedi()}`})},
- naopedi:{leg:'A4: cancela com confirmação clara, sem cobrança. Esse cartão sai do denominador da métrica.',
-  r:()=>({txt:'Tudo bem. Quer cancelar este cartão? Nenhuma cobrança será feita.',
-   h:`<h3>Não pediu este cartão?</h3>${cartao()}<p>Podemos cancelar agora. <b>Nenhuma cobrança será feita.</b></p><button class="btn" onclick="ir('cancelado')">Sim, cancelar o cartão</button><button class="btn sec" onclick="ir('home')">Não, voltar</button>`})},
- cancelado:{leg:'Confirmação com os 4 últimos números e a frase “Nenhuma cobrança será feita”, como no critério de aceite de A4.',
-  r:()=>({txt:`Cartão final ${T().ultimos} cancelado. Nenhuma cobrança será feita.`,
-   h:`<h3 class="ok">✔ Cartão cancelado</h3><p>Cartão final <b>${T().ultimos}</b> cancelado. <b>Nenhuma cobrança será feita.</b></p><p class="nota">Registrado hoje, pelo app.</p><button class="btn sec" onclick="ir('home')">Voltar ao início</button>`})}
+ aviso:()=>({ref:'1.1 · Aviso de entrega',nota:'O aviso chega por push, WhatsApp e SMS em até 2 horas após a entrega. Leva direto à tela inicial.',dica:'Toque no aviso ou em “Abrir”. “Não pedi” leva ao cancelamento.',
+  fala:`Seu cartão chegou. Olá, ${T().nome}. ${tipo==='emp'?'Falta só um passo para usar.':'Vamos marcar sua hora na loja.'}`,
+  h:`<div class="bloqueio"><div class="hora">9:41</div><div class="data">Segunda-feira, 7 de dezembro</div>
+   <div class="ag-notificacao" onclick="ir('inicio')"><div class="linha"><i>${RAIO}</i>Ágil · agora</div><b>Seu cartão chegou</b>Olá, ${T().nome}. ${tipo==='emp'?'Falta só um passo para usar.':'Vamos marcar sua hora na loja?'}
+   <div class="acoes"><span onclick="event.stopPropagation();ir('inicio')">Abrir</span><span onclick="event.stopPropagation();ir('naopedi')">Não pedi</span></div></div></div>`}),
+
+ lembrete:()=>({ref:'7.1 · Lembrete do dia 7',nota:'Para quem recebeu e ainda não desbloqueou. No máximo um por semana, até o dia 30. Sem tom de cobrança.',dica:'Toque no aviso para voltar de onde parou.',
+  fala:`Seu cartão está esperando. ${T().nome}, ${tipo==='emp'?'quer desbloquear agora? Leva dois minutos.':'quer marcar a hora na loja? Leva dois minutos.'}`,
+  h:`<div class="bloqueio"><div class="hora">10:15</div><div class="data">Segunda-feira, 14 de dezembro</div>
+   <div class="ag-notificacao" onclick="retomar()"><div class="linha"><i>${RAIO}</i>Ágil · agora</div><b>Seu cartão está esperando</b>${T().nome}, ${tipo==='emp'?'quer desbloquear agora?':'quer marcar a hora na loja?'} Leva 2 minutos.
+   <div class="acoes"><span onclick="event.stopPropagation();retomar()">${tipo==='emp'?'Desbloquear':'Marcar hora'}</span><span onclick="event.stopPropagation();ir('ajuda')">Ligar</span><span onclick="event.stopPropagation();ir('naopedi')">Não pedi</span></div></div></div>`}),
+
+ inicio:()=>{const s=S(),ret=s.retomada;
+  if(s.status==='ativo'||s.status==='cancelado')return TELAS.cartao();
+  const emp=tipo==='emp',marcado=!emp&&s.hora&&s.status==='agendado';
+  const tit=ret?`Olá, ${T().nome}. Vamos terminar?`:marcado?`Olá, ${T().nome}. Sua hora está marcada.`:`Olá, ${T().nome}. Seu cartão chegou.`;
+  const txt=marcado?`${s.hora} · ${s.loja}. Leve documento com foto e o cartão.`:ret?`Você parou em: ${s.parou||(emp?'confirmar seus dados':'escolher a loja')}.`:emp?'Falta só um passo para usar.':'Para desbloquear, é preciso ir a uma loja com documento com foto.';
+  const acao=marcado?btn('Ver minha hora marcada',"ir('marcado')"):emp?btn(ret?'Continuar de onde parei':'Desbloquear o cartão',"ir('dados')"):btn(ret?'Continuar de onde parei':'Marcar hora na loja',"ir('loja')");
+  return {ref:ret?'7.2 · Retomada':emp?'1.2 · Tela inicial · empréstimo':'1.3 · Tela inicial · benefício',
+   nota:ret?'A tela lembra onde a pessoa parou e oferece continuar.':emp?'Um botão principal. Ajuda e “não pedi” sempre visíveis, sem menu.':'Mesma estrutura, outro botão: este cartão não desbloqueia no app, e a tela diz isso antes de a pessoa tentar.',
+   dica:'Troque o tipo de cartão à esquerda para ver a diferença.',fala:`${tit} ${txt} ${marcado?'':'Toque no botão verde para continuar.'}`,
+   h:`<div class="ag-tela">${topo()}<div class="heroi ag-escuro"><span class="ag-etiqueta" style="justify-self:start">${ret?'Falta um passo':marcado?'Hora marcada':'Chegou'}</span><h2 class="ag-destaque">${tit}</h2><p>${txt}</p>${acao}</div>
+   <div class="ag-corpo">${cartao()}${btn('Preciso de ajuda',"ir('ajuda')",'secundario')}${naoPedi()}</div></div>`}},
+
+ dados:()=>{const s=E.emp,err=s.erros>0;S().parou='confirmar seus dados';
+  return {ref:err?'2.1e · Dados não conferem':'2.1 · Confirmar dados',nota:err?'O erro diz o que conferir. Na segunda falha, ligar vira o botão principal.':'Teclado numérico e só os quatro últimos números. “Não consigo” leva ao plano B.',
+   dica:'O final certo do cartão é 4821. Digite outro número para ver o erro. O CPF aceita 11 números quaisquer.',
+   fala:err?'Os números não conferem. Olhe a frente do cartão e tente de novo.':'Passo 1 de 3. Digite os quatro últimos números do cartão e o seu CPF.',
+   h:corpo(`${passos(1)}<h2 class="ag-titulo">Confirme seus dados</h2>
+    <div class="ag-campo ${err?'erro':''}"><label for="u4">Últimos 4 números do cartão</label><input id="u4" inputmode="numeric" maxlength="4" placeholder="0000" autocomplete="off" value="${s.u4||''}">${err?'<div class="dica">Os números não conferem. Olhe a frente do cartão e tente de novo.</div>':''}</div>
+    <div class="ag-campo"><label for="cpf">Seu CPF</label><input id="cpf" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" autocomplete="off" value="${s.cpf||''}"><div class="dica" id="e-cpf"></div></div>
+    <div style="flex:1"></div>
+    ${s.erros>=2?btn('Ligar para o telefone do cartão',"ir('ajuda')")+btn('Tentar de novo','validaDados()','secundario'):btn(err?'Tentar de novo':'Continuar','validaDados()')+btn('Não consigo',"ir('ajuda')",'secundario')}`)}},
+
+ senha:()=>{S().parou='criar sua senha';return {ref:'2.2 · Criar senha',nota:'A senha fica oculta. O áudio lê a instrução, nunca a senha.',dica:'Digite 4 números iguais nos dois campos. Sequências como 1234 são recusadas.',
+  fala:'Passo 2 de 3. Crie uma senha de quatro números. Não use sua data de nascimento.',
+  h:corpo(`${passos(2)}<h2 class="ag-titulo">Crie sua senha</h2><p class="ag-apoio">4 números. Não use sua data de nascimento.</p>
+   <div class="ag-campo"><label for="s1">Senha</label><input id="s1" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></div>
+   <div class="ag-campo" id="c-s2"><label for="s2">Repita a senha</label><input id="s2" type="password" inputmode="numeric" maxlength="4" autocomplete="off"><div class="dica" id="e-s"></div></div>
+   <div style="flex:1"></div>${btn('Desbloquear','validaSenha()')}${btn('Não consigo',"ir('ajuda')",'secundario')}`)}},
+
+ pronto:()=>({ref:'2.3 · Cartão desbloqueado',nota:'Fim do caminho principal. A métrica conta quem chega aqui e usa o cartão em 30 dias.',dica:'“Ver meu cartão” mostra o estado novo.',
+  fala:`Pronto, ${T().nome}. Seu cartão está desbloqueado e já pode ser usado. Guarde o cartão e a senha em lugares diferentes.`,
+  h:corpo(`${passos(3)}<div class="centro">${selo}<h2 class="ag-destaque">Pronto, ${T().nome}.</h2><p class="ag-subtitulo" style="color:var(--sucesso)">Cartão desbloqueado</p></div>${cartao()}
+   <div class="ag-aviso">Já pode usar. Guarde o cartão e a senha em lugares diferentes.</div><div style="flex:1"></div>${btn('Ver meu cartão',"ir('cartao')")}`)}),
+
+ loja:()=>{const s=E.ben;S().parou='escolher a loja';const L=['Loja Centro · 1,2 km','Loja Norte · 3,5 km','Loja Shopping · 4,1 km'];
+  return {ref:'3.1 · Escolher a loja',nota:'As lojas mais próximas primeiro. Quem prefere telefone vai para o plano B.',dica:'Escolha uma loja e continue.',
+   fala:'Passo 1 de 3. Escolha a loja mais perto de você.',
+   h:corpo(`${passos(1)}<h2 class="ag-titulo">Escolha a loja</h2>${L.map(l=>`<button class="ag-opcao" aria-pressed="${s.loja===l.split(' · ')[0]}" onclick="E.ben.loja='${l.split(' · ')[0]}';desenhar()">${l}</button>`).join('')}
+    <div style="flex:1"></div>${btn('Continuar',"E.ben.loja?ir('hora'):avisa('Escolha uma loja para continuar.')")}${btn('Prefiro ligar',"ir('ajuda')",'secundario')}<div id="av"></div>`)}},
+
+ hora:()=>{const s=E.ben;S().parou='escolher o dia e a hora';const H=['Terça, 10h','Quarta, 14h','Quinta, 9h'];
+  return {ref:'3.2 · Escolher dia e hora',nota:'Três opções grandes em vez de um calendário. Mais horários ficam a um toque.',dica:'Escolha um horário e marque.',
+   fala:`Passo 2 de 3. Escolha o dia e a hora na ${s.loja||'loja'}.`,
+   h:corpo(`${passos(2)}<h2 class="ag-titulo">Escolha o dia e a hora</h2><p class="ag-apoio">${s.loja||'Loja Centro'}</p>${H.map(x=>`<button class="ag-opcao" aria-pressed="${s.hora===x}" onclick="E.ben.hora='${x}';desenhar()">${x}</button>`).join('')}
+    ${btn('Ver mais horários',"avisa('No app de verdade, abre a semana seguinte.')",'texto')}<div id="av"></div><div style="flex:1"></div>${btn('Marcar',"E.ben.hora?(E.ben.status='agendado',E.ben.retomada=false,ir('marcado')):avisa('Escolha um horário para marcar.')")}${btn('Voltar',"ir('loja')",'secundario')}`)}},
+
+ marcado:()=>{const s=E.ben;return {ref:'3.3 · Hora marcada',nota:'Diz o que levar e repete o telefone do cartão. Um lembrete sai na véspera.',dica:'“Mudar o horário” volta à escolha.',
+  fala:`Hora marcada. ${s.hora}, na ${s.loja}. Leve documento com foto e o cartão. O atendimento leva cerca de quinze minutos.`,
+  h:corpo(`${passos(3)}<div class="centro">${selo}<h2 class="ag-destaque">Hora marcada</h2><p class="ag-subtitulo">${s.hora} · ${s.loja}</p></div>
+   <ul class="ag-lista"><li>Leve documento com foto</li><li>Leve o cartão</li><li>O atendimento leva cerca de 15 minutos</li></ul><div class="ag-aviso">Um lembrete sai na véspera.</div>${fone()}
+   ${btn('Voltar ao início',"ir('inicio')")}${btn('Mudar o horário',"ir('hora')",'secundario')}`)}},
+
+ ajuda:()=>{const emp=tipo==='emp';return {ref:emp?'4.1 · Plano B · empréstimo':'4.2 · Plano B · benefício',nota:emp?'No empréstimo, o telefone desbloqueia na hora. A loja é a terceira opção.':'No benefício, o telefone não desbloqueia: ele marca a hora. O texto avisa isso.',
+  dica:'O botão de ligar abre o discador do aparelho.',
+  fala:`Sem problema, a gente ajuda. Ligue para o telefone do seu cartão: ${telFala()}. ${emp?'Ele desbloqueia na hora, com o cartão e o CPF.':'A gente marca a sua hora na loja.'}`,
+  h:corpo(`<h2 class="ag-titulo">Sem problema, a gente ajuda</h2><p>${emp?'Ligue para o telefone do seu cartão. Ele desbloqueia na hora, com o cartão e o CPF.':'Ligue para o telefone do seu cartão. A gente marca sua hora na loja.'}</p>${fone()}
+   <a class="ag-btn" href="tel:${T().tel.replace(/\D/g,'')}">Ligar agora</a>${emp?btn('Tentar de novo no app',"ir('dados')",'secundario'):btn('Marcar hora pelo app',"ir('loja')",'secundario')}
+   <div class="ag-aviso">${emp?'Também pode ir a uma loja, com documento com foto.':'Na loja, leve documento com foto e o cartão.'}</div><div style="flex:1"></div>${btn('Voltar ao início',"ir('inicio')",'texto')}`)}},
+
+ cartao:()=>{const s=S(),emp=tipo==='emp',st=s.status;
+  const et=st==='ativo'?'<span class="ag-etiqueta ativo">Ativo</span>':st==='cancelado'?'<span class="ag-etiqueta cancelado">Cancelado</span>':'<span class="ag-etiqueta bloqueado">Bloqueado</span>';
+  const porque=st==='ativo'?`<div class="ag-aviso sucesso">Desbloqueado em 07/12. Já pode usar.</div>`:st==='cancelado'?`<div class="ag-aviso">Cancelado em 07/12, pelo app. Nenhuma cobrança será feita.</div>`
+   :`<div class="ag-aviso atencao"><span><b>Por quê?</b> ${emp?'Ele ainda não foi desbloqueado. É um passo de segurança e leva 2 minutos.':'Ele só é liberado em uma loja, com documento com foto. É para proteger o seu benefício.'}</span></div>`;
+  const acao=st==='ativo'?fone()+btn('Preciso de ajuda',"ir('ajuda')",'secundario'):st==='cancelado'?btn('Preciso de ajuda',"ir('ajuda')",'secundario')
+   :(emp?btn('Desbloquear agora',"ir('dados')"):s.hora&&st==='agendado'?btn('Ver minha hora marcada',"ir('marcado')"):btn('Marcar hora na loja',"ir('loja')"))+naoPedi();
+  return {ref:st==='ativo'?'5.2 · Meu cartão · ativo':'5.1 · Meu cartão · '+st,nota:st==='bloqueado'||st==='agendado'?'O motivo vem em uma frase, com o próximo passo como botão. Nada de “contate o atendimento”.':'A mesma tela mostra o estado novo.',
+   dica:'Desbloqueie ou cancele o cartão para ver esta tela mudar.',
+   fala:st==='ativo'?'Seu cartão está ativo e já pode ser usado.':st==='cancelado'?'Este cartão foi cancelado. Nenhuma cobrança será feita.':`Seu cartão está bloqueado. ${emp?'Ele ainda não foi desbloqueado. Toque em Desbloquear agora.':'Ele só é liberado em uma loja, com documento com foto.'}`,
+   h:corpo(`<h2 class="ag-titulo">Meu cartão</h2>${cartao()}<div>${et}</div>${porque}<div style="flex:1"></div>${acao}`)}},
+
+ naopedi:()=>({ref:'6.1 · Não pedi este cartão',nota:'Uma confirmação, sem pergunta de retenção nem oferta.',dica:'Confirme para ver a tela de cancelamento.',
+  fala:'Não pediu este cartão? Podemos cancelar agora. Nenhuma cobrança será feita.',
+  h:corpo(`<h2 class="ag-titulo">Não pediu este cartão?</h2>${cartao()}<p>Podemos cancelar agora.</p><div class="ag-aviso sucesso">Nenhuma cobrança será feita.</div><div style="flex:1"></div>${btn('Sim, cancelar o cartão',"S().status='cancelado';ir('cancelado')",'perigo')}${btn('Não, voltar',"ir('inicio')",'secundario')}`)}),
+
+ cancelado:()=>({ref:'6.2 · Cartão cancelado',nota:'Mostra os quatro últimos números, a frase da garantia e o registro. Esse cartão sai da métrica.',dica:'“Recomeçar do aviso”, à esquerda, zera tudo.',
+  fala:`Cartão final ${T().fim.split('').join(' ')} cancelado. Nenhuma cobrança será feita.`,
+  h:corpo(`<div class="centro">${selo}<h2 class="ag-destaque">Cartão cancelado</h2></div>
+   <div><div class="linha-dado"><span>Cartão</span><b>final ${T().fim}</b></div><div class="linha-dado"><span>Cancelado em</span><b>07/12, pelo app</b></div><div class="linha-dado"><span>Cobrança</span><b>Nenhuma cobrança será feita</b></div></div>
+   <ul class="ag-lista"><li>Pode cortar e descartar o cartão</li><li>Você recebe a confirmação por SMS</li></ul><div style="flex:1"></div>${btn('Ver meu cartão',"ir('cartao')",'secundario')}`)})
 };
-const ATALHOS={emp:[['home','Aviso e tela inicial'],['dados','Desbloqueio: dados'],['senha','Desbloqueio: senha'],['pronto','Cartão desbloqueado'],['ajuda','Plano B'],['status','Status com motivo'],['naopedi','Não pedi este cartão']],
- ben:[['home','Aviso e tela inicial'],['agenda','Agendar atendimento'],['agendado','Hora marcada'],['ajuda','Plano B'],['status','Status com motivo'],['naopedi','Não pedi este cartão']]};
-function valida1(){const u=$('#u4').value.replace(/\D/g,''),c=$('#cpf').value.replace(/\D/g,'');
- if(u.length!==4||c.length!==11){$('#e1').textContent='Confira: 4 números do cartão e 11 do CPF.';return}ir('senha')}
-function valida2(){const a=$('#s1').value,b=$('#s2').value;
- if(!/^\d{4}$/.test(a)){$('#e2').textContent='A senha tem 4 números.';return}
- if(a!==b){$('#e2').textContent='As senhas são diferentes. Tente de novo.';return}ir('pronto')}
+
+function avisa(m){const a=$('#av');if(a)a.innerHTML=`<div class="ag-aviso atencao">${m}</div>`}
+function retomar(){S().retomada=true;ir('inicio')}
+function validaDados(){const u=$('#u4').value.replace(/\D/g,''),c=$('#cpf').value.replace(/\D/g,'');
+  if(c.length!==11){$('#e-cpf').textContent='O CPF tem 11 números.';$('#e-cpf').parentNode.classList.add('erro');return}
+  E.emp.u4=$('#u4').value;E.emp.cpf=$('#cpf').value;
+  if(u!==TIPOS.emp.fim){E.emp.erros++;desenhar();return}
+  E.emp.erros=0;ir('senha')}
+function validaSenha(){const a=$('#s1').value,b=$('#s2').value,e=$('#e-s'),c=$('#c-s2');let m='';
+  if(!/^\d{4}$/.test(a))m='A senha tem 4 números.';else if(['1234','0000','1111','4321'].includes(a))m='Escolha uma senha menos fácil de adivinhar.';else if(a!==b)m='As senhas são diferentes. Digite de novo.';
+  if(m){e.textContent=m;c.classList.add('erro');return}
+  E.emp.status='ativo';E.emp.retomada=false;ir('pronto')}
+
+const ATALHOS={emp:[['aviso','1.1','Aviso de entrega'],['inicio','1.2','Tela inicial'],['dados','2.1','Confirmar dados'],['senha','2.2','Criar senha'],['pronto','2.3','Desbloqueado'],['ajuda','4.1','Plano B'],['cartao','5','Meu cartão'],['naopedi','6.1','Não pedi'],['cancelado','6.2','Cancelado'],['lembrete','7.1','Lembrete do dia 7']],
+ ben:[['aviso','1.1','Aviso de entrega'],['inicio','1.3','Tela inicial'],['loja','3.1','Escolher a loja'],['hora','3.2','Dia e hora'],['marcado','3.3','Hora marcada'],['ajuda','4.2','Plano B'],['cartao','5','Meu cartão'],['naopedi','6.1','Não pedi'],['cancelado','6.2','Cancelado'],['lembrete','7.1','Lembrete do dia 7']]};
+function atalho(t){ // prepara o estado mínimo para a tela fazer sentido
+  if(t==='pronto'){E.emp.status='ativo'} if(t==='cancelado'){S().status='cancelado'}
+  if(t==='hora'&&!E.ben.loja)E.ben.loja='Loja Centro';
+  if(t==='marcado'){E.ben.loja=E.ben.loja||'Loja Centro';E.ben.hora=E.ben.hora||'Terça, 10h';E.ben.status='agendado'}
+  if(['inicio','dados','senha','loja','naopedi','aviso','lembrete'].includes(t)&&S().status!=='agendado'){S().status='bloqueado'}
+  if(t==='inicio')S().retomada=false; if(t==='dados'){E.emp.erros=0;E.emp.u4='';E.emp.cpf=''}
+  ir(t)}
 function desenhar(){
- document.body.classList.toggle('benef',tipo==='ben');
- $('#t-emp').setAttribute('aria-pressed',tipo==='emp');$('#t-ben').setAttribute('aria-pressed',tipo==='ben');
- if(!TELAS[tela]||(tipo==='ben'&&['dados','senha','pronto'].includes(tela))||(tipo==='emp'&&['agenda','agendado'].includes(tela)))tela='home';
- const t=TELAS[tela],r=t.r();
- $('#tela').innerHTML=`<div class="topo">Banco Ágil<small>${T().nome}</small></div><div class="corpo">${ouvir(r.txt)}${r.h}</div>`;
- $('#legenda').textContent=t.leg;
- $('#atalhos').innerHTML=ATALHOS[tipo].map(([k,n])=>`<button onclick="ir('${k}')">${n}</button>`).join('');
+  if(!ATALHOS[tipo].some(a=>a[0]===tela))tela='inicio';
+  const t=TELAS[tela]();
+  $('#tela').innerHTML=t.h;$('#tela').scrollTop=0;$('#ref').textContent=t.ref;$('#nota').textContent=t.nota;$('#dica').textContent=t.dica;
+  $('#t-emp').setAttribute('aria-pressed',tipo==='emp');$('#t-ben').setAttribute('aria-pressed',tipo==='ben');
+  $('#atalhos').innerHTML=ATALHOS[tipo].map(([k,n,r])=>`<button class="atalho ${k===tela?'aqui':''}" onclick="atalho('${k}')"><b>${n}</b>${r}</button>`).join('');
 }
-$('#t-emp').onclick=()=>{tipo='emp';tela='home';estado={};desenhar()};
-$('#t-ben').onclick=()=>{tipo='ben';tela='home';estado={};desenhar()};
+$('#t-emp').onclick=()=>{tipo='emp';ir(tela)};$('#t-ben').onclick=()=>{tipo='ben';ir(tela)};
 desenhar();
 </script>
-</body>
-</html>
+</body></html>

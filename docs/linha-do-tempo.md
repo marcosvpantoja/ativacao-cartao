@@ -46,6 +46,8 @@ timeline
     Wireframes : 18 telas em 7 fluxos
     Design system : Tokens e 13 componentes
                   : Cores de erro e atenção criadas
+    Alta definição : 18 telas navegáveis, com áudio
+                   : 7 fluxos conferidos por roteiro
 ```
 
 **Como o problema foi se estreitando:**
@@ -403,10 +405,19 @@ flowchart TD
 
 **Decisão:** criadas as cores de erro e de atenção, que a paleta não tinha; botão principal em fundo claro é verde-profundo, porque menta sobre branco não tem contraste; texto do app em Poppins regular, com 18 px no mínimo.
 
+### 31. 07/12 · Protótipo, etapa 2: alta definição
+
+**O que se fez:** as 18 telas dos wireframes montadas com o design system, navegáveis, para os dois tipos de cartão: aviso, tela inicial, desbloqueio em três passos, marcar hora na loja, plano B, status com motivo, "não pedi este cartão" e lembrete do dia 7. Áudio em cada tela, validação dos campos e um painel ao lado que diz o que cada tela resolve.
+
+**Como foi conferido:** um roteiro automático percorreu os sete fluxos em 24 passos, com os erros incluídos, sem falha de código.
+
+**Decisão:** a tela inicial e a tela "Meu cartão" passam a refletir o estado do cartão (bloqueado, com hora marcada, ativo, cancelado). A versão 1 do protótipo, anterior à marca, foi substituída.
+
+**Limite:** ainda não testado com clientes.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
 - **Feito na solução:** regra única, jornada futura, textos ao cliente e especificação dos avisos, da carta e do vídeo.
-- **Feito na marca e no produto:** livro de marca do Ágil (26 lâminas), wireframes do app (18 telas, 7 fluxos) e design system (tokens e 13 componentes).
-- **Em andamento:** protótipo em alta definição. Existe uma primeira versão funcional, anterior à marca, que será refeita com o design system.
+- **Feito na marca e no produto:** livro de marca do Ágil (26 lâminas), wireframes do app (18 telas, 7 fluxos), design system (tokens e 13 componentes) e protótipo em alta definição, navegável.
 - **Falta:** especificação de regra e telefones, do app e dos bastidores; peças físicas e mensagens com a marca nova; proposta de uma página; plano de experimento e publicação no GitHub Pages.

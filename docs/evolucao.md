@@ -262,3 +262,12 @@ timeline
 | Botão principal em fundo claro | Menta | Verde-profundo com texto branco | Contraste de menta sobre branco é 1,3:1 |
 | Fonte do texto no app | Em aberto | Poppins regular, 18 px no mínimo | Manter a marca sem usar o peso fino |
 | Botões no livro de marca | "Abertura" e "Protótipo" flutuantes | Removidos | Pedido do dono do estudo |
+
+### 07/12 · Protótipo em alta definição
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Protótipo | Versão 1, anterior à marca | 18 telas com o design system, 7 fluxos navegáveis | Etapa 2 do protótipo, depois dos wireframes aprovados |
+| Tela inicial | Igual em qualquer estado | Reflete o estado: chegou, hora marcada, falta um passo | Coerência entre telas |
+| Plano B do empréstimo | Loja como botão | App e telefone como botões; loja como aviso | Regra única: o telefone desbloqueia |
+| Senha | Aceitava qualquer sequência | Recusa as óbvias, como 1234 | Segurança |
