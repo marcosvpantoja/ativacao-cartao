@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Proposta de uma página · ativação de cartão</title>
+<link rel="stylesheet" href="../docs/4-design-system/agil.css">
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}html,body{margin:0}
+body{width:210mm;height:297mm;overflow:hidden;font-family:var(--f-texto);color:var(--texto);font-size:8.9pt;line-height:1.34;-webkit-print-color-adjust:exact;print-color-adjust:exact;display:flex;flex-direction:column}
+header{background:var(--profundo);color:#fff;padding:10mm 14mm 7.5mm;position:relative;overflow:hidden;flex:none}
+header:after{content:"";position:absolute;right:-70mm;top:-95mm;width:190mm;height:190mm;border-radius:50%;border:.3mm solid rgba(64,255,188,.22)}
+.lg{display:flex;align-items:center;gap:1.6mm;font:600 15pt/1 var(--f-texto);letter-spacing:-.025em}.lg svg{height:5.4mm;fill:var(--menta)}
+.sobre{position:absolute;right:14mm;top:11.5mm;font-size:8pt;color:var(--nevoa);text-align:right;line-height:1.35}
+h1{font:500 18.5pt/1.08 var(--f-titulo);font-stretch:120%;letter-spacing:-.012em;margin:5mm 0 2mm;max-width:160mm}h1 em{font-style:normal;color:var(--menta)}
+header p{margin:0;max-width:150mm;color:var(--nevoa);font-size:10pt}
+main{flex:1;min-height:0;padding:5.5mm 14mm 0;display:grid;grid-template-columns:1fr 1fr;gap:3.6mm 7mm;align-content:start}
+h2{font:500 11.5pt/1.1 var(--f-titulo);font-stretch:118%;color:var(--profundo);margin:0 0 2mm;display:flex;align-items:center;gap:2mm}
+h2 b{width:5.6mm;height:5.6mm;border-radius:50%;background:var(--profundo);color:var(--menta);font:600 8pt/5.6mm var(--f-texto);text-align:center;flex:none}
+p{margin:0 0 1.6mm}ul{margin:0;padding-left:4mm}li{margin-bottom:1mm}
+.num{display:flex;gap:4mm;align-items:center;background:var(--nevoa);border-radius:4mm;padding:2.4mm 4mm;margin-bottom:1.8mm}
+.num b{font:500 21pt/1 var(--f-titulo);font-stretch:116%;color:var(--profundo);flex:none}.num span{font-size:9pt;line-height:1.3}
+.larga{grid-column:1/-1}
+.quatro{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}
+.quatro div{border:.35mm solid var(--profundo);border-radius:3.5mm;padding:2.2mm 2.8mm}.quatro strong{display:block;font:600 9.6pt/1.2 var(--f-texto);color:var(--profundo);margin-bottom:1mm}.quatro span{font-size:8.1pt;line-height:1.3;display:block}
+.valor{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:3mm}
+.valor{align-items:stretch}.valor div{background:var(--profundo);color:#fff;border-radius:3.5mm;padding:2.4mm 3.2mm}.valor div.cl{background:var(--nevoa);color:var(--profundo)}
+.valor small{display:block;font-size:8pt;opacity:.9}.valor b{display:block;font:500 13pt/1.1 var(--f-titulo);font-stretch:114%;color:var(--menta);margin:1mm 0}.valor .cl b{color:var(--profundo)}.valor span{font-size:7.9pt;line-height:1.28;display:block}
+table{width:100%;border-collapse:collapse;font-size:8.3pt}td{padding:.85mm 0;border-bottom:.2mm solid #D7E2DF;vertical-align:top}td:first-child{font-weight:600;color:var(--profundo);width:22mm}
+.pede{background:var(--profundo);color:#fff;border-radius:4mm;padding:3mm 4mm;font-size:8.4pt}.pede h2{color:#fff}.pede h2 b{background:var(--menta);color:var(--profundo)}.pede li{margin-bottom:.8mm}
+footer{flex:none;padding:2.6mm 14mm 5.5mm;font-size:6.8pt;line-height:1.35;color:var(--texto-suave)}footer b{color:var(--profundo)}
+</style></head><body>
+<header>
+<div class="lg"><svg viewBox="0 0 106 150"><path d="M50,0 L96,0 L78.12,43.22 Q72,58 88,58 L104,58 L30,150 L41.88,105.46 Q46,90 30,90 L2,90 Z"/></svg>Ágil</div>
+<div class="sobre">Proposta de uma página<br>Para a liderança de cartões · dezembro de 2026</div>
+<h1>O cartão chega e fica na gaveta. <em>Dá para mudar isso sem emitir um cartão a mais.</em></h1>
+<p>Pedido: aprovar um piloto de três meses para dizer ao cliente, de um jeito só, como desbloquear o cartão que ele pediu.</p>
+</header>
+<main>
+<section><h2><b>1</b>O problema</h2>
+<div class="num"><b>63,2%</b><span>dos cartões pedidos têm o primeiro uso em 30 dias. Cerca de 37 em cada 100 ficam parados.</span></div>
+<p>Quem recebe o cartão não sabe se desbloqueia no app, pelo telefone ou na loja. No cartão do empréstimo o primeiro uso é de 61,9%; no do benefício, 67,0%. O pensionista do INSS tem a jornada mais longa, porque o desbloqueio é na loja.</p></section>
+
+<section><h2><b>2</b>Por que acontece</h2><ul>
+<li><b>Instrução contraditória.</b> Quatro fontes oficiais dão caminhos diferentes para o mesmo cartão.</li>
+<li><b>Canal errado na primeira tentativa.</b> Só 51,7% dos clientes acertam o canal de primeira.</li>
+<li><b>Sem plano B.</b> Quando o app falha, a tela não diz o que fazer; a pessoa desiste ou liga para o atendimento.</li>
+<li><b>Cartão que não foi pedido.</b> Parte dos clientes de empréstimo recebe sem ter pedido, o que gera reclamação.</li></ul></section>
+
+<section class="larga"><h2><b>3</b>A proposta</h2>
+<div class="quatro"><div><strong>Uma regra por cartão</strong><span>Empréstimo desbloqueia no app ou no telefone. Benefício, na loja, com hora marcada. Todos os canais dizem o mesmo.</span></div>
+<div><strong>Avisos no caminho</strong><span>Envio, entrega e um lembrete no dia 7, por WhatsApp, SMS e push, sempre com o telefone certo.</span></div>
+<div><strong>Carta e envelope</strong><span>Três passos, o telefone em destaque e a instrução repetida dentro do envelope.</span></div>
+<div><strong>App em um passo por tela</strong><span>Desbloqueio em 12 toques, com saída para o telefone em toda tela e “não pedi este cartão” à vista.</span></div></div></section>
+
+<section class="larga"><h2><b>4</b>Quanto vale</h2>
+<div class="valor"><div><small>Cartão de crédito ativo, por ano</small><b>R$ 212 a R$ 317</b><span>Intercâmbio mais anuidade. Só o intercâmbio: R$ 104 a R$ 209.</span></div>
+<div><small>Cartão de débito ativo, por ano</small><b>R$ 16 a R$ 31</b><span>Intercâmbio. Um cartão parado rende zero, e a emissão e o envio já foram pagos.</span></div>
+<div class="cl"><small>Cada ponto a mais no primeiro uso</small><b>cerca de 911 cartões por ano</b><span>Entre R$ 95 mil e R$ 290 mil de receita bruta por ano, se forem cartões de crédito, numa base de 10 mil cartões enviados por mês.</span></div></div></section>
+
+<section><h2><b>5</b>Como testar</h2><table>
+<tr><td>Quem</td><td>Uma safra de cartões novos, dividida ao acaso em dois grupos</td></tr>
+<tr><td>O que muda</td><td>Um grupo recebe a regra única, os avisos, a carta e o app novos; o outro, não</td></tr>
+<tr><td>Medida</td><td>Primeiro uso em até 30 dias, só entre quem pediu o cartão</td></tr>
+<tr><td>Proteção</td><td>Reclamações de cartão não solicitado não podem subir</td></tr>
+<tr><td>Prazo</td><td>Três meses: um de envio, um de espera e um de leitura</td></tr></table></section>
+
+<section class="pede"><h2><b>6</b>O que se pede</h2><ul>
+<li>Aprovar o piloto com uma safra de cartões.</li>
+<li>Cartões, atendimento e jurídico validando a regra única.</li>
+<li>Dados reais de envio, desbloqueio e primeiro uso, no lugar da linha de base simulada.</li>
+<li>Decisão de seguir ou parar em três meses, com a meta definida antes.</li></ul></section>
+</main>
+<footer><b>Como ler estes números.</b> O Ágil é um banco fictício de um estudo de caso independente. A linha de base (63,2%, 67,0%, 61,9%, 51,7% e a base de 10 mil cartões por mês) é simulada e varia de 57% a 69% conforme as suposições. A receita por cartão usa médias nacionais: intercâmbio de 1,71% no crédito (Banco Central, 2º semestre de 2025), teto de 0,5% no débito (Resolução BCB 246/2022) e de 50% a 100% do gasto médio por cartão ativo (Abecs e Banco Central, 2025). A receita só conta para cartão pedido pelo cliente: enviar cartão sem pedido é prática abusiva (Súmula 532 do STJ). Nenhuma medida foi testada com clientes; a meta do piloto ainda não está definida. Detalhes em github.com/marcosvpantoja/ativacao-cartao.</footer>
+</body></html>

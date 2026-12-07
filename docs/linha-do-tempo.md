@@ -458,10 +458,21 @@ flowchart TD
 
 **Removido:** uma página inicial com o resumo do estudo tinha sido criada sem pedido. O dono do estudo considerou desnecessária, e ela saiu.
 
+### 36. 07/12 · Proposta de uma página
+
+**O que aconteceu:** o dono do estudo pediu a explicação do que era a proposta antes de criá-la e definiu que ela seria só um PDF, sem página.
+
+**O que se fez:** um PDF de uma folha para quem decide: o problema, por que acontece, a proposta em quatro frentes, quanto vale um cartão ativo, como testar e o que se pede. O rodapé diz o que é simulado e de onde vêm os números de receita.
+
+**Correção antes de publicar:** a primeira redação chamava o pensionista de "o mais afetado" e citava 67,0% contra 61,9%, mas o número maior é o do cartão do benefício. A frase foi reescrita.
+
+**Limite:** a meta do piloto não está definida; isso fica para o plano de experimento.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.
 - **Feito na solução:** regra única, jornada futura, textos ao cliente e especificação dos avisos, da carta e do vídeo.
 - **Feito na marca e no produto:** livro de marca do Ágil (26 lâminas), wireframes do app (18 telas, 7 fluxos), design system (tokens e 13 componentes) e protótipo em alta definição, navegável.
 - **Feito nas peças:** carta, envelope, mensagens e roteiro do vídeo com a marca do Ágil.
-- **Falta:** proposta de uma página; plano de experimento e publicação no GitHub Pages; teste com pessoas; especificação de regra e telefones, do app e dos bastidores.
+- **Feito na proposta:** PDF de uma página para quem decide.
+- **Falta:** plano de experimento; publicação no GitHub Pages; teste com pessoas; especificação de regra e telefones, do app e dos bastidores.

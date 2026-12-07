@@ -312,3 +312,10 @@ timeline
 | Links | Conferidos à mão | `scripts/conferir_links.py` | Evitar link quebrado depois de mover arquivos |
 | Servidor local | `python3 -m http.server` | `scripts/servir.py`, que redireciona os endereços antigos | As abas abertas caíram depois da renumeração |
 | Padrão do envelope aberto | Dois desenhos, um na aba e outro no forro | Um padrão único, com a dobra entre duas linhas | As linhas não casavam na dobra |
+
+### 07/12 · Proposta de uma página
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Formato | Documento no repositório | PDF de uma página, sem página web | Definição do dono do estudo |
+| Meta do piloto | Em aberto | Continua em aberto, dita no rodapé | Depende do plano de experimento e de dados reais |

@@ -14,28 +14,29 @@ O problema mais amplo, que serve de contexto, são as tarefas comuns de cartão 
 
 ```mermaid
 flowchart LR
-    E0["0. Enquadramento"]:::feito --> P["Pesquisas 1 a 3"]:::feito --> PE["Personas"]:::feito --> E1["1. Métricas e<br/>linha de base"]:::feito --> E2["2. Solução e<br/>priorização"]:::feito
-    E2 --> A["3. Anexos da solução<br/>regra única, jornada,<br/>textos, especificação"]:::andamento
-    A --> D1["4. Protótipo<br/>do app"]
-    A --> D2["5. Peças físicas<br/>e mensagens"]
-    D1 --> D3["6. Proposta de<br/>uma página"]
+    E0["0. Enquadramento"]:::feito --> P["Pesquisas 1 a 4"]:::feito --> PE["Personas"]:::feito --> E1["1. Métricas e<br/>linha de base"]:::feito --> E2["2. Solução e<br/>priorização"]:::feito
+    E2 --> A["3. Regra única, jornada,<br/>textos, especificação"]:::feito
+    A --> M["Marca e<br/>design system"]:::feito
+    M --> D1["4. Protótipo<br/>do app"]:::feito
+    M --> D2["5. Peças físicas<br/>e mensagens"]:::feito
+    D1 --> D3["6. Proposta de<br/>uma página"]:::feito
     D2 --> D3
     D3 --> X["7. Plano de experimento<br/>e publicação"]
     classDef feito fill:#d9f2e3,stroke:#2e7d4f,color:#1b4332
-    classDef andamento fill:#fff3cd,stroke:#b8860b,color:#5c4400
 ```
 
 | Etapa | Situação |
 |---|---|
 | 0. Enquadramento do problema | Feita |
-| Pesquisas 1 a 3: fontes públicas, relatos de usuários, dados de cartões | Feitas |
+| Pesquisas 1 a 4: fontes públicas, relatos de usuários, dados de cartões, práticas do setor | Feitas |
 | Personas | Feitas |
 | 1. Métricas e linha de base simulada | Feita |
 | 2. Solução e priorização (RICE revisado com referências externas) | Feita |
-| 3. Anexos: regra única, jornada futura, textos ao cliente, esqueleto da especificação | Em andamento: regra única, jornada, textos e especificação dos avisos, da carta e do vídeo feitos; falta especificar regra e telefones, app e bastidores |
-| 4. Protótipo navegável do app, dois cartões, banco fictício (entregável) | A fazer |
-| 5. Peças físicas e mensagens: carta, envelope, SMS e WhatsApp (entregável) | A fazer |
-| 6. Proposta de uma página (entregável) | A fazer |
+| 3. Regra única, jornada futura, textos ao cliente e especificação dos avisos, da carta e do vídeo | Feita. Não foram especificados: regra e telefones, app e bastidores |
+| Marca do Ágil (banco fictício) e design system | Feitos |
+| 4. Protótipo navegável do app, dois cartões (entregável) | Feito: wireframes, alta definição e análise automática de usabilidade. Falta teste com pessoas |
+| 5. Peças físicas e mensagens: carta, envelope, SMS, WhatsApp e push (entregável) | Feito. O vídeo existe como roteiro em quadros |
+| 6. Proposta de uma página, em PDF (entregável) | Feita |
 | 7. Plano de experimento e publicação no GitHub Pages | A fazer |
 
 ## O estudo em números
@@ -63,6 +64,7 @@ docs/
   4-design-system/      tokens e componentes (agil.css) e a página do design system
   5-prototipo/          protótipo navegável, wireframes e análise de usabilidade
   6-pecas/              carta, envelope, mensagens e roteiro do vídeo
+  7-proposta/           proposta de uma página, em PDF
   img/                  gráficos, prints e imagens dos documentos
   linha-do-tempo.md     o raciocínio, passo a passo
   evolucao.md           as decisões, com antes e depois
@@ -94,7 +96,8 @@ Para seguir o raciocínio do início, comece pela [`docs/linha-do-tempo.md`](doc
 16. [`docs/5-prototipo/02-alta-definicao.md`](docs/5-prototipo/02-alta-definicao.md): protótipo navegável do app em alta definição (`docs/5-prototipo/index.html`).
 17. [`docs/5-prototipo/03-usabilidade.md`](docs/5-prototipo/03-usabilidade.md): simplificação para a terceira idade, análise automática das telas, mapas de alcance e roteiro dos testes com pessoas.
 18. [`docs/6-pecas/pecas-e-mensagens.md`](docs/6-pecas/pecas-e-mensagens.md): carta, envelope, mensagens e roteiro do vídeo (`docs/6-pecas/index.html`).
-19. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
+19. [`docs/7-proposta/proposta-de-uma-pagina.pdf`](docs/7-proposta/proposta-de-uma-pagina.pdf): a proposta para quem decide, em um PDF de uma página.
+20. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
 
 ## Limites do estudo
 
