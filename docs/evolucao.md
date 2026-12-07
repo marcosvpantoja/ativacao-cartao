@@ -343,3 +343,10 @@ timeline
 |---|---|---|---|
 | Abertura | Clarão de tela cheia e o raio caindo | Luz que cresce, raio traçado e aceso, nome revelado e frase; cinco tempos | Pedido do dono do estudo: mais profissional, mantendo "luz e depois o raio" |
 | Movimento reduzido | Sem tratamento completo | Mostra o estado final, sem animar | Acessibilidade |
+
+### 07/12 · README
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Estrutura do README | Roteiro, tabela de etapas e lista de documentos | Narrativa em onze capítulos, do problema à prova, cada um com pergunta, achado, imagem e link | Pedido do dono do estudo: ordem de informações e storytelling até a resolução |
+| Abertura do README | Descrição do estudo | Problema em uma frase e a resposta em uma imagem, com três tempos de leitura | Quem decide lê em dois minutos |

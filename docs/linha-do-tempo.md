@@ -496,6 +496,14 @@ flowchart TD
 
 **Defeito achado na conferência:** o raio aparecia acima da luz. Uma caixa vazia dentro da página dividia a tela em duas linhas e empurrava o conjunto para cima. Foi corrigido e conferido em sete instantes da animação.
 
+### 40. 07/12 · README reescrito como narrativa
+
+**O que aconteceu:** o dono do estudo pediu um README que explicasse o estudo passo a passo, amarrasse todos os documentos e seguisse uma ordem de informações e de narrativa, até a resolução.
+
+**O que se fez:** o README virou uma história em onze capítulos, cada um com uma pergunta, o achado, uma imagem e o link do documento: por que importa, o que as fontes mostram, como o setor faz, para quem, como medir, o que fazer primeiro, a solução, a marca, o produto, o que chega ao cliente, e quanto vale e como provar. Abre com o problema em uma frase e a resposta em uma imagem (a proposta de uma página), com três formas de ler (2 minutos, 10 minutos ou tudo), e fecha com o que o estudo não sabe, os endereços publicados, a estrutura e os créditos.
+
+**Conferência:** os números foram relidos contra os documentos de origem. Uma frase sobre as "quatro instruções" estava imprecisa e foi corrigida para os quatro canais e três conjuntos de telefones que a regra única registra.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas e a linha de base simulada e ancorada.

@@ -1,63 +1,227 @@
-# ativacao-cartao
+# O cartão chega. E depois?
 
-Estudo de caso de produto sobre a ativação do cartão em um banco de porte médio que combina atendimento digital e presencial. O banco de referência é o Agibank, descrito só com informação pública.
+Estudo de caso de produto sobre o **desbloqueio e a ativação de cartão** em um banco de porte médio que combina atendimento digital e presencial. Vai do problema à proposta, passando por pesquisa, métrica, solução, marca, protótipo, peças físicas e plano de experimento.
 
-Estudo independente, sem vínculo com o Agibank e sem acesso a dados internos. Os números que não têm fonte pública são sintéticos e estão marcados como ilustrativos.
+> **Independente e declarado.** O banco de referência do problema é o Agibank, descrito só com informação pública, sem vínculo e sem dados internos. A solução é desenhada para um banco fictício, o **Ágil**, com identidade própria, para não imitar nenhuma marca real. Todo número sem fonte pública é simulado e está marcado como tal.
 
-## Problema
+## O problema, em uma frase
 
-Clientes que recebem um cartão, principalmente pensionistas do INSS com o cartão do benefício, não chegam ao primeiro uso porque não sabem qual canal desbloqueia o cartão deles, e os caminhos até o desbloqueio (app, telefone, loja) falham ou se contradizem.
+Clientes que recebem um cartão, principalmente pensionistas do INSS com o cartão do benefício, não chegam ao primeiro uso porque **não sabem qual canal desbloqueia o cartão deles**, e os caminhos até o desbloqueio (app, telefone, loja) falham ou se contradizem.
 
-O problema mais amplo, que serve de contexto, são as tarefas comuns de cartão (fatura, segunda via, limite, contestação) que o app não resolve e que acabam no atendimento humano.
+## A resposta, em uma imagem
 
-## Roteiro
+![Proposta de uma página](docs/img/proposta.png)
+
+**Uma regra de desbloqueio por tipo de cartão, dita do mesmo jeito em todos os canais**, com avisos no caminho, carta e envelope que repetem a instrução e um app com um passo por tela. Cada ponto a mais no primeiro uso em 30 dias vale cerca de 911 cartões por ano e, se forem cartões de crédito, entre R$ 95 mil e R$ 290 mil de receita bruta por ano. É uma estimativa com médias nacionais, não uma projeção do banco.
+
+## Como ler
+
+| Se você tem | Leia |
+|---|---|
+| 2 minutos | A [proposta de uma página](docs/7-proposta/proposta-de-uma-pagina.pdf) |
+| 10 minutos | A proposta, o [protótipo](https://marcosvpantoja.github.io/ativacao-cartao/5-prototipo/index.html) e o [livro de marca](https://marcosvpantoja.github.io/ativacao-cartao/3-marca/index.html) |
+| O tempo todo | Os onze capítulos abaixo, em ordem. Cada um responde a uma pergunta e leva ao próximo |
 
 ```mermaid
 flowchart LR
-    E0["0. Enquadramento"]:::feito --> P["Pesquisas 1 a 4"]:::feito --> PE["Personas"]:::feito --> E1["1. Métricas e<br/>linha de base"]:::feito --> E2["2. Solução e<br/>priorização"]:::feito
-    E2 --> A["3. Regra única, jornada,<br/>textos, especificação"]:::feito
-    A --> M["Marca e<br/>design system"]:::feito
-    M --> D1["4. Protótipo<br/>do app"]:::feito
-    M --> D2["5. Peças físicas<br/>e mensagens"]:::feito
-    D1 --> D3["6. Proposta de<br/>uma página"]:::feito
-    D2 --> D3
-    D3 --> X["7. Plano de<br/>experimento"]:::feito
-    classDef feito fill:#d9f2e3,stroke:#2e7d4f,color:#1b4332
+    A["1. Por que importa"] --> B["2. O que mostram<br/>as fontes"] --> C["3. Como o setor<br/>faz"] --> D["4. Para quem"] --> E["5. Como medir"]
+    E --> F["6. O que fazer<br/>primeiro"] --> G["7. A solução"] --> H["8. A marca"] --> I["9. O produto"]
+    I --> J["10. O que chega<br/>ao cliente"] --> K["11. Quanto vale<br/>e como provar"]
 ```
 
-| Etapa | Situação |
-|---|---|
-| 0. Enquadramento do problema | Feita |
-| Pesquisas 1 a 4: fontes públicas, relatos de usuários, dados de cartões, práticas do setor | Feitas |
-| Personas | Feitas |
-| 1. Métricas e linha de base simulada | Feita |
-| 2. Solução e priorização (RICE revisado com referências externas) | Feita |
-| 3. Regra única, jornada futura, textos ao cliente e especificação dos avisos, da carta e do vídeo | Feita. Não foram especificados: regra e telefones, app e bastidores |
-| Marca do Ágil (banco fictício) e design system | Feitos |
-| 4. Protótipo navegável do app, dois cartões (entregável) | Feito: wireframes, alta definição, análise automática e usabilidade por hipóteses. Sem teste com pessoas, por decisão |
-| 5. Peças físicas e mensagens: carta, envelope, SMS, WhatsApp e push (entregável) | Feito. O vídeo existe como roteiro em quadros |
-| 6. Proposta de uma página, em PDF (entregável) | Feita |
-| 7. Plano de experimento | Feito: três cenários de meta, tamanho de amostra, proteções e regra de decisão |
-| Publicação no GitHub Pages | Feita: seis páginas e o PDF, cada um com seu endereço, sem página de entrada |
+---
 
-## O estudo em números
+## 1. Por que importa
 
-| Evidência | Valor | Onde |
+**Pergunta:** vale a pena olhar para o desbloqueio do cartão?
+
+O Agibank tem 8,3 milhões de clientes ativos e 1.115 unidades físicas. Cerca de 1,7 milhão são aposentados e pensionistas do INSS que recebem o benefício por uma conta no banco, perto de 20% da base. O banco descreve a jornada como "pensada também para clientes que não são nativos digitais". No 2º trimestre de 2026, as despesas administrativas subiram 21% e o índice de eficiência piorou: a pressão é de eficiência, e atendimento que resolve o que o app não resolveu custa caro.
+
+Quem tem cartão precisa desbloquear, ver a fatura, pedir segunda via, ajustar o limite, contestar uma compra. Quando o app não resolve, o cliente liga ou vai à loja. O estudo recorta o **primeiro passo**: sem o desbloqueio, nada mais acontece.
+
+📄 [`docs/1-descoberta/00-enquadramento.md`](docs/1-descoberta/00-enquadramento.md): contexto, problema, escopo e o que fica de fora.
+
+## 2. O que as fontes mostram
+
+**Pergunta:** o problema existe, e onde exatamente?
+
+Três levantamentos, só com fontes públicas:
+
+| Levantamento | O que achou | Documento |
 |---|---|---|
-| Avaliações analisadas | 40.000 da Google Play e 524 da App Store | Pesquisa 3 |
-| Reclamações lidas no Reclame Aqui | 38, com a resposta do banco | Pesquisa 3 |
-| Negativas sobre cartão que tratam do caminho até o primeiro uso | 29% (165 de 570) | Pesquisa 3 |
-| Instruções oficiais diferentes para o mesmo desbloqueio | 4 | Pesquisa 3 |
-| Cartões de crédito emitidos no país que estão ativos | 41% (Banco Central, 3T26) | Etapa 1 |
-| Primeiro uso em 30 dias na linha de base simulada | 63,2% (faixa de 57% a 69%) | Etapa 1 |
+| Evidências públicas | O banco indica **quatro canais diferentes** para o mesmo desbloqueio (telefone, app, app ou loja, só loja) e **três conjuntos de telefones**, conforme o documento ou a resposta: a cartilha manda ligar, a FAQ separa por "tem conta digital", e uma resposta no Reclame Aqui diz que o primeiro desbloqueio do benefício só acontece na loja | [`01-evidencias-publicas.md`](docs/1-descoberta/01-evidencias-publicas.md) |
+| Relatos de usuários | 500 avaliações do app, reclamações lidas com a resposta do banco e vídeos sobre desbloqueio | [`02-relatos-de-usuarios.md`](docs/1-descoberta/02-relatos-de-usuarios.md) |
+| Dados de cartões | De 40.000 avaliações da Google Play, 19.121 são negativas, 570 falam de cartão e **165 tratam do caminho até o primeiro uso** | [`03-dados-de-cartoes.md`](docs/1-descoberta/03-dados-de-cartoes.md) |
 
 ![Funil da Google Play até o desbloqueio](docs/img/funil-google-play.svg)
 
 ![Quatro instruções oficiais para o mesmo desbloqueio](docs/img/instrucoes-desbloqueio.svg)
 
+**O achado que muda o recorte:** nessas 165 queixas, o acesso ao app pesa 45%, o recebimento 27% e o desbloqueio em si só 21%. Nas 50 avaliações sobre desbloqueio, a barreira mais citada é o canal de apoio que não resolve (19 de 50). Só 2 de 50 apontam erro na tela de desbloqueio. O problema é menos de tela e mais de **instrução contraditória e de caminho**.
+
+![Passos citados no caminho até o primeiro uso](docs/img/caminho-composicao.svg)
+
+## 3. Como o setor faz
+
+**Pergunta:** os planos B da solução (atendimento agendado, familiar ou procurador, visita a acamados) são prática do setor? Há estatística de resultado?
+
+| Prática | Brasil | Mundo |
+|---|---|---|
+| Atendimento agendado | Pouco comum | Comum (Espanha) |
+| Familiar ou procurador | Comum, por regra do INSS | Comum e regulado |
+| Visita em casa | Rara em banco | Rara (só a Índia obriga, para 70 anos ou mais) |
+
+**Nenhuma fonte mede o efeito dessas práticas sobre a ativação de cartão.** Elas sustentam necessidade e prática do setor, não impacto. Essa honestidade atravessa o resto do estudo.
+
+📄 [`docs/1-descoberta/04-praticas-do-setor.md`](docs/1-descoberta/04-praticas-do-setor.md)
+
+## 4. Para quem
+
+**Pergunta:** quem passa pelo problema?
+
+| Persona | Papel | Onde trava |
+|---|---|---|
+| **Dona Cida**, pensionista do INSS | Principal. Cartão do benefício | Primeiro desbloqueio presencial, sem app quando não tem conta, instrução contraditória |
+| **Seu Valdir**, cliente de empréstimo | Comparação. Cartão múltiplo ou consignado | Acesso ao app e telefone; às vezes nem pediu o cartão |
+| **Márcia**, filha que cuida da conta do pai | Secundária | Só o titular é atendido; biometria e procuração |
+| Júlia, cliente digital | Anti-persona | Não trava; quer cartão virtual |
+
+O estudo compara **dois cartões**, porque a regra de desbloqueio muda conforme o tipo. Os nomes são fictícios, e cada característica tem a sua fonte; o que não tem está marcado como hipótese.
+
+📄 [`docs/1-descoberta/05-persona.md`](docs/1-descoberta/05-persona.md)
+
+## 5. Como medir
+
+**Pergunta:** o que é "dar certo", e qual é o ponto de partida?
+
+**Métrica principal: primeiro uso em até 30 dias**, só entre os cartões de quem pediu o cartão. Isso protege contra empurrar cartão para quem não quer, o que é prática abusiva (Súmula 532 do STJ).
+
+Sem dados do banco, a linha de base é **simulada** (10.000 cartões enviados por mês), construída para reproduzir o que as fontes reais mostram. O documento confere a verossimilhança em quatro pontos: a mistura de barreiras difere até 3 pontos da Google Play, o peso do benefício fica entre as fontes reais, e a ordem de grandeza do "cartão emitido e não usado" bate com o Banco Central (41,3% dos cartões de crédito emitidos estão ativos).
+
+| | Total | Benefício | Empréstimo |
+|---|---|---|---|
+| Primeiro uso em 30 dias | **63,2%** (faixa de 57% a 69%) | 67,0% | 61,9% |
+| Acerto do canal na primeira tentativa | 51,7% | 63,3% | 47,5% |
+
+![Linha de base simulada](docs/img/linha-de-base.svg)
+
+📄 [`docs/1-descoberta/06-metricas.md`](docs/1-descoberta/06-metricas.md) · script: [`scripts/simular_baseline.py`](scripts/simular_baseline.py)
+
+## 6. O que fazer primeiro
+
+**Pergunta:** entre nove soluções candidatas, qual vem antes?
+
+Prioridade pelo método **RICE** (alcance × impacto × confiança ÷ esforço), separada por tipo de cartão, com o alcance tirado da linha de base simulada. Depois de uma revisão com referências externas, a régua passou a separar efeito medido de lógica do estudo, porque **quase não há evidência independente do efeito** de uma solução sobre a ativação.
+
+| | 1º | 2º | 3º |
+|---|---|---|---|
+| Cartão do benefício | Instrução no envelope (3.062) | Preparação da ida à loja (1.692) | Aviso de envio e entrega (1.608) |
+| Cartão do empréstimo | Aviso de envio e entrega (4.464) | Instrução no envelope (4.281) | Cartão na tela inicial (2.790) |
+
+A regra única fica no meio da lista, mas é a base de todas as peças: sem ela, cada canal continua dizendo uma coisa.
+
+![RICE do cartão do empréstimo](docs/img/rice-emprestimo.svg)
+
+📄 [`docs/2-solucao/00-priorizacao.md`](docs/2-solucao/00-priorizacao.md)
+
+## 7. A solução
+
+**Pergunta:** o que, exatamente, o banco passa a dizer e fazer?
+
+Quatro peças, da regra para o detalhe:
+
+| Peça | O que define | Documento |
+|---|---|---|
+| **Regra única** | Qual canal desbloqueia cada tipo de cartão, o que levar e o plano B. Empréstimo: app ou telefone. Benefício: loja, com hora marcada. Todos os canais leem a mesma tabela | [`01-regra-unica.md`](docs/2-solucao/01-regra-unica.md) |
+| **Jornada futura** | O caminho do dia 0 ao dia 30 para cada persona, com o mapa do que o cliente vê e do que o banco faz por trás | [`02-jornada-futura.md`](docs/2-solucao/02-jornada-futura.md) |
+| **Textos ao cliente** | SMS (sem acento, até 160 caracteres), WhatsApp, push, carta e roteiro do vídeo, com as mesmas frases em todo lugar | [`03-textos-ao-cliente.md`](docs/2-solucao/03-textos-ao-cliente.md) |
+| **Especificação** | Histórias e critérios de aceite (Dado, Quando, Então) dos avisos, da carta e do vídeo | [`04-especificacao-avisos-carta-video.md`](docs/2-solucao/04-especificacao-avisos-carta-video.md) |
+
+**Regras que valem em tudo:** o telefone é sempre o do tipo de cartão do cliente; toda instrução traz o plano B; "não pedi este cartão" aparece em todo aviso até o desbloqueio; nenhuma mensagem leva senha, saldo ou número completo do cartão.
+
+## 8. A marca
+
+**Pergunta:** como o banco fictício se parece, e por que isso importa para o estudo?
+
+Um protótipo com a marca de um banco real, ou parecido com ela, poderia ser usado para enganar clientes. Por isso nasceu o **Ágil**: nome, símbolo, paleta e tom próprios. O símbolo é um raio, feito de duas formas encaixadas; a paleta é verde-profundo e menta; a voz é "rápida por dentro, calma por fora". O livro tem 26 lâminas, da capa às aplicações.
+
+![Colagem do livro de marca](docs/3-marca/laminas/02.jpg)
+
+A composição e a paleta seguem uma referência de livro de marca indicada pelo dono do estudo (projeto Kollab, no Behance). O símbolo, o logotipo, os textos e as peças são próprios, e as fotos vêm do Unsplash, com créditos.
+
+📄 [`docs/3-marca/livro-de-marca.md`](docs/3-marca/livro-de-marca.md) · [créditos das imagens](docs/3-marca/creditos-imagens.md)
+
+## 9. O produto
+
+**Pergunta:** como o cliente usa a solução no app?
+
+Em três passos, cada um com o seu documento:
+
+1. **Design system.** Tokens e 15 componentes (botões, campos, casas de dígito, teclado, cartão, avisos), com as cores de erro e de atenção que a marca não tinha, e regras de acessibilidade. [`design-system.md`](docs/4-design-system/design-system.md)
+2. **Wireframes.** 18 telas em 7 fluxos, em cinza, para validar a ordem e os textos antes do visual. [`01-wireframes.md`](docs/5-prototipo/01-wireframes.md)
+3. **Alta definição.** As mesmas telas com a marca, navegáveis, para os dois cartões, com áudio em cada tela. [`02-alta-definicao.md`](docs/5-prototipo/02-alta-definicao.md)
+
+![Fluxo de desbloqueio no protótipo](docs/img/prototipo/fluxo-2-desbloqueio.png)
+
+**Simplificado para a terceira idade:** o final do cartão e a senha ganharam quatro casas de um dígito, com teclado grande na própria tela; a senha é digitada uma vez só; o CPF saiu do app. O desbloqueio caiu de **31 para 12 toques**.
+
+**Usabilidade sem teste com pessoas.** O estudo não testa com pessoas reais. Em vez de fingir um resultado, fez duas coisas:
+- Uma [análise automática](docs/5-prototipo/03-usabilidade.md) de 14 telas: alvos de toque, tamanho do texto, rolagem, contraste e um modelo de alcance do polegar.
+- Uma [análise por hipóteses](docs/5-prototipo/04-usabilidade-por-hipoteses.md), que cruza cada tela com as avaliações reais e aponta o que o protótipo **não cobre**.
+
+![Mapa de alcance do polegar](docs/img/usabilidade/mapa-emprestimo.png)
+
+**O que a análise por hipóteses achou:** os dois pontos mais citados nos dados reais, o acesso ao app (45%) e o telefone que não resolve (38% das avaliações de desbloqueio), ficam fora do que foi desenhado. O estudo diz isso com todas as letras.
+
+## 10. O que chega ao cliente
+
+**Pergunta:** e o que ele recebe em casa e no celular?
+
+A carta (frente e verso), o envelope, os avisos de envio, entrega, dia 7 e "não pedi", e o roteiro do vídeo de 1 minuto, para os dois cartões. A frente do envelope é discreta e **não cita o cartão**, porque anunciar o conteúdo facilita furto de correspondência; a instrução vai por dentro, no padrão do raio.
+
+![Carta do cartão do benefício](docs/img/pecas/carta-ben.png)
+
+![Envelope fechado e aberto](docs/img/pecas/env-ben.png)
+
+📄 [`docs/6-pecas/pecas-e-mensagens.md`](docs/6-pecas/pecas-e-mensagens.md)
+
+## 11. Quanto vale e como provar
+
+**Pergunta:** vale investir, e como saber se funciona?
+
+**O valor.** Um cartão parado rende zero, e a emissão e o envio já foram pagos. Um cartão de crédito ativo rende de R$ 104 a R$ 209 por ano de intercâmbio, e de R$ 212 a R$ 317 com anuidade. O de débito, de R$ 16 a R$ 31. Os cálculos usam o intercâmbio de 1,71% do crédito (Banco Central) e de 50% a 100% do gasto médio por cartão ativo (Abecs e Banco Central).
+
+**A prova.** O [plano de experimento](docs/7-proposta/plano-de-experimento.md) divide cartões novos ao acaso em dois grupos e mede o primeiro uso em 30 dias. As metas são três hipóteses, cada uma com a sua referência pública:
+
+| Cenário | Ganho | Primeiro uso | Cartões a mais por ano | Referência |
+|---|---|---|---|---|
+| Cauteloso | +2 pontos | 65,2% | 1.822 | Mensagem de ativação na etiqueta do cartão (fornecedor) |
+| Médio | +4 pontos | 67,2% | 3.644 | Avisos por e-mail, push e SMS no ICICI Bank (Mastercard) |
+| Otimista | +6 pontos | 69,2% | 5.466 | Soma dos dois, sem referência de que somam |
+
+Três meses de piloto detectam ganhos de 4 pontos ou mais; o cenário cauteloso pediria cerca de 2,5 meses só de envio. O plano traz proteções (as reclamações de cartão não solicitado não podem subir), a regra de decisão combinada antes e uma segunda fase para separar o efeito de cada parte.
+
+📄 [`docs/7-proposta/proposta-de-uma-pagina.pdf`](docs/7-proposta/proposta-de-uma-pagina.pdf) · [`docs/7-proposta/plano-de-experimento.md`](docs/7-proposta/plano-de-experimento.md)
+
+---
+
+## O que o estudo não sabe
+
+- **Sem dados internos.** O volume de contatos, a taxa real de ativação e o custo por atendimento são desconhecidos.
+- **Linha de base simulada.** O nível de 63,2% depende das suposições e se move entre 57% e 69%.
+- **Nenhum teste com pessoas**, e nenhum será feito neste estudo. Não se afirma que o app é fácil para a terceira idade, só que foi desenhado para isso e que os riscos conhecidos estão listados.
+- **Metas são hipóteses.** Nenhuma referência mediu este pacote.
+- **Não foi especificado:** regra e telefones, bastidores (atendente, agenda das lojas) e procurador. Os dados reais indicam que o telefone é a maior barreira de hoje, então este é o ponto mais frágil do desenho.
+- **Fontes de imprensa.** Os números públicos vêm de imprensa e agregadores, não de relatórios oficiais.
+- **A receita é um teto.** Supõe cartão de crédito e médias nacionais.
+
+## Como o estudo foi feito
+
+O raciocínio, passo a passo, está na [`linha-do-tempo.md`](docs/linha-do-tempo.md), e cada decisão, com o antes, o depois, o motivo e a fonte, em [`evolucao.md`](docs/evolucao.md). Elas mostram também os desvios: as versões da marca que foram recusadas, os erros achados na conferência e o que foi decidido não fazer.
+
 ## Páginas publicadas
 
-Cada página tem o seu próprio endereço, sem página de entrada. O GitHub Pages serve a pasta `docs/`.
+Cada página tem o seu próprio endereço, sem página de entrada.
 
 | Página | Endereço |
 |---|---|
@@ -69,8 +233,6 @@ Cada página tem o seu próprio endereço, sem página de entrada. O GitHub Page
 | Peças físicas e mensagens | https://marcosvpantoja.github.io/ativacao-cartao/6-pecas/index.html |
 | Proposta de uma página (PDF) | https://marcosvpantoja.github.io/ativacao-cartao/7-proposta/proposta-de-uma-pagina.pdf |
 
-O endereço raiz não tem página: é proposital.
-
 ## Estrutura do repositório
 
 ```
@@ -79,50 +241,20 @@ docs/
   2-solucao/            priorização, regra única, jornada futura, textos e especificação
   3-marca/              livro de marca do Ágil (26 lâminas), abertura, fontes e fotos
   4-design-system/      tokens e componentes (agil.css) e a página do design system
-  5-prototipo/          protótipo navegável, wireframes e análise de usabilidade
+  5-prototipo/          protótipo navegável, wireframes e as duas análises de usabilidade
   6-pecas/              carta, envelope, mensagens e roteiro do vídeo
-  7-proposta/           proposta de uma página, em PDF
+  7-proposta/           proposta de uma página (PDF) e plano de experimento
   img/                  gráficos, prints e imagens dos documentos
   linha-do-tempo.md     o raciocínio, passo a passo
   evolucao.md           as decisões, com antes e depois
-scripts/                geradores das páginas e dos gráficos, e o conferidor de links
+scripts/                geradores das páginas e dos gráficos, a simulação e o conferidor de links
 data/sintetico/         linha de base simulada
 ```
 
-Para ver as páginas sem a internet: `python3 scripts/servir.py` e abrir, por exemplo, `http://localhost:8765/5-prototipo/index.html`. O servidor também redireciona os endereços antigos, de antes da renumeração das pastas.
+**Para rodar localmente:** `python3 scripts/servir.py` e abrir, por exemplo, `http://localhost:8765/5-prototipo/index.html`. **Para conferir os links:** `python3 scripts/conferir_links.py`.
 
-## Como ler
+## Créditos
 
-Para seguir o raciocínio do início, comece pela [`docs/linha-do-tempo.md`](docs/linha-do-tempo.md).
-
-1. [`docs/1-descoberta/00-enquadramento.md`](docs/1-descoberta/00-enquadramento.md): contexto, problema e recorte.
-2. [`docs/1-descoberta/01-evidencias-publicas.md`](docs/1-descoberta/01-evidencias-publicas.md): o que as fontes públicas mostram sobre o desbloqueio, a base de clientes e o app.
-3. [`docs/1-descoberta/02-relatos-de-usuarios.md`](docs/1-descoberta/02-relatos-de-usuarios.md): 500 avaliações do app, reclamações e vídeos sobre desbloqueio.
-4. [`docs/1-descoberta/03-dados-de-cartoes.md`](docs/1-descoberta/03-dados-de-cartoes.md): números e gráficos das avaliações sobre cartão nas lojas de apps.
-5. [`docs/1-descoberta/04-praticas-do-setor.md`](docs/1-descoberta/04-praticas-do-setor.md): como bancos do Brasil e do mundo atendem quem não pode ir à loja.
-6. [`docs/1-descoberta/05-persona.md`](docs/1-descoberta/05-persona.md): quem passa pelo problema, com a fonte de cada característica.
-7. [`docs/1-descoberta/06-metricas.md`](docs/1-descoberta/06-metricas.md): métrica principal, árvore de métricas e linha de base simulada.
-8. [`docs/2-solucao/00-priorizacao.md`](docs/2-solucao/00-priorizacao.md): nove soluções candidatas e a priorização RICE por tipo de cartão.
-9. [`docs/2-solucao/01-regra-unica.md`](docs/2-solucao/01-regra-unica.md): a regra única de desbloqueio por tipo de cartão, base de todas as peças.
-10. [`docs/2-solucao/02-jornada-futura.md`](docs/2-solucao/02-jornada-futura.md): a jornada com a solução aplicada, por persona, com mapas de serviço.
-11. [`docs/2-solucao/03-textos-ao-cliente.md`](docs/2-solucao/03-textos-ao-cliente.md): SMS, WhatsApp, push, carta do envelope, vídeo e áudio das telas, no Banco Ágil (fictício).
-12. [`docs/2-solucao/04-especificacao-avisos-carta-video.md`](docs/2-solucao/04-especificacao-avisos-carta-video.md): histórias e critérios de aceite dos avisos, da carta e do vídeo.
-13. [`docs/3-marca/livro-de-marca.md`](docs/3-marca/livro-de-marca.md): livro de marca do Ágil, o banco fictício do estudo, em 26 lâminas (`docs/3-marca/index.html`), com abertura animada, fotos creditadas e o protótipo do app em `docs/5-prototipo/index.html`.
-14. [`docs/5-prototipo/01-wireframes.md`](docs/5-prototipo/01-wireframes.md): wireframes do app, 18 telas em 7 fluxos (`docs/5-prototipo/wireframes.html`).
-15. [`docs/4-design-system/design-system.md`](docs/4-design-system/design-system.md): design system do Ágil, com tokens e 13 componentes (`docs/4-design-system/index.html`).
-16. [`docs/5-prototipo/02-alta-definicao.md`](docs/5-prototipo/02-alta-definicao.md): protótipo navegável do app em alta definição (`docs/5-prototipo/index.html`).
-17. [`docs/5-prototipo/03-usabilidade.md`](docs/5-prototipo/03-usabilidade.md): simplificação para a terceira idade, análise automática das telas, mapas de alcance e roteiro dos testes com pessoas.
-18. [`docs/6-pecas/pecas-e-mensagens.md`](docs/6-pecas/pecas-e-mensagens.md): carta, envelope, mensagens e roteiro do vídeo (`docs/6-pecas/index.html`).
-19. [`docs/7-proposta/proposta-de-uma-pagina.pdf`](docs/7-proposta/proposta-de-uma-pagina.pdf): a proposta para quem decide, em um PDF de uma página.
-20. [`docs/7-proposta/plano-de-experimento.md`](docs/7-proposta/plano-de-experimento.md): como o piloto seria feito, com três cenários de meta, tamanho de amostra e regra de decisão.
-21. [`docs/5-prototipo/04-usabilidade-por-hipoteses.md`](docs/5-prototipo/04-usabilidade-por-hipoteses.md): onde a pessoa pode travar, por tela, com dados reais, e o que o protótipo não cobre.
-22. [`docs/evolucao.md`](docs/evolucao.md): todas as decisões, com antes, depois, motivo e fonte.
-
-## Limites do estudo
-
-- **Sem dados internos.** O volume de contatos, a taxa real de ativação e o custo por atendimento são desconhecidos.
-- **Linha de base simulada.** Os números de métricas vêm de `scripts/simular_baseline.py`, com parâmetros marcados como evidência ou suposição.
-- **Fontes de imprensa.** Os números públicos vêm de imprensa e agregadores, não de relatórios oficiais.
-- **Nenhum teste com pessoas.** O protótipo e as peças não foram testados com clientes, e não serão neste estudo. A usabilidade é tratada por medição de tela, modelo de alcance e hipóteses com dados reais, em `docs/5-prototipo/04-usabilidade-por-hipoteses.md`. Não se afirma que o app é fácil para a terceira idade, só que foi desenhado para isso e que os riscos conhecidos estão listados.
-- **Metas são hipóteses.** Os três cenários do plano de experimento vêm de referências públicas de fornecedores e de uma rede de cartões, que não mediram este pacote.
-- **Não foi especificado:** regra e telefones, bastidores (atendente, agenda das lojas) e procurador. Os dados reais indicam que o telefone é a maior barreira de hoje (38% das avaliações de desbloqueio), então este é o ponto mais frágil do desenho.
+- Referência de composição do livro de marca: [Kollab, no Behance](https://www.behance.net/gallery/253620959/Kollab-Brand-Identity-Branding). Nenhuma imagem, logotipo ou texto dele foi copiado.
+- Fotos: Unsplash, com licença livre; autores em [`creditos-imagens.md`](docs/3-marca/creditos-imagens.md).
+- Fontes tipográficas: Archivo e Poppins, licença SIL Open Font License.
