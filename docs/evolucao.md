@@ -384,3 +384,15 @@ timeline
 | Repetição | Não se aplica | Figuras do corpo repetem em ciclo, com pausa no estado final; a capa toca uma vez | A figura só aparece depois da rolagem |
 | Movimento reduzido | Não se aplica | Figuras paradas, no estado final | Acessibilidade |
 | Tags | `etapa-01` a `etapa-30` | Mais uma, `etapa-32-readme-animado` | Cada commit é uma etapa com tag |
+
+### 10/12 · Refino das animações
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Largura das figuras | 800, 900 e 1000 pixels | 840 pixels para todas, exceto a capa | Pedido do dono do estudo: alinhamento. O texto das figuras largas encolhia na página |
+| Margens | De 12 a 28 pixels, conforme a figura | 32 pixels em todas | Alinhar o título, o conteúdo e o rodapé |
+| Tamanho do texto | De 11 a 12 pixels | Corpo 14,5, apoio 12,5 e rodapé 11,5 | Legibilidade na escala real |
+| Layout dos gráficos | Posições fixas | Posições calculadas pela largura do texto, para o conjunto ocupar a largura útil | Rótulos encostavam na borda e valores estouravam as caixas |
+| Faixa de capítulo | Rótulo "capítulo N" sob o ponto atual | Numeração de 1 a 11 sob todos os pontos | O rótulo ficava espremido e cortava na borda |
+| Marca | Só na capa e na faixa de capítulo | Raio discreto no canto de cada figura | Refino de design |
+| Tags | `etapa-01` a `etapa-32` | Mais uma, `etapa-33-refino-das-animacoes` | Cada commit é uma etapa com tag |

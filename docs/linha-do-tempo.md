@@ -570,6 +570,29 @@ flowchart LR
 
 **Registro:** `scripts/gerar_animacoes.py` e `docs/img/anim/`.
 
+### 45. 10/12 · Refino técnico e de alinhamento das animações
+
+**O que aconteceu:** o dono do estudo achou o README animado bom, mas pediu mais um refino técnico, de design e de alinhamento: algumas figuras estavam desalinhadas, descentralizadas e pouco refinadas.
+
+**O que se fez:** as 24 figuras foram renderizadas lado a lado, no estado final, e os defeitos foram listados antes de mexer.
+
+| Defeito achado | Correção |
+|---|---|
+| Larguras e margens diferentes em cada figura (800, 900 e 1000 pixels; margens de 12 a 28) | Uma largura única de 840 pixels, perto da largura em que o GitHub mostra o README, e uma margem única de 32 |
+| Texto de 11 a 12 pixels que encolhia para cerca de 10 na página | Corpo de 14,5, apoio de 12,5 e rodapé de 11,5, já na escala real |
+| Quatro instruções fora do centro (margem direita de 12 contra 28 à esquerda) | Largura dos cartões calculada pela margem; botão centrado, com o anel de pulso em volta dele |
+| "2.791 parados" estourava a caixa tracejada na linha de base | Texto curto, com a conta de largura feita pela fonte |
+| Rótulos e valores encostando na borda nos gráficos de barras | Coluna de rótulos, barras e valores calculadas pelo texto mais largo, para o conjunto ocupar toda a largura útil |
+| Primeiro bloco da conta financeira fora do centro entre os dois ramos | Posição calculada a meio caminho entre as duas linhas |
+| Saídas da regra única assimétricas em relação ao eixo | Posições simétricas e subtítulo afastado dos canais |
+| Rodapés sobrepondo blocos | Altura de cada figura calculada pelo conteúdo |
+| Faixa de capítulo com o rótulo "capítulo N" espremido na borda | Numeração 1 a 11 sob todos os pontos, com o atual em destaque |
+| Raio solto no fim do mapa, sem seta | Círculo com o raio, seta e legenda dentro da margem |
+
+**O que também entrou:** uma marca discreta (o raio, em menta) no canto de cada figura, e blocos com o texto centrado na horizontal e na vertical, com ajuste automático do tamanho da fonte à largura da caixa.
+
+**Registro:** `scripts/gerar_animacoes.py` (sistema de layout no início da seção de figuras).
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas, a linha de base simulada e ancorada e a estimativa financeira do problema.
