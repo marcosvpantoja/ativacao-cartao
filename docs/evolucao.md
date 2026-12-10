@@ -406,3 +406,14 @@ timeline
 | Sombra das peças | Gravada na imagem, virava um halo ao reduzir as cores | Desenhada no SVG, suave | Defeito achado na conferência |
 | Capítulo 10 | Parágrafo e duas imagens | Três partes: a carta, o envelope e o que mais chega | Ordem de leitura |
 | Tags | `etapa-01` a `etapa-33` | Mais uma, `etapa-34-o-que-chega-ao-cliente` | Cada commit é uma etapa com tag |
+
+### 10/12 · Verificador técnico das figuras
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Como se confere uma figura | A olho, em tamanho reduzido | Verificador automático que mede cada texto no navegador, com as fontes reais, e acusa texto que cruza, encosta, sai da margem ou se sobrepõe | O dono do estudo apontou letras saindo das caixas que a conferência visual deixou passar |
+| Critério de "pronto" | A figura parecer boa | `conferir_figuras.py` sem nenhum problema, mais revisão visual em dobro de resolução | Pedido do dono do estudo: garantia do refino técnico antes da entrega |
+| Fluxograma do envelope | Texto do bloco 2 e do bloco 4 passando da borda | Textos quebrados em linhas curtas e blocos redimensionados | Defeito apontado pelo dono do estudo |
+| Botões das vitrines | Texto desenhado duas vezes, um sobre o outro | Um texto só visível por vez | Achado do verificador |
+| Cartão de "teto" nos números | Etiqueta cruzando o número | Etiqueta como cabeçalho do cartão | Achado do verificador |
+| Tags | `etapa-01` a `etapa-34` | Mais uma, `etapa-35-verificador-das-figuras` | Cada commit é uma etapa com tag |

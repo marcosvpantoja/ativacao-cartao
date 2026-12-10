@@ -601,7 +601,7 @@ def capa():
 
 
 def numeros():
-    pad, gap, ch = 20, 16, 144
+    pad, gap, ch = 20, 16, 158
     cw = (W - 2 * pad - gap) / 2
     h = 2 * pad + 2 * ch + gap
     p = Painel(W, h, "O estudo em números",
@@ -613,17 +613,17 @@ def numeros():
     for i, (num, l1, l2, tag) in enumerate(dados):
         x, y = pad + (i % 2) * (cw + gap), pad + (i // 2) * (ch + gap)
         ini = 0.3 + i * 0.45
-        tam = 52
-        while larg("titulo", num, tam) > cw - 56:
+        tam = 50
+        while larg("titulo", num, tam) > cw - 60:
             tam -= 1
-        tw = larg("SemiBold", tag, 11, 1.2) + 24
+        tw = larg("SemiBold", tag, 11, 1.2) + 26
         partes = [f"<rect x='{x:.1f}' y='{y}' width='{cw:.1f}' height='{ch}' rx='18' fill='{CARD}' stroke='{LINHA}' stroke-width='1.5'/>",
-                  f"<rect x='{x:.1f}' y='{y + 22}' width='6' height='{ch - 44}' rx='3' fill='{MENTA}'/>",
-                  p.txt(x + 30, y + 68, num, tam, "titulo", MENTA),
-                  p.txt(x + 30, y + 98, l1, 16, "SemiBold", BRANCO),
-                  p.txt(x + 30, y + 122, l2, 13, "Regular", SUAVE),
-                  f"<rect x='{x + cw - 20 - tw:.1f}' y='{y + 18}' width='{tw:.1f}' height='24' rx='12' fill='none' stroke='{MENTA}' stroke-opacity='.6'/>",
-                  p.txt(x + cw - 20 - tw / 2, y + 34.5, tag, 11, "SemiBold", NEVOA, "middle", ls=1.2)]
+                  f"<rect x='{x:.1f}' y='{y + 24}' width='6' height='{ch - 48}' rx='3' fill='{MENTA}'/>",
+                  f"<rect x='{x + 30:.1f}' y='{y + 18}' width='{tw:.1f}' height='24' rx='12' fill='none' stroke='{MENTA}' stroke-opacity='.6'/>",
+                  p.txt(x + 30 + tw / 2, y + 34.5, tag, 11, "SemiBold", NEVOA, "middle", ls=1.2),
+                  p.txt(x + 30, y + 90, num, tam, "titulo", MENTA),
+                  p.txt(x + 30, y + 118, l1, 16, "SemiBold", BRANCO),
+                  p.txt(x + 30, y + 140, l2, 13, "Regular", SUAVE)]
         p.add(p.g("fade", ini, 0.7, *partes, dx=0, dy=18))
     return p.salvar("numeros.svg")
 
@@ -676,15 +676,18 @@ def img_uri(nome, largura):
 
 
 def seletor(p, y):
-    """Dois botões, Benefício e Empréstimo, com o destaque alternando junto com as peças."""
+    """Dois botões, Benefício e Empréstimo, com o destaque alternando junto com as peças.
+    Cada botão tem um texto claro (quando está apagado) e um escuro (quando está aceso); nunca os dois ao mesmo tempo."""
     pw, ph, gap = 176, 30, 10
     x0 = (W - 2 * pw - gap) / 2
-    for i, (rot, cl) in enumerate((("Cartão do benefício", "cf1"), ("Cartão do empréstimo", "cf2"))):
+    for i, rot in enumerate(("Cartão do benefício", "Cartão do empréstimo")):
         x = x0 + i * (pw + gap)
-        base = " opacity='0'" if i else ""
+        aceso, apagado = ("cf1", "cf2") if i == 0 else ("cf2", "cf1")
+        op_aceso = " opacity='0'" if i else ""
+        op_apagado = "" if i else " opacity='0'"
         p.add(f"<rect x='{x}' y='{y}' width='{pw}' height='{ph}' rx='15' fill='none' stroke='{MENTA}' stroke-opacity='.5' stroke-width='1.5'/>",
-              p.txt(x + pw / 2, y + 20, rot, 13, "SemiBold", NEVOA, "middle"),
-              f"<g class='{cl}'{base}><rect x='{x}' y='{y}' width='{pw}' height='{ph}' rx='15' fill='{MENTA}'/>"
+              f"<g class='{apagado}'{op_apagado}>" + p.txt(x + pw / 2, y + 20, rot, 13, "SemiBold", NEVOA, "middle") + "</g>",
+              f"<g class='{aceso}'{op_aceso}><rect x='{x}' y='{y}' width='{pw}' height='{ph}' rx='15' fill='{MENTA}'/>"
               + p.txt(x + pw / 2, y + 20, rot, 13, "SemiBold", PROFUNDO, "middle") + "</g>")
 
 
@@ -826,7 +829,7 @@ def mini_fechado(p, x, y, w=98, h=64):
 
 def mini_aberto(p, x, y, w=98, h=66):
     meio = x + w / 2
-    linhas = "".join(f"<rect x='{x + 22}' y='{y + 12 + k * 9}' width='{w - 44}' height='3' rx='1.5' fill='{PROFUNDO}' opacity='.55'/>" for k in range(3))
+    linhas = "".join(f"<rect x='{x + 20}' y='{y + 10 + k * 8}' width='{w - 40}' height='3' rx='1.5' fill='{PROFUNDO}' opacity='.55'/>" for k in range(3))
     return (f"<g><rect x='{x}' y='{y + 22}' width='{w}' height='{h - 22}' rx='7' fill='#F1EDE4'/>"
             f"<polygon points='{meio},{y} {x + w},{y + 30} {meio},{y + 52} {x},{y + 30}' fill='{MENTA}'/>"
             f"<polygon points='{x},{y + 30} {meio},{y + 52} {x + w},{y + 30}' fill='#2FD6A0'/>" + linhas
@@ -847,10 +850,11 @@ def fluxo_envelope():
         p.add(aresta(p, d, t, 0.5, MENTA, 2.5), ponta(p, b[0] - 2, y1 + ch / 2, 0, t, MENTA, 9), p.ponto(d, t + 0.3, 0.8, 4.5))
     p.add(bloco(p, n1[0], y1, n1[1], ch, [("1", "titulo", 20, MENTA), ("No caminho", "SemiBold", 14.5, None), ("o envelope viaja até", "Regular", 12.5, None), ("a casa do cliente", "Regular", 12.5, None)], 0.4))
     p.add(p.g("pop", 2.2, 0.6, f"<rect x='{n2[0]}' y='{y1}' width='{n2[1]}' height='{ch}' rx='14' fill='{CARD}' stroke='{LINHA}' stroke-width='1.5'/>",
-              mini_fechado(p, n2[0] + 16, y1 + 26), p.txt(n2[0] + 128, y1 + 38, "2", 20, "titulo", MENTA),
-              p.txt(n2[0] + 128, y1 + 60, "Frente discreta", 14.5, "SemiBold", NEVOA),
-              p.txt(n2[0] + 128, y1 + 80, "Logo, destinatário e remetente.", 12, "Regular", NEVOA),
-              p.txt(n2[0] + 128, y1 + 96, "Não cita o cartão.", 12, "SemiBold", MENTA)))
+              mini_fechado(p, n2[0] + 16, y1 + 26), p.txt(n2[0] + 128, y1 + 34, "2", 20, "titulo", MENTA),
+              p.txt(n2[0] + 128, y1 + 55, "Frente discreta", 14.5, "SemiBold", NEVOA),
+              p.txt(n2[0] + 128, y1 + 73, "Logo, destinatário", 12, "Regular", NEVOA),
+              p.txt(n2[0] + 128, y1 + 88, "e remetente.", 12, "Regular", NEVOA),
+              p.txt(n2[0] + 128, y1 + 104, "Não cita o cartão.", 12, "SemiBold", MENTA)))
     p.add(p.g("fade", 3.0, 0.6, p.txt(n2[0] + n2[1] / 2, y1 + ch + 22, "Anunciar o conteúdo facilita furto de correspondência", 12, "Regular", SUAVE, "middle"), dx=0, dy=6))
     p.add(bloco(p, n3[0], y1, n3[1], ch, [("3", "titulo", 20, MENTA), ("O cliente abre", "SemiBold", 14.5, None), ("e levanta a aba", "Regular", 12.5, None)], 4.2))
     # volta para a linha 2
@@ -858,22 +862,22 @@ def fluxo_envelope():
     c2 = y2 + ch / 2
     d = f"M{n3[0] + n3[1] / 2},{y1 + ch} L{n3[0] + n3[1] / 2},268 L{n1[0] + 111},268 L{n1[0] + 111},{y2 - 6}"
     p.add(aresta(p, d, 5.0, 1.0, MENTA, 2.5), ponta(p, n1[0] + 111, y2 - 1, 90, 5.4, MENTA, 9), p.ponto(d, 5.4, 1.4, 4.5))
-    n4 = (32, 222)
+    n4 = (32, 244)
     p.add(p.g("pop", 6.4, 0.6, f"<rect x='{n4[0]}' y='{y2}' width='{n4[1]}' height='{ch}' rx='14' fill='{CARD}' stroke='{LINHA}' stroke-width='1.5'/>",
-              mini_aberto(p, n4[0] + 12, y2 + 24), p.txt(n4[0] + 124, y2 + 34, "4", 20, "titulo", MENTA),
-              p.txt(n4[0] + 124, y2 + 56, "Aba e forro", 14.5, "SemiBold", NEVOA),
-              p.txt(n4[0] + 124, y2 + 75, "repetem a instrução", 12, "Regular", NEVOA),
-              p.txt(n4[0] + 124, y2 + 91, "e o telefone", 12, "Regular", NEVOA)))
+              mini_aberto(p, n4[0] + 12, y2 + 28, 84, 58), p.txt(n4[0] + 112, y2 + 36, "4", 20, "titulo", MENTA),
+              p.txt(n4[0] + 112, y2 + 58, "Aba e forro", 14.5, "SemiBold", NEVOA),
+              p.txt(n4[0] + 112, y2 + 77, "repetem a instrução", 12, "Regular", NEVOA),
+              p.txt(n4[0] + 112, y2 + 93, "e o telefone", 12, "Regular", NEVOA)))
     p.add(p.g("fade", 7.0, 0.6, p.txt(n4[0] + n4[1] / 2, y2 + ch + 20, "“Marque a hora em uma loja", 11.5, "Regular", SUAVE, "middle"),
               p.txt(n4[0] + n4[1] / 2, y2 + ch + 36, "· Ligue 0800 000 0002”", 11.5, "Regular", SUAVE, "middle"), dx=0, dy=6))
     # decisão
-    dx0, dw = 280, 148
+    dx0, dw = 300, 140
     ydc = c2
     d = f"M{n4[0] + n4[1]},{c2} L{dx0 - 4},{c2}"
     p.add(aresta(p, d, 7.2, 0.5, MENTA, 2.5), ponta(p, dx0 + 1, c2, 0, 7.2, MENTA, 9), p.ponto(d, 7.5, 0.6, 4.5))
     p.add(p.g("pop", 7.8, 0.6, f"<polygon points='{dx0 + dw / 2},{ydc - 58} {dx0 + dw},{ydc} {dx0 + dw / 2},{ydc + 58} {dx0},{ydc}' fill='{NEVOA}'/>",
               p.txt(dx0 + dw / 2, ydc - 4, "A carta se", 12.5, "SemiBold", PROFUNDO, "middle"), p.txt(dx0 + dw / 2, ydc + 13, "perdeu?", 12.5, "SemiBold", PROFUNDO, "middle")))
-    ox, ow, oh = 478, 188, 64
+    ox, ow, oh = 488, 176, 64
     saidas = [(c2 - 52 - oh / 2, "Sim", ["A instrução continua", "no envelope"]), (c2 + 52 - oh / 2, "Não", ["Carta e envelope dizem", "a mesma coisa"])]
     fx, fw = 690, 118
     for k, (yy, rot, ls) in enumerate(saidas):
@@ -881,8 +885,8 @@ def fluxo_envelope():
         cyk = yy + oh / 2
         d = f"M{dx0 + dw - 6},{c2 - 12 + k * 24} C{dx0 + dw + 20},{c2 - 12 + k * 24} {ox - 24},{cyk} {ox},{cyk}"
         p.add(aresta(p, d, ini, 0.5, MENTA, 2.5), p.ponto(d, ini + 0.3, 0.6, 4))
-        p.add(p.g("fade", ini + 0.2, 0.4, f"<rect x='{ox - 56}' y='{cyk - 11 - (14 if k == 0 else -14)}' width='34' height='20' rx='10' fill='{MENTA}'/>",
-                  p.txt(ox - 39, cyk + 3 - (14 if k == 0 else -14), rot, 11.5, "SemiBold", PROFUNDO, "middle"), dx=0, dy=0))
+        p.add(p.g("fade", ini + 0.2, 0.4, f"<rect x='{ox - 66}' y='{cyk - 11 - (14 if k == 0 else -14)}' width='44' height='22' rx='11' fill='{MENTA}'/>",
+                  p.txt(ox - 44, cyk + 4 - (14 if k == 0 else -14), rot, 12, "SemiBold", PROFUNDO, "middle"), dx=0, dy=0))
         p.add(bloco(p, ox, yy, ow, oh, [(ls[0], "SemiBold", 12.5, None), (ls[1], "Regular", 12.5, None)], ini + 0.3, "claro", rx=12))
         d2 = f"M{ox + ow},{cyk} C{ox + ow + 12},{cyk} {fx - 14},{c2} {fx},{c2}"
         p.add(aresta(p, d2, ini + 0.9, 0.5, MENTA, 2.2), p.ponto(d2, ini + 1.1, 0.6, 3.5))

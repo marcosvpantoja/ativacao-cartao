@@ -615,6 +615,32 @@ flowchart LR
 
 **Registro:** `scripts/recortar_pecas.py`, `scripts/gerar_animacoes.py` e `docs/img/pecas/recortes/`.
 
+### 47. 10/12 · Verificador técnico das figuras
+
+**O que aconteceu:** o dono do estudo mandou uma captura do fluxograma do envelope com letras saindo das caixas ("Logo, destinatário e remetente." passava da borda do bloco 2 e "repetem a instrução" cruzava a borda do bloco 4) e pediu que a entrega só viesse depois de uma garantia do refino técnico.
+
+**O erro:** as figuras tinham sido conferidas a olho, em tamanho reduzido, e os dois estouros passaram. A conferência visual não é garantia.
+
+**O que se fez:** um verificador automático, `scripts/conferir_figuras.py`, que abre cada figura no Chrome, congela a animação no estado final (e nos dois cartões, nas vitrines) e mede cada texto com as fontes reais. Ele acusa:
+
+| Problema | Regra |
+|---|---|
+| Texto que cruza a borda de uma caixa | Parte dentro, parte fora |
+| Texto encostado | Menos de 6 pixels de folga |
+| Texto fora do losango | Qualquer canto do texto fora da decisão |
+| Texto fora da margem | Menos de 14 pixels da borda da figura |
+| Dois textos sobrepostos | Os retângulos se cruzam |
+
+**O que ele achou:** testado primeiro contra o defeito da captura, acusou os dois estouros e mais dois rótulos apertados ("Sim" e "Não"). Rodando nas 28 figuras, achou 9 problemas: os 4 do envelope, 1 em `numeros.svg` (o número cruzava a etiqueta "TETO") e 4 causados por um defeito de construção das vitrines (o texto dos botões era desenhado duas vezes, um sobre o outro).
+
+**O que se corrigiu:** blocos do envelope refeitos (texto em três linhas curtas, bloco 4 mais largo, ilustração menor, rótulos "Sim" e "Não" mais largos); a etiqueta dos números virou cabeçalho do cartão, acima do número; cada botão das vitrines passou a ter um texto só visível por vez.
+
+**Resultado:** 28 figuras conferidas, 0 problemas. Também foram revistas a olho em dobro de resolução.
+
+**O que o verificador não garante:** ele mede texto contra caixas. Não avalia gosto, equilíbrio de espaço nem se as setas apontam para o lugar certo; isso continua sendo revisão visual.
+
+**Registro:** `scripts/conferir_figuras.py`.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas, a linha de base simulada e ancorada e a estimativa financeira do problema.
