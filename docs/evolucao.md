@@ -372,3 +372,15 @@ timeline
 | Custo de atendimento | "Atendimento caro", sem número | Volume em contatos (60.576 por ano) e custo por R$ 1 de contato; sem valor em reais | O custo por contato é desconhecido e não foi inventado |
 | README | Parágrafo curto de valor | Seção detalhada no capítulo 11 e linha "Valor" do resumo reescrita | Pedido do dono do estudo |
 | Tags | `etapa-01` a `etapa-30` | Mais uma, `etapa-31-estimativa-financeira` | Cada commit é uma etapa com tag |
+
+### 10/12 · README animado
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Formato das figuras do README | Mermaid e SVG estáticos, em azul e laranja | SVG animado, com a paleta e as fontes do livro de marca embutidas | Pedido do dono do estudo: leitura dinâmica. O GitHub não executa JavaScript, mas renderiza SVG animado |
+| Capa | Imagem fixa | Capa animada; a imagem fixa fica só como prévia de compartilhamento | Pedido do dono do estudo |
+| Navegação | Só a tabela "Como ler" | Faixa de progresso antes de cada capítulo, com os quatro atos da história | Orientar quem lê sobre onde está |
+| Fluxogramas | Dois em Mermaid | Mapa de leitura e conta do impacto, animados; mais o antes e depois da regra única e o desenho do experimento | O Mermaid não anima |
+| Repetição | Não se aplica | Figuras do corpo repetem em ciclo, com pausa no estado final; a capa toca uma vez | A figura só aparece depois da rolagem |
+| Movimento reduzido | Não se aplica | Figuras paradas, no estado final | Acessibilidade |
+| Tags | `etapa-01` a `etapa-30` | Mais uma, `etapa-32-readme-animado` | Cada commit é uma etapa com tag |

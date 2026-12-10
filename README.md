@@ -1,6 +1,11 @@
-![O cartão chega. E depois? Estudo de caso de produto sobre desbloqueio e ativação de cartão](docs/img/capa.png)
+<p align="center"><img src="docs/img/anim/capa.svg" alt="O cartão chega. E depois? Estudo de caso de produto sobre desbloqueio e ativação de cartão" width="100%"></p>
+
+<p align="center"><b>Leia:</b> <a href="#resumo">Resumo</a> · <a href="#a-resposta">A resposta</a> · <a href="#como-ler">Como ler</a> · <a href="#1-por-que-importa">Capítulos</a> · <a href="#o-que-o-estudo-não-sabe">Limites</a> · <a href="#páginas-publicadas">Páginas</a></p>
+
 
 ## Resumo
+
+<img src="docs/img/anim/numeros.svg" alt="O estudo em números: 63,2% de primeiro uso em 30 dias, 33.492 cartões parados por ano, R$ 3,5 a 10,6 milhões de receita bruta (teto) e R$ 379 mil a 1,16 milhão no cenário médio" width="100%">
 
 Uma parte dos cartões entregues nunca é usada, porque o cliente não sabe qual canal o desbloqueia. Este estudo de caso de produto parte de dados públicos de um banco com atendimento digital e presencial, mede o problema com uma linha de base simulada e declarada, e propõe **uma regra de desbloqueio por tipo de cartão, dita do mesmo jeito em todos os canais**, com avisos no caminho, carta e envelope que repetem a instrução e um app com um passo por tela.
 
@@ -32,14 +37,11 @@ Está na [proposta de uma página](docs/7-proposta/proposta-de-uma-pagina.pdf), 
 | 10 minutos | A proposta, o [protótipo](https://marcosvpantoja.github.io/ativacao-cartao/5-prototipo/index.html) e o [livro de marca](https://marcosvpantoja.github.io/ativacao-cartao/3-marca/index.html) |
 | O tempo todo | Os onze capítulos abaixo, em ordem. Cada um responde a uma pergunta e leva ao próximo |
 
-```mermaid
-flowchart LR
-    A["1. Por que importa"] --> B["2. O que mostram<br/>as fontes"] --> C["3. Como o setor<br/>faz"] --> D["4. Para quem"] --> E["5. Como medir"]
-    E --> F["6. O que fazer<br/>primeiro"] --> G["7. A solução"] --> H["8. A marca"] --> I["9. O produto"]
-    I --> J["10. O que chega<br/>ao cliente"] --> K["11. Quanto vale<br/>e como provar"]
-```
+<img src="docs/img/anim/mapa-leitura.svg" alt="Mapa de leitura: do capítulo 1, por que importa, ao 11, quanto vale e como provar, passando por fontes, setor, pessoas, métrica, prioridade, solução, marca, produto e peças" width="100%">
 
 ---
+
+<img src="docs/img/anim/cap-01.svg" alt="Capítulo 1 de 11, ato I, o problema" width="100%">
 
 ## 1. Por que importa
 
@@ -50,6 +52,8 @@ O Agibank tem 8,3 milhões de clientes ativos e 1.115 unidades físicas. Cerca d
 Quem tem cartão precisa desbloquear, ver a fatura, pedir segunda via, ajustar o limite, contestar uma compra. Quando o app não resolve, o cliente liga ou vai à loja. O estudo recorta o **primeiro passo**: sem o desbloqueio, nada mais acontece.
 
 📄 [`docs/1-descoberta/00-enquadramento.md`](docs/1-descoberta/00-enquadramento.md): contexto, problema, escopo e o que fica de fora.
+
+<img src="docs/img/anim/cap-02.svg" alt="Capítulo 2 de 11, ato I, o problema" width="100%">
 
 ## 2. O que as fontes mostram
 
@@ -63,13 +67,15 @@ Três levantamentos, só com fontes públicas:
 | Relatos de usuários | 500 avaliações do app, reclamações lidas com a resposta do banco e vídeos sobre desbloqueio | [`02-relatos-de-usuarios.md`](docs/1-descoberta/02-relatos-de-usuarios.md) |
 | Dados de cartões | De 40.000 avaliações da Google Play, 19.121 são negativas, 570 falam de cartão e **165 tratam do caminho até o primeiro uso** | [`03-dados-de-cartoes.md`](docs/1-descoberta/03-dados-de-cartoes.md) |
 
-![Funil da Google Play até o desbloqueio](docs/img/funil-google-play.svg)
+<img src="docs/img/anim/funil-google-play.svg" alt="Funil da Google Play: 19.121 avaliações negativas, 570 sobre cartão, 165 no caminho até o uso e 35 sobre o desbloqueio" width="100%">
 
-![Quatro instruções oficiais para o mesmo desbloqueio](docs/img/instrucoes-desbloqueio.svg)
+<img src="docs/img/anim/instrucoes-desbloqueio.svg" alt="Quatro instruções oficiais para o mesmo desbloqueio: telefone, app, app ou loja e só loja" width="100%">
 
 **O achado que muda o recorte:** nessas 165 queixas, o acesso ao app pesa 45%, o recebimento 27% e o desbloqueio em si só 21%. Nas 50 avaliações sobre desbloqueio, a barreira mais citada é o canal de apoio que não resolve (19 de 50). Só 2 de 50 apontam erro na tela de desbloqueio. O problema é menos de tela e mais de **instrução contraditória e de caminho**.
 
-![Passos citados no caminho até o primeiro uso](docs/img/caminho-composicao.svg)
+<img src="docs/img/anim/caminho-composicao.svg" alt="Passos citados no caminho até o primeiro uso: acesso ao app 74, recebimento 44, desbloqueio 35, cartão que não aparece 24 e senha 11" width="100%">
+
+<img src="docs/img/anim/cap-03.svg" alt="Capítulo 3 de 11, ato II, contexto e métrica" width="100%">
 
 ## 3. Como o setor faz
 
@@ -84,6 +90,8 @@ Três levantamentos, só com fontes públicas:
 **Nenhuma fonte mede o efeito dessas práticas sobre a ativação de cartão.** Elas sustentam necessidade e prática do setor, não impacto. Essa honestidade atravessa o resto do estudo.
 
 📄 [`docs/1-descoberta/04-praticas-do-setor.md`](docs/1-descoberta/04-praticas-do-setor.md)
+
+<img src="docs/img/anim/cap-04.svg" alt="Capítulo 4 de 11, ato II, contexto e métrica" width="100%">
 
 ## 4. Para quem
 
@@ -100,6 +108,8 @@ O estudo compara **dois cartões**, porque a regra de desbloqueio muda conforme 
 
 📄 [`docs/1-descoberta/05-persona.md`](docs/1-descoberta/05-persona.md)
 
+<img src="docs/img/anim/cap-05.svg" alt="Capítulo 5 de 11, ato II, contexto e métrica" width="100%">
+
 ## 5. Como medir
 
 **Pergunta:** o que é "dar certo", e qual é o ponto de partida?
@@ -113,9 +123,11 @@ Sem dados do banco, a linha de base é **simulada** (10.000 cartões enviados po
 | Primeiro uso em 30 dias | **63,2%** (faixa de 57% a 69%) | 67,0% | 61,9% |
 | Acerto do canal na primeira tentativa | 51,7% | 63,3% | 47,5% |
 
-![Linha de base simulada](docs/img/linha-de-base.svg)
+<img src="docs/img/anim/linha-de-base.svg" alt="Linha de base simulada: 7.590 enviados a quem quer, 7.265 entregues, 5.841 desbloqueados e 4.799 com primeiro uso; 2.791 parados" width="100%">
 
 📄 [`docs/1-descoberta/06-metricas.md`](docs/1-descoberta/06-metricas.md) · script: [`scripts/simular_baseline.py`](scripts/simular_baseline.py)
+
+<img src="docs/img/anim/cap-06.svg" alt="Capítulo 6 de 11, ato III, a resposta" width="100%">
 
 ## 6. O que fazer primeiro
 
@@ -130,9 +142,11 @@ Prioridade pelo método **RICE** (alcance × impacto × confiança ÷ esforço),
 
 A regra única fica no meio da lista, mas é a base de todas as peças: sem ela, cada canal continua dizendo uma coisa.
 
-![RICE do cartão do empréstimo](docs/img/rice-emprestimo.svg)
+<img src="docs/img/anim/rice-emprestimo.svg" alt="Prioridade RICE no cartão do empréstimo: aviso de envio e entrega em primeiro, instrução no envelope em segundo" width="100%">
 
 📄 [`docs/2-solucao/00-priorizacao.md`](docs/2-solucao/00-priorizacao.md)
+
+<img src="docs/img/anim/cap-07.svg" alt="Capítulo 7 de 11, ato III, a resposta" width="100%">
 
 ## 7. A solução
 
@@ -147,7 +161,11 @@ Quatro peças, da regra para o detalhe:
 | **Textos ao cliente** | SMS (sem acento, até 160 caracteres), WhatsApp, push, carta e roteiro do vídeo, com as mesmas frases em todo lugar | [`03-textos-ao-cliente.md`](docs/2-solucao/03-textos-ao-cliente.md) |
 | **Especificação** | Histórias e critérios de aceite (Dado, Quando, Então) dos avisos, da carta e do vídeo | [`04-especificacao-avisos-carta-video.md`](docs/2-solucao/04-especificacao-avisos-carta-video.md) |
 
+<img src="docs/img/anim/regra-unica.svg" alt="Antes: quatro canais para um desbloqueio. Depois: uma tabela por tipo de cartão, lida por todos os canais" width="100%">
+
 **Regras que valem em tudo:** o telefone é sempre o do tipo de cartão do cliente; toda instrução traz o plano B; "não pedi este cartão" aparece em todo aviso até o desbloqueio; nenhuma mensagem leva senha, saldo ou número completo do cartão.
+
+<img src="docs/img/anim/cap-08.svg" alt="Capítulo 8 de 11, ato III, a resposta" width="100%">
 
 ## 8. A marca
 
@@ -160,6 +178,8 @@ Um protótipo com a marca de um banco real, ou parecido com ela, poderia ser usa
 A composição e a paleta seguem uma referência de livro de marca indicada pelo dono do estudo (projeto Kollab, no Behance). O símbolo, o logotipo, os textos e as peças são próprios, e as fotos vêm do Unsplash, com créditos.
 
 📄 [`docs/3-marca/livro-de-marca.md`](docs/3-marca/livro-de-marca.md) · [créditos das imagens](docs/3-marca/creditos-imagens.md)
+
+<img src="docs/img/anim/cap-09.svg" alt="Capítulo 9 de 11, ato III, a resposta" width="100%">
 
 ## 9. O produto
 
@@ -183,6 +203,8 @@ Em três passos, cada um com o seu documento:
 
 **O que a análise por hipóteses achou:** os dois pontos mais citados nos dados reais, o acesso ao app (45%) e o telefone que não resolve (38% das avaliações de desbloqueio), ficam fora do que foi desenhado. O estudo diz isso com todas as letras.
 
+<img src="docs/img/anim/cap-10.svg" alt="Capítulo 10 de 11, ato III, a resposta" width="100%">
+
 ## 10. O que chega ao cliente
 
 **Pergunta:** e o que ele recebe em casa e no celular?
@@ -195,6 +217,8 @@ A carta (frente e verso), o envelope, os avisos de envio, entrega, dia 7 e "não
 
 📄 [`docs/6-pecas/pecas-e-mensagens.md`](docs/6-pecas/pecas-e-mensagens.md)
 
+<img src="docs/img/anim/cap-11.svg" alt="Capítulo 11 de 11, ato IV, a prova" width="100%">
+
 ## 11. Quanto vale e como provar
 
 **Pergunta:** vale investir, e como saber se funciona?
@@ -205,18 +229,11 @@ A carta (frente e verso), o envelope, os avisos de envio, entrega, dia 7 e "não
 
 Esta é a conta completa, passo a passo. Tudo é **receita bruta e teto** (supõe cartões com função crédito), para uma escala simulada de **10.000 cartões enviados por mês**; em outro volume, os valores mudam na mesma proporção.
 
-```mermaid
-flowchart LR
-    A["7.590 por mês<br/>enviados a quem quer"] --> B["4.799 com primeiro uso<br/>(63,2%)"]
-    A --> C["2.791 parados<br/>por mês"]
-    C --> D["33.492 por ano"]
-    D --> E["x R$ 104 a 317<br/>por cartão ativo por ano"]
-    E --> F["R$ 3,5 a 10,6 milhões<br/>por ano"]
-```
+<img src="docs/img/anim/conta-financeira.svg" alt="A conta: 7.590 cartões por mês, 4.799 com primeiro uso, 2.791 parados, 33.492 por ano, multiplicados por R$ 104 a 317 por cartão ativo, dão R$ 3,5 a 10,6 milhões por ano" width="100%">
 
 **1. O tamanho do problema.** Em um ano, 33.492 cartões enviados a quem quer não chegam ao primeiro uso em 30 dias (36,8%). Metade deles (17.088) é de quem tentou desbloquear e não conseguiu, e é onde a solução age. Outros 12.504 desbloquearam e não usaram, e 3.900 nem receberam o cartão. Esses últimos não são problema de desbloqueio e a solução não os recupera.
 
-![Onde ficam os 33.492 cartões parados em um ano](docs/img/parados-por-ano.svg)
+<img src="docs/img/anim/parados-por-ano.svg" alt="Onde ficam os 33.492 cartões parados em um ano: 17.088 tentaram e não desbloquearam, 12.504 desbloquearam e não usaram, 3.900 não receberam" width="100%">
 
 **2. O valor de cada cartão.** A receita por cartão ativo vem de médias nacionais: gasto anual de R$ 12.214 no crédito, intercâmbio de 1,71%, 50% a 100% do gasto médio e anuidade de R$ 8,99 por mês.
 
@@ -234,7 +251,7 @@ flowchart LR
 | **Médio** | **+4 pontos** | **3.644** | **R$ 379 mil a 1,16 milhão** | **11%** |
 | Otimista | +6 pontos | 5.466 | R$ 568 mil a 1,73 milhão | 16% |
 
-![O problema inteiro e o que cada cenário recupera](docs/img/receita-cenarios.svg)
+<img src="docs/img/anim/receita-cenarios.svg" alt="O problema inteiro vale R$ 3,5 a 10,6 milhões por ano; os cenários recuperam de R$ 0,19 a 1,73 milhão" width="100%">
 
 Mesmo no cenário otimista, a solução recupera menos de um sexto do problema: ela ataca o desbloqueio e o caminho até ele, não a entrega nem o uso depois do desbloqueio. Se só metade dos cartões fosse de crédito, o cenário médio cairia para R$ 219 a 634 mil por ano.
 
@@ -251,6 +268,8 @@ Mesmo no cenário otimista, a solução recupera menos de um sexto do problema: 
 | Cauteloso | +2 pontos | 65,2% | 1.822 | Mensagem de ativação na etiqueta do cartão (fornecedor) |
 | Médio | +4 pontos | 67,2% | 3.644 | Avisos por e-mail, push e SMS no ICICI Bank (Mastercard) |
 | Otimista | +6 pontos | 69,2% | 5.466 | Soma dos dois, sem referência de que somam |
+
+<img src="docs/img/anim/experimento.svg" alt="Desenho do experimento: cartões novos sorteados entre controle e pacote novo, 30 dias de janela, primeiro uso e decisão de seguir ou parar" width="100%">
 
 Três meses de piloto detectam ganhos de 4 pontos ou mais; o cenário cauteloso pediria cerca de 2,5 meses só de envio. O plano traz proteções (as reclamações de cartão não solicitado não podem subir), a regra de decisão combinada antes e uma segunda fase para separar o efeito de cada parte.
 
@@ -270,7 +289,7 @@ Três meses de piloto detectam ganhos de 4 pontos ou mais; o cenário cauteloso 
 
 ## Como o estudo foi feito
 
-**O histórico do Git é o estudo, etapa por etapa.** Cada commit é uma etapa do projeto e tem uma tag, de `etapa-01-enquadramento` a `etapa-31-estimativa-financeira`, na ordem em que o estudo foi feito. Seis marcos agrupam as etapas em versões (`v0.1-descoberta`, `v0.2-solucao`, `v0.3-marca`, `v0.4-prototipo`, `v0.5-pecas`, `v0.6-proposta-e-experimento`) e a `v1.0` é o estudo completo. Veja a lista em [Tags](https://github.com/marcosvpantoja/ativacao-cartao/tags) e as versões em [Releases](https://github.com/marcosvpantoja/ativacao-cartao/releases).
+**O histórico do Git é o estudo, etapa por etapa.** Cada commit é uma etapa do projeto e tem uma tag, de `etapa-01-enquadramento` a `etapa-32-readme-animado`, na ordem em que o estudo foi feito. Seis marcos agrupam as etapas em versões (`v0.1-descoberta`, `v0.2-solucao`, `v0.3-marca`, `v0.4-prototipo`, `v0.5-pecas`, `v0.6-proposta-e-experimento`) e a `v1.0` é o estudo completo. Veja a lista em [Tags](https://github.com/marcosvpantoja/ativacao-cartao/tags) e as versões em [Releases](https://github.com/marcosvpantoja/ativacao-cartao/releases).
 
 O raciocínio, passo a passo, está na [`linha-do-tempo.md`](docs/linha-do-tempo.md), e cada decisão, com o antes, o depois, o motivo e a fonte, em [`evolucao.md`](docs/evolucao.md). Elas mostram também os desvios: as versões da marca que foram recusadas, os erros achados na conferência e o que foi decidido não fazer.
 
@@ -300,11 +319,14 @@ docs/
   6-pecas/              carta, envelope, mensagens e roteiro do vídeo
   7-proposta/           proposta de uma página (PDF) e plano de experimento
   img/                  gráficos, prints e imagens dos documentos
+  img/anim/             figuras animadas do README (SVG), geradas por scripts/gerar_animacoes.py
   linha-do-tempo.md     o raciocínio, passo a passo
   evolucao.md           as decisões, com antes e depois
 scripts/                geradores das páginas e dos gráficos, a simulação e o conferidor de links
 data/sintetico/         linha de base simulada
 ```
+
+**Figuras animadas:** `pip install fonttools pillow` e `python3 scripts/gerar_animacoes.py` recriam os SVG de `docs/img/anim/`.
 
 **Para rodar localmente:** `python3 scripts/servir.py` e abrir, por exemplo, `http://localhost:8765/5-prototipo/index.html`. **Para conferir os links:** `python3 scripts/conferir_links.py`.
 

@@ -544,6 +544,32 @@ flowchart LR
 
 **Registro:** [`1-descoberta/07-estimativa-financeira.md`](1-descoberta/07-estimativa-financeira.md).
 
+### 44. 10/12 · README animado
+
+**O que aconteceu:** o dono do estudo pediu para reformatar o GitHub com mais animações durante a leitura, deixando os fluxogramas e os gráficos animados e usando o livro de marca.
+
+**A restrição:** o README do GitHub não executa JavaScript nem CSS próprio, e os fluxogramas em Mermaid não se mexem. O que o GitHub renderiza é **SVG animado** (CSS e SMIL dentro do arquivo). Por isso cada figura virou um SVG autônomo, com a paleta do livro de marca (menta, verde-profundo, névoa, abismo) e as fontes Archivo e Poppins embutidas, só com os caracteres usados.
+
+**O que se fez:**
+- **Capa animada** no lugar da imagem: título, descrição, foto, cartão e selos entram em sequência, e o cartão e os selos flutuam.
+- **Números do estudo** logo no resumo, com a etiqueta do que é simulado, teto ou hipótese.
+- **Faixa de progresso** antes de cada um dos 11 capítulos, com o ato da história (I o problema, II contexto e métrica, III a resposta, IV a prova), o capítulo atual e um raio que chega até ele.
+- **Fluxogramas animados** no lugar do Mermaid: o mapa de leitura e a conta do impacto financeiro. Novos: o antes e depois da regra única e o desenho do experimento. Pontos de luz percorrem as setas.
+- **Gráficos animados:** funil da Google Play, quatro instruções, passos do caminho, linha de base, RICE, cartões parados e cenários de receita. As barras crescem em sequência.
+- **Acessibilidade:** cada figura tem título e descrição; quem ativou "reduzir movimento" no sistema vê tudo parado, já no estado final.
+
+```mermaid
+flowchart LR
+    A["Mermaid<br/>parado"] --> B["SVG animado<br/>com a marca"]
+    B --> C["Ciclo que se repete<br/>para quem rolar até a figura"]
+```
+
+**Decisão de desenho:** as animações do corpo do README repetem em ciclo, com uma pausa longa no estado final, porque quem lê só chega à figura depois de rolar a página. Só a capa toca uma vez.
+
+**Limite:** os documentos dentro de `docs/` continuam com os gráficos estáticos e o Mermaid; só o README foi reformatado.
+
+**Registro:** `scripts/gerar_animacoes.py` e `docs/img/anim/`.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas, a linha de base simulada e ancorada e a estimativa financeira do problema.
