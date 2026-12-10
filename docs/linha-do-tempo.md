@@ -593,6 +593,28 @@ flowchart LR
 
 **Registro:** `scripts/gerar_animacoes.py` (sistema de layout no início da seção de figuras).
 
+### 46. 10/12 · O que chega ao cliente, em vitrines e fluxogramas
+
+**O que aconteceu:** o dono do estudo pediu para formatar e melhorar a forma de mostrar o que chega ao cliente, porque as imagens não estavam em boa visualização, e para acrescentar dois fluxogramas explicando para que serve cada peça.
+
+**O que estava ruim:** o capítulo 10 mostrava duas capturas de tela soltas, só do cartão do benefício, com fundo claro que destoava do tema escuro do GitHub, o envelope aberto cortado e nenhuma explicação da função de cada peça.
+
+**O que se fez:**
+- **Recortes novos** das peças, direto da página que as gera: oito imagens em alta resolução (carta e envelope, frente e verso, abertos e fechados, nos dois cartões), com fundo transparente e cortadas rente ao contorno. `scripts/recortar_pecas.py`.
+- **Duas vitrines animadas**, uma da carta e uma do envelope, com as peças sobre uma mesa clara da marca, que dá contraste às versões escuras. Os botões "benefício" e "empréstimo" alternam sozinhos, e a sombra é desenhada no SVG, suave.
+- **Dois fluxogramas animados.** A carta: cada parte responde a uma dúvida do cliente (é para mim, o que faço, para quem ligo, e se não conseguir, e se não pedi, e a senha), com o motivo de cada uma, até o cartão pronto para o primeiro uso. O envelope: viaja com a frente discreta, o cliente o abre, a aba e o forro repetem a instrução, e, se a carta se perder, a instrução continua no envelope.
+- **Capítulo 10 reescrito** em três partes (a carta, o envelope e o que mais chega), com a tabela dos avisos por tipo de cartão e as regras de envio.
+
+```mermaid
+flowchart LR
+    A["Captura solta<br/>só do benefício"] --> B["Vitrine animada<br/>nos dois cartões"]
+    B --> C["Fluxograma:<br/>para que serve"]
+```
+
+**O que o estudo diz e não diz:** os fluxogramas só usam o que já está nos documentos das peças (textos, regras e motivos). O vídeo continua só como roteiro em quadros, e as peças não foram testadas com clientes.
+
+**Registro:** `scripts/recortar_pecas.py`, `scripts/gerar_animacoes.py` e `docs/img/pecas/recortes/`.
+
 ### Onde o estudo está
 
 - **Definido:** o problema em uma frase, as evidências, o funil, as personas, as frentes de solução, o ponto de chegada, as métricas, a linha de base simulada e ancorada e a estimativa financeira do problema.

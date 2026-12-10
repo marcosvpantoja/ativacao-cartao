@@ -657,6 +657,242 @@ def capitulo(n):
     return p.salvar(f"cap-{n:02d}.svg")
 
 
+# ---------------------------------------------------------------- o que chega ao cliente
+RECORTES = RAIZ / "docs" / "img" / "pecas" / "recortes"
+ALTERNA = ("@keyframes cf1{0%,44%{opacity:1}50%,94%{opacity:0}100%{opacity:1}}@keyframes cf2{0%,44%{opacity:0}50%,94%{opacity:1}100%{opacity:0}}"
+           ".cf1{animation:cf1 14s infinite}.cf2{animation:cf2 14s infinite}"
+           ".flut{animation:flut 5s ease-in-out infinite alternate}.flut2{animation:flut 5s ease-in-out -2.5s infinite alternate}"
+           "@keyframes flut{from{transform:translateY(0)}to{transform:translateY(-5px)}}")
+
+
+def img_uri(nome, largura):
+    """PNG do recorte, reduzido e com paleta de 256 cores (mantém a transparência), embutido no SVG."""
+    im = Image.open(RECORTES / f"{nome}.png").convert("RGBA")
+    im = im.resize((largura, round(im.height * largura / im.width)), Image.LANCZOS)
+    q = im.quantize(colors=256, method=Image.FASTOCTREE, dither=Image.Dither.NONE)
+    b = io.BytesIO()
+    q.save(b, "PNG", optimize=True)
+    return "data:image/png;base64," + base64.b64encode(b.getvalue()).decode(), im.height
+
+
+def seletor(p, y):
+    """Dois botões, Benefício e Empréstimo, com o destaque alternando junto com as peças."""
+    pw, ph, gap = 176, 30, 10
+    x0 = (W - 2 * pw - gap) / 2
+    for i, (rot, cl) in enumerate((("Cartão do benefício", "cf1"), ("Cartão do empréstimo", "cf2"))):
+        x = x0 + i * (pw + gap)
+        base = " opacity='0'" if i else ""
+        p.add(f"<rect x='{x}' y='{y}' width='{pw}' height='{ph}' rx='15' fill='none' stroke='{MENTA}' stroke-opacity='.5' stroke-width='1.5'/>",
+              p.txt(x + pw / 2, y + 20, rot, 13, "SemiBold", NEVOA, "middle"),
+              f"<g class='{cl}'{base}><rect x='{x}' y='{y}' width='{pw}' height='{ph}' rx='15' fill='{MENTA}'/>"
+              + p.txt(x + pw / 2, y + 20, rot, 13, "SemiBold", PROFUNDO, "middle") + "</g>")
+
+
+def mesa(p, y, h):
+    """A superfície clara em que as peças são mostradas: dá contraste às versões escuras (o interior do envelope do empréstimo)."""
+    p.defs.append("<linearGradient id='mesa' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#E9FFF3'/><stop offset='1' stop-color='#D2FCE3'/></linearGradient>")
+    p.defs.append("<filter id='sombra' x='-10%' y='-8%' width='120%' height='126%'><feDropShadow dx='0' dy='9' stdDeviation='10' flood-color='#003734' flood-opacity='.24'/></filter>")
+    p.add(f"<rect x='{PAD}' y='{y}' width='{W - 2 * PAD}' height='{h}' rx='20' fill='url(#mesa)'/>")
+
+
+def par_de_pecas(p, nomes, largura, y, legendas, ini):
+    """Duas peças lado a lado, para os dois cartões. Devolve a altura da maior; as legendas ficam todas na mesma linha."""
+    gap = 28
+    x0 = (W - (2 * largura + gap)) / 2
+    dados = []
+    for v in range(2):
+        dados.append([img_uri(nomes[v][k], largura) for k in range(2)])
+    alt_max = max(a for par in dados for _, a in par)
+    for v, cl in enumerate(("cf1", "cf2")):
+        base = " opacity='0'" if v else ""
+        partes = []
+        for k in range(2):
+            uri, alt = dados[v][k]
+            x = x0 + k * (largura + gap)
+            partes.append(f"<g class='{'flut' if k == 0 else 'flut2'}'><image filter='url(#sombra)' x='{x:.1f}' y='{y + (alt_max - alt) / 2:.1f}' width='{largura}' height='{alt}' xlink:href='{uri}'/></g>")
+        legs = "".join(p.txt(x0 + k * (largura + gap) + largura / 2, y + alt_max + 20, legendas[v][k], 14, "SemiBold", PROFUNDO, "middle") for k in range(2))
+        p.add(f"<g class='{cl}'{base}>" + p.g("fade", ini, 0.9, *partes, dx=0, dy=24) + legs + "</g>")
+    return alt_max
+
+
+def vitrine_carta():
+    dw = 322
+    p = Painel(W, 760, "A carta que vai dentro do envelope",
+               "Uma folha, frente e verso, para cada tipo de cartão. A faixa tem a cor do cartão. Na frente, os três passos e o telefone; no verso, a senha, o aviso de segurança e o que levar ou o código do app.", T=14)
+    cabeca(p, "A carta", "Uma folha, frente e verso. A faixa tem a cor do cartão.")
+    p.css_extra += ALTERNA
+    seletor(p, 98)
+    uris = [img_uri(n, dw)[1] for n in ("carta-ben-frente", "carta-ben-verso", "carta-emp-frente", "carta-emp-verso")]
+    alt = max(uris)
+    mesa(p, 146, alt + 52)
+    par_de_pecas(p, [("carta-ben-frente", "carta-ben-verso"), ("carta-emp-frente", "carta-emp-verso")], dw, 156,
+                 [("Frente: três passos e o telefone", "Verso: senha, segurança e o que levar"),
+                  ("Frente: três passos e o telefone", "Verso: senha, segurança e o código do app")], 0.4)
+    p.h = 146 + alt + 52 + 56
+    p.corpo[0] = p.corpo[0].replace("height='760'", f"height='{p.h}'")
+    rodape(p, "Peças em docs/6-pecas/index.html; geradas por scripts/gerar_pecas.py.")
+    return p.salvar("carta-vitrine.svg")
+
+
+def vitrine_envelope():
+    dw = 352
+    p = Painel(W, 560, "O envelope",
+               "Fechado, a frente é discreta e não cita o cartão. Aberto, a aba e o forro levam o padrão do raio, que repete a instrução e o telefone.", T=14)
+    cabeca(p, "O envelope", "Discreto por fora. Por dentro, a instrução se repete.")
+    p.css_extra += ALTERNA
+    seletor(p, 98)
+    gap, y0 = 28, 160
+    x0 = (W - (2 * dw + gap)) / 2
+    pares = (("env-ben-fora", "env-ben-dentro"), ("env-emp-fora", "env-emp-dentro"))
+    dados = [[img_uri(n, dw) for n in par] for par in pares]
+    alt_max = max(a for par in dados for _, a in par)
+    mesa(p, 146, alt_max + 52)
+    for v, cl in enumerate(("cf1", "cf2")):
+        base = " opacity='0'" if v else ""
+        partes = []
+        for k in range(2):
+            uri, alt = dados[v][k]
+            x = x0 + k * (dw + gap)
+            partes.append(f"<g class='{'flut' if k == 0 else 'flut2'}'><image filter='url(#sombra)' x='{x:.1f}' y='{y0 + (alt_max - alt) / 2:.1f}' width='{dw}' height='{alt}' xlink:href='{uri}'/></g>")
+        legs = "".join(p.txt(x0 + k * (dw + gap) + dw / 2, y0 + alt_max + 22, t, 14, "SemiBold", PROFUNDO, "middle")
+                       for k, t in enumerate(("Fechado: não diz que há um cartão", "Aberto: a aba e o forro repetem a instrução")))
+        p.add(f"<g class='{cl}'{base}>" + p.g("fade", 0.4, 0.9, *partes, dx=0, dy=24) + legs + "</g>")
+    p.h = 146 + alt_max + 52 + 56
+    p.corpo[0] = p.corpo[0].replace("height='560'", f"height='{p.h}'")
+    rodape(p, "Peças em docs/6-pecas/index.html; geradas por scripts/gerar_pecas.py.")
+    return p.salvar("envelope-vitrine.svg")
+
+
+def fluxo_carta():
+    linhas = [
+        ("Chegou um cartão. É para mim?", ("Saudação com o primeiro nome", "“Cida, seu cartão chegou.”"), "Primeiro nome, como no app"),
+        ("O que eu faço agora?", ("Três passos numerados", "Número grande e uma frase por passo"), "Responde à dúvida central do cliente"),
+        ("Para quem eu ligo?", ("Telefone do tipo de cartão", "Em destaque, só o do cartão dele"), "Regra única: um telefone por tipo de cartão"),
+        ("E se eu não conseguir?", ("Plano B em uma frase", "O que fazer se o passo não der certo"), "Ninguém fica sem saída"),
+        ("E se eu não pedi este cartão?", ("“Não pedi”", "Ligue e diga “não pedi”"), "Cancelado, sem cobrança (Súmula 532 do STJ)"),
+        ("E a senha? É seguro?", ("Verso da carta", "Senha, segurança e o que levar"), "O banco nunca pede a senha"),
+    ]
+    rh, rg, y0 = 58, 12, 130
+    xs, xa, wa, xb, wb, xc = 44, 76, 204, 306, 274, 608
+    wc = W - PAD - xc
+    h = y0 + len(linhas) * (rh + rg) + 52 + 64
+    p = Painel(W, h, "Para que serve a carta",
+               "Cada parte da carta responde a uma dúvida que o cliente tem ao abrir o envelope: se o cartão é dele, o que fazer, para quem ligar, o que fazer se não conseguir, o que fazer se não pediu o cartão e se é seguro. O fim é o cartão pronto para o primeiro uso.", T=17)
+    cabeca(p, "Para que serve a carta", "Cada parte responde a uma dúvida que o cliente tem ao abrir o envelope")
+    for x, t in ((xa, "O CLIENTE SE PERGUNTA"), (xb, "A CARTA RESPONDE"), (xc, "POR QUÊ")):
+        p.add(p.g("fade", 0.3, 0.5, p.txt(x, 116, t, 11.5, "SemiBold", MENTA, ls=1.8), dx=0, dy=0))
+    ritmo = 1.6
+    n = len(linhas)
+    cy = lambda i: y0 + i * (rh + rg) + rh / 2
+    ycres = y0 + n * (rh + rg)
+    for i, (q, (bt, bd), why) in enumerate(linhas):
+        ini = 0.6 + i * ritmo
+        c = cy(i)
+        # espinha: do círculo desta linha até a próxima (ou até o resultado)
+        prox = cy(i + 1) if i + 1 < n else ycres + 26
+        d = f"M{xs},{c + 12} L{xs},{prox - 12}"
+        p.add(aresta(p, d, ini + 0.9, 0.6, MENTA, 2.5), p.ponto(d, ini + 1.2, 0.8, 4))
+        p.add(p.g("pop", ini, 0.5, f"<circle cx='{xs}' cy='{c}' r='12' fill='{MENTA}'/>", p.txt(xs, c + 5, str(i + 1), 13.5, "titulo", PROFUNDO, "middle")))
+        # pergunta
+        p.add(p.g("fade", ini, 0.5, f"<rect x='{xa}' y='{c - rh / 2}' width='{wa}' height='{rh}' rx='14' fill='{CARD}' stroke='{LINHA}' stroke-width='1.5'/>",
+                  *[p.txt(xa + 16, c + 5 - (len(quebra('Regular', q, 14, wa - 32)) - 1) * 9 + k * 18, l, 14, "Regular", NEVOA)
+                    for k, l in enumerate(quebra("Regular", q, 14, wa - 32))], dx=-12, dy=0))
+        d1 = f"M{xa + wa},{c} L{xb - 8},{c}"
+        p.add(aresta(p, d1, ini + 0.4, 0.4, MENTA, 2.2), ponta(p, xb - 2, c, 0, ini + 0.4, MENTA, 8), p.ponto(d1, ini + 0.7, 0.5, 3.5))
+        # resposta da carta, como um pedaço de papel com a faixa menta
+        p.add(p.g("pop", ini + 0.7, 0.5, f"<rect x='{xb}' y='{c - rh / 2}' width='{wb}' height='{rh}' rx='12' fill='{BRANCO}'/>",
+                  f"<path d='M{xb},{c - rh / 2 + 12} a12,12 0 0 1 12,-12 h2 v{rh} h-2 a12,12 0 0 1 -12,-12 z' fill='{MENTA}'/>",
+                  p.txt(xb + 20, c - 3, bt, 14, "SemiBold", PROFUNDO), p.txt(xb + 20, c + 16, bd, 12, "Regular", "#35524D")))
+        d2 = f"M{xb + wb},{c} L{xc - 8},{c}"
+        p.add(aresta(p, d2, ini + 1.1, 0.4, LINHA, 2), p.ponto(d2, ini + 1.3, 0.5, 3, NEVOA))
+        ls = quebra("Regular", why, 12.5, wc)
+        p.add(p.g("fade", ini + 1.2, 0.5, *[p.txt(xc, c + 4 - (len(ls) - 1) * 8 + k * 16, l, 12.5, "Regular", NEVOA) for k, l in enumerate(ls)], dx=-8, dy=0))
+    ini = 0.6 + n * ritmo
+    p.add(p.g("pop", ini, 0.7, f"<rect x='{PAD}' y='{ycres}' width='{W - 2 * PAD}' height='52' rx='16' fill='{MENTA}'/>",
+              raio(PAD + 18, ycres + 11, 0.2, PROFUNDO), p.txt(W / 2, ycres + 32, "Cartão pronto para o primeiro uso", 16, "titulo", PROFUNDO, "middle")))
+    rodape(p, "Textos da carta em docs/2-solucao/03-textos-ao-cliente.md; regras em docs/6-pecas/pecas-e-mensagens.md.")
+    return p.salvar("carta-fluxo.svg")
+
+
+def mini_fechado(p, x, y, w=98, h=64):
+    return (f"<g><rect x='{x}' y='{y}' width='{w}' height='{h}' rx='7' fill='{BRANCO}'/>"
+            f"<path d='M{x},{y + 7} a7,7 0 0 1 7,-7 h3 v{h} h-3 a7,7 0 0 1 -7,-7 z' fill='{MENTA}'/>"
+            + raio(x + 18, y + 8, 0.09, PROFUNDO)
+            + f"<rect x='{x + w - 22}' y='{y + 7}' width='14' height='16' rx='2' fill='none' stroke='#9DB5AF' stroke-dasharray='2 2'/>"
+            f"<rect x='{x + 40}' y='{y + 30}' width='{w - 50}' height='{h - 40}' rx='4' fill='none' stroke='#C3D3CF'/>"
+            f"<rect x='{x + 46}' y='{y + 37}' width='{w - 62}' height='3' rx='1.5' fill='{PROFUNDO}' opacity='.75'/>"
+            f"<rect x='{x + 46}' y='{y + 45}' width='{w - 70}' height='3' rx='1.5' fill='{PROFUNDO}' opacity='.4'/></g>")
+
+
+def mini_aberto(p, x, y, w=98, h=66):
+    meio = x + w / 2
+    linhas = "".join(f"<rect x='{x + 22}' y='{y + 12 + k * 9}' width='{w - 44}' height='3' rx='1.5' fill='{PROFUNDO}' opacity='.55'/>" for k in range(3))
+    return (f"<g><rect x='{x}' y='{y + 22}' width='{w}' height='{h - 22}' rx='7' fill='#F1EDE4'/>"
+            f"<polygon points='{meio},{y} {x + w},{y + 30} {meio},{y + 52} {x},{y + 30}' fill='{MENTA}'/>"
+            f"<polygon points='{x},{y + 30} {meio},{y + 52} {x + w},{y + 30}' fill='#2FD6A0'/>" + linhas
+            + f"<polygon points='{x},{y + 30} {meio},{y + 52} {x + w},{y + 30} {x + w},{y + h - 7} a7,7 0 0 1 -7,7 h-{w - 14} a7,7 0 0 1 -7,-7 z' fill='#F1EDE4' opacity='0'/></g>")
+
+
+def fluxo_envelope():
+    h = 512
+    p = Painel(W, h, "Para que serve o envelope",
+               "O envelope viaja até a casa com a frente discreta, sem dizer que há um cartão, porque anunciar o conteúdo facilita furto de correspondência. Aberto, a aba e o forro repetem a instrução e o telefone; assim, com ou sem a carta, o cliente sabe o que fazer.", T=17)
+    cabeca(p, "Para que serve o envelope", "Protege por fora e repete a instrução por dentro")
+    ch = 116
+    y1 = 104
+    n1, n2, n3 = (32, 190), (275, 290), (618, 190)
+    # linha 1
+    for a, b, t in ((n1, n2, 1.4), (n2, n3, 3.4)):
+        d = f"M{a[0] + a[1]},{y1 + ch / 2} L{b[0] - 8},{y1 + ch / 2}"
+        p.add(aresta(p, d, t, 0.5, MENTA, 2.5), ponta(p, b[0] - 2, y1 + ch / 2, 0, t, MENTA, 9), p.ponto(d, t + 0.3, 0.8, 4.5))
+    p.add(bloco(p, n1[0], y1, n1[1], ch, [("1", "titulo", 20, MENTA), ("No caminho", "SemiBold", 14.5, None), ("o envelope viaja até", "Regular", 12.5, None), ("a casa do cliente", "Regular", 12.5, None)], 0.4))
+    p.add(p.g("pop", 2.2, 0.6, f"<rect x='{n2[0]}' y='{y1}' width='{n2[1]}' height='{ch}' rx='14' fill='{CARD}' stroke='{LINHA}' stroke-width='1.5'/>",
+              mini_fechado(p, n2[0] + 16, y1 + 26), p.txt(n2[0] + 128, y1 + 38, "2", 20, "titulo", MENTA),
+              p.txt(n2[0] + 128, y1 + 60, "Frente discreta", 14.5, "SemiBold", NEVOA),
+              p.txt(n2[0] + 128, y1 + 80, "Logo, destinatário e remetente.", 12, "Regular", NEVOA),
+              p.txt(n2[0] + 128, y1 + 96, "Não cita o cartão.", 12, "SemiBold", MENTA)))
+    p.add(p.g("fade", 3.0, 0.6, p.txt(n2[0] + n2[1] / 2, y1 + ch + 22, "Anunciar o conteúdo facilita furto de correspondência", 12, "Regular", SUAVE, "middle"), dx=0, dy=6))
+    p.add(bloco(p, n3[0], y1, n3[1], ch, [("3", "titulo", 20, MENTA), ("O cliente abre", "SemiBold", 14.5, None), ("e levanta a aba", "Regular", 12.5, None)], 4.2))
+    # volta para a linha 2
+    y2 = 300
+    c2 = y2 + ch / 2
+    d = f"M{n3[0] + n3[1] / 2},{y1 + ch} L{n3[0] + n3[1] / 2},268 L{n1[0] + 111},268 L{n1[0] + 111},{y2 - 6}"
+    p.add(aresta(p, d, 5.0, 1.0, MENTA, 2.5), ponta(p, n1[0] + 111, y2 - 1, 90, 5.4, MENTA, 9), p.ponto(d, 5.4, 1.4, 4.5))
+    n4 = (32, 222)
+    p.add(p.g("pop", 6.4, 0.6, f"<rect x='{n4[0]}' y='{y2}' width='{n4[1]}' height='{ch}' rx='14' fill='{CARD}' stroke='{LINHA}' stroke-width='1.5'/>",
+              mini_aberto(p, n4[0] + 12, y2 + 24), p.txt(n4[0] + 124, y2 + 34, "4", 20, "titulo", MENTA),
+              p.txt(n4[0] + 124, y2 + 56, "Aba e forro", 14.5, "SemiBold", NEVOA),
+              p.txt(n4[0] + 124, y2 + 75, "repetem a instrução", 12, "Regular", NEVOA),
+              p.txt(n4[0] + 124, y2 + 91, "e o telefone", 12, "Regular", NEVOA)))
+    p.add(p.g("fade", 7.0, 0.6, p.txt(n4[0] + n4[1] / 2, y2 + ch + 20, "“Marque a hora em uma loja", 11.5, "Regular", SUAVE, "middle"),
+              p.txt(n4[0] + n4[1] / 2, y2 + ch + 36, "· Ligue 0800 000 0002”", 11.5, "Regular", SUAVE, "middle"), dx=0, dy=6))
+    # decisão
+    dx0, dw = 280, 148
+    ydc = c2
+    d = f"M{n4[0] + n4[1]},{c2} L{dx0 - 4},{c2}"
+    p.add(aresta(p, d, 7.2, 0.5, MENTA, 2.5), ponta(p, dx0 + 1, c2, 0, 7.2, MENTA, 9), p.ponto(d, 7.5, 0.6, 4.5))
+    p.add(p.g("pop", 7.8, 0.6, f"<polygon points='{dx0 + dw / 2},{ydc - 58} {dx0 + dw},{ydc} {dx0 + dw / 2},{ydc + 58} {dx0},{ydc}' fill='{NEVOA}'/>",
+              p.txt(dx0 + dw / 2, ydc - 4, "A carta se", 12.5, "SemiBold", PROFUNDO, "middle"), p.txt(dx0 + dw / 2, ydc + 13, "perdeu?", 12.5, "SemiBold", PROFUNDO, "middle")))
+    ox, ow, oh = 478, 188, 64
+    saidas = [(c2 - 52 - oh / 2, "Sim", ["A instrução continua", "no envelope"]), (c2 + 52 - oh / 2, "Não", ["Carta e envelope dizem", "a mesma coisa"])]
+    fx, fw = 690, 118
+    for k, (yy, rot, ls) in enumerate(saidas):
+        ini = 8.6 + k * 0.7
+        cyk = yy + oh / 2
+        d = f"M{dx0 + dw - 6},{c2 - 12 + k * 24} C{dx0 + dw + 20},{c2 - 12 + k * 24} {ox - 24},{cyk} {ox},{cyk}"
+        p.add(aresta(p, d, ini, 0.5, MENTA, 2.5), p.ponto(d, ini + 0.3, 0.6, 4))
+        p.add(p.g("fade", ini + 0.2, 0.4, f"<rect x='{ox - 56}' y='{cyk - 11 - (14 if k == 0 else -14)}' width='34' height='20' rx='10' fill='{MENTA}'/>",
+                  p.txt(ox - 39, cyk + 3 - (14 if k == 0 else -14), rot, 11.5, "SemiBold", PROFUNDO, "middle"), dx=0, dy=0))
+        p.add(bloco(p, ox, yy, ow, oh, [(ls[0], "SemiBold", 12.5, None), (ls[1], "Regular", 12.5, None)], ini + 0.3, "claro", rx=12))
+        d2 = f"M{ox + ow},{cyk} C{ox + ow + 12},{cyk} {fx - 14},{c2} {fx},{c2}"
+        p.add(aresta(p, d2, ini + 0.9, 0.5, MENTA, 2.2), p.ponto(d2, ini + 1.1, 0.6, 3.5))
+    p.add(p.g("pop", 10.8, 0.7, f"<rect x='{fx}' y='{c2 - 44}' width='{fw}' height='88' rx='16' fill='{MENTA}'/>",
+              p.txt(fx + fw / 2, c2 - 8, "O cliente", 13.5, "SemiBold", PROFUNDO, "middle"), p.txt(fx + fw / 2, c2 + 10, "sabe o que", 13.5, "SemiBold", PROFUNDO, "middle"),
+              p.txt(fx + fw / 2, c2 + 28, "fazer", 13.5, "SemiBold", PROFUNDO, "middle")))
+    rodape(p, "Frente e interior em docs/6-pecas/pecas-e-mensagens.md. Os textos do interior mudam conforme o tipo de cartão.")
+    return p.salvar("envelope-fluxo.svg")
+
+
 # ---------------------------------------------------------------- principal
 def main():
     tam = {"capa": capa(), "numeros": numeros()}
@@ -666,6 +902,10 @@ def main():
     tam["regra"] = regra_unica()
     tam["conta"] = conta_financeira()
     tam["experimento"] = experimento()
+    tam["carta-vitrine"] = vitrine_carta()
+    tam["carta-fluxo"] = fluxo_carta()
+    tam["env-vitrine"] = vitrine_envelope()
+    tam["env-fluxo"] = fluxo_envelope()
     tam["funil-google"] = etapas("funil-google-play.svg", "Da avaliação negativa ao desbloqueio", "Google Play, 40.000 avaliações de jan/2024 a dez/2026",
                                  [("Negativas", "19.121", "1 ou 2 estrelas"), ("Sobre cartão", "570", "3,0% das negativas"),
                                   ("Caminho até o uso", "165", "29% das de cartão"), ("Desbloqueio", "35", "21% do caminho")],

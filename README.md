@@ -209,13 +209,37 @@ Em três passos, cada um com o seu documento:
 
 **Pergunta:** e o que ele recebe em casa e no celular?
 
-A carta (frente e verso), o envelope, os avisos de envio, entrega, dia 7 e "não pedi", e o roteiro do vídeo de 1 minuto, para os dois cartões. A frente do envelope é discreta e **não cita o cartão**, porque anunciar o conteúdo facilita furto de correspondência; a instrução vai por dentro, no padrão do raio.
+Duas peças físicas vêm juntas, o **envelope** e a **carta**, e as mensagens chegam ao celular. Cada peça tem uma função própria, e todas dizem a mesma coisa que o app: o mesmo telefone, o mesmo plano B, as mesmas palavras. Abaixo, cada uma é mostrada nos dois cartões (os botões alternam sozinhos entre benefício e empréstimo) e explicada em um fluxograma.
 
-![Carta do cartão do benefício](docs/img/pecas/carta-ben.png)
+### A carta
 
-![Envelope fechado e aberto](docs/img/pecas/env-ben.png)
+<img src="docs/img/anim/carta-vitrine.svg" alt="A carta, frente e verso, nos dois cartões: a frente traz três passos e o telefone; o verso traz a senha, o aviso de segurança e o que levar ou o código do app" width="100%">
 
-📄 [`docs/6-pecas/pecas-e-mensagens.md`](docs/6-pecas/pecas-e-mensagens.md)
+Uma folha, frente e verso, que responde às dúvidas que o cliente tem ao abrir o envelope. A frente fica só com a ação (três passos e o telefone do cartão dele); o verso guarda a senha, o aviso de segurança e o que levar.
+
+<img src="docs/img/anim/carta-fluxo.svg" alt="Para que serve a carta: saudação com o primeiro nome, três passos numerados, telefone do tipo de cartão, plano B, não pedi com cancelamento sem cobrança e o verso com senha e segurança, até o cartão pronto para o primeiro uso" width="100%">
+
+### O envelope
+
+<img src="docs/img/anim/envelope-vitrine.svg" alt="O envelope fechado, com a frente discreta que não cita o cartão, e aberto, com a aba e o forro no padrão do raio repetindo a instrução e o telefone" width="100%">
+
+A frente é discreta e **não cita o cartão**, porque anunciar o conteúdo facilita furto de correspondência. A instrução vai por dentro, no padrão do raio da marca: se a carta se perder, o envelope ainda diz o que fazer.
+
+<img src="docs/img/anim/envelope-fluxo.svg" alt="Para que serve o envelope: viaja com a frente discreta, o cliente o abre e a aba e o forro repetem a instrução e o telefone; se a carta se perdeu, a instrução continua no envelope, e, se não, envelope e carta dizem a mesma coisa" width="100%">
+
+### O que mais chega
+
+| Momento | Cartão do benefício | Cartão do empréstimo |
+|---|---|---|
+| Envio | WhatsApp e SMS | Push, WhatsApp e SMS |
+| Entrega | WhatsApp com vídeo e SMS | Push, WhatsApp com vídeo e SMS |
+| Dia 7 | WhatsApp e SMS | Push, WhatsApp e SMS |
+| Apoio | "Hora marcada" | "O app não abre" |
+| Não pedi | WhatsApp e SMS | WhatsApp e SMS |
+
+Há ainda o **roteiro do vídeo de 1 minuto**, em cinco quadros por tipo de cartão, enviado na entrega. É roteiro, e não vídeo gravado. As regras de envio valem para tudo: nenhuma mensagem entre 20h e 8h, no máximo um lembrete por semana até o dia 30, e nenhuma peça leva senha, saldo ou número completo do cartão. Quem não pediu o cartão não recebe carta, lembrete nem vídeo.
+
+📄 [`docs/6-pecas/pecas-e-mensagens.md`](docs/6-pecas/pecas-e-mensagens.md) · [página das peças, com tudo em tamanho real](https://marcosvpantoja.github.io/ativacao-cartao/6-pecas/index.html)
 
 <img src="docs/img/anim/cap-11.svg" alt="Capítulo 11 de 11, ato IV, a prova" width="100%">
 
@@ -289,7 +313,7 @@ Três meses de piloto detectam ganhos de 4 pontos ou mais; o cenário cauteloso 
 
 ## Como o estudo foi feito
 
-**O histórico do Git é o estudo, etapa por etapa.** Cada commit é uma etapa do projeto e tem uma tag, de `etapa-01-enquadramento` a `etapa-33-refino-das-animacoes`, na ordem em que o estudo foi feito. Seis marcos agrupam as etapas em versões (`v0.1-descoberta`, `v0.2-solucao`, `v0.3-marca`, `v0.4-prototipo`, `v0.5-pecas`, `v0.6-proposta-e-experimento`) e a `v1.0` é o estudo completo. Veja a lista em [Tags](https://github.com/marcosvpantoja/ativacao-cartao/tags) e as versões em [Releases](https://github.com/marcosvpantoja/ativacao-cartao/releases).
+**O histórico do Git é o estudo, etapa por etapa.** Cada commit é uma etapa do projeto e tem uma tag, de `etapa-01-enquadramento` a `etapa-34-o-que-chega-ao-cliente`, na ordem em que o estudo foi feito. Seis marcos agrupam as etapas em versões (`v0.1-descoberta`, `v0.2-solucao`, `v0.3-marca`, `v0.4-prototipo`, `v0.5-pecas`, `v0.6-proposta-e-experimento`) e a `v1.0` é o estudo completo. Veja a lista em [Tags](https://github.com/marcosvpantoja/ativacao-cartao/tags) e as versões em [Releases](https://github.com/marcosvpantoja/ativacao-cartao/releases).
 
 O raciocínio, passo a passo, está na [`linha-do-tempo.md`](docs/linha-do-tempo.md), e cada decisão, com o antes, o depois, o motivo e a fonte, em [`evolucao.md`](docs/evolucao.md). Elas mostram também os desvios: as versões da marca que foram recusadas, os erros achados na conferência e o que foi decidido não fazer.
 
@@ -322,11 +346,11 @@ docs/
   img/anim/             figuras animadas do README (SVG), geradas por scripts/gerar_animacoes.py
   linha-do-tempo.md     o raciocínio, passo a passo
   evolucao.md           as decisões, com antes e depois
-scripts/                geradores das páginas e dos gráficos, a simulação e o conferidor de links
+scripts/                geradores das páginas, dos gráficos e das figuras animadas, a simulação e o conferidor de links
 data/sintetico/         linha de base simulada
 ```
 
-**Figuras animadas:** `pip install fonttools pillow` e `python3 scripts/gerar_animacoes.py` recriam os SVG de `docs/img/anim/`.
+**Figuras animadas:** `pip install fonttools pillow` e `python3 scripts/gerar_animacoes.py` recriam os SVG de `docs/img/anim/`. As vitrines da carta e do envelope usam os recortes de `docs/img/pecas/recortes/`, feitos por `python3 scripts/recortar_pecas.py` (precisa do Google Chrome).
 
 **Para rodar localmente:** `python3 scripts/servir.py` e abrir, por exemplo, `http://localhost:8765/5-prototipo/index.html`. **Para conferir os links:** `python3 scripts/conferir_links.py`.
 

@@ -396,3 +396,13 @@ timeline
 | Faixa de capítulo | Rótulo "capítulo N" sob o ponto atual | Numeração de 1 a 11 sob todos os pontos | O rótulo ficava espremido e cortava na borda |
 | Marca | Só na capa e na faixa de capítulo | Raio discreto no canto de cada figura | Refino de design |
 | Tags | `etapa-01` a `etapa-32` | Mais uma, `etapa-33-refino-das-animacoes` | Cada commit é uma etapa com tag |
+
+### 10/12 · O que chega ao cliente
+
+| Decisão | Antes | Depois | Motivo e fonte |
+|---|---|---|---|
+| Imagens da carta e do envelope no README | Duas capturas de tela, só do benefício, com fundo claro e o envelope aberto cortado | Recortes novos de alta resolução, com fundo transparente, nos dois cartões, mostrados em vitrines animadas sobre uma mesa clara | Pedido do dono do estudo: as imagens não estavam em boa visualização |
+| Explicação das peças | Uma frase e uma tabela nos documentos | Um fluxograma animado para a carta e outro para o envelope | Pedido do dono do estudo: para que serve cada peça |
+| Sombra das peças | Gravada na imagem, virava um halo ao reduzir as cores | Desenhada no SVG, suave | Defeito achado na conferência |
+| Capítulo 10 | Parágrafo e duas imagens | Três partes: a carta, o envelope e o que mais chega | Ordem de leitura |
+| Tags | `etapa-01` a `etapa-33` | Mais uma, `etapa-34-o-que-chega-ao-cliente` | Cada commit é uma etapa com tag |
